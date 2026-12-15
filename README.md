@@ -39,6 +39,12 @@ Catálogo em português de skills para agentes, bibliotecas e ferramentas úteis
 | [Claude-BugHunter](https://github.com/elementalsouls/Claude-BugHunter) | Pacote de skills | Reúne 85 skills de segurança de aplicações, bug bounty, avaliação de superfície externa, validação de vulnerabilidades e elaboração de relatórios. | Experimental. Use em auditorias autorizadas e laboratórios próprios. O formato SKILL.md é compatível com Claude Code e Codex CLI segundo a documentação original; os comandos específicos do Claude não são portáveis. |
 | [ARTEX](https://github.com/BaaRai/ARTEX) | Plataforma multiagente de pentest self-hosted | Coordena agentes de planejamento e execução de testes de segurança, registra evidências HTTP, organiza ativos e resultados em grafos e oferece controles de escopo, aprovação humana e isolamento. Suporta Ollama e endpoints compatíveis com OpenAI e Anthropic. | Experimental. Use em laboratórios próprios e auditorias explicitamente autorizadas, com escopo restrito, sandbox e supervisão humana. Licença AGPL-3.0. |
 
+## Testes automatizados e qualidade de software
+
+| Projeto | Tipo | O que faz | Quando vale usar |
+| --- | --- | --- | --- |
+| [Mobile Agent Testers](https://github.com/pierridotite/mobile-agent-testers) | Framework de testes exploratórios com agentes | Executa agentes Claude Code em emuladores Android e simuladores iOS via GitHub Actions, com personas, idiomas e configurações de acessibilidade diferentes; gera relatórios com capturas de tela e permite converter trajetórias Android em testes reproduzíveis com Maestro. | Experimental. Use para detectar falhas de interface, navegação, acessibilidade e regressões em aplicativos móveis. Requer configuração de credenciais e custos de modelo; runners podem ter custos conforme o plano e o repositório. Integração direta com Codex não confirmada. Licença MIT. |
+
 ## Motion design e interfaces
 
 | Projeto | Tipo | O que faz | Quando vale usar |
