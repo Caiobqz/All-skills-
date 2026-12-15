@@ -10,7 +10,7 @@ O All Skills é um catálogo comunitário de skills, ferramentas, bibliotecas e 
 
 1. Confira se o projeto já está no [README](README.md) e procure Issues abertas.
 2. [Sugira uma ferramenta](https://github.com/Caiobqz/All-skills-/issues/new?template=suggest-tool.md) ou [relate uma correção](https://github.com/Caiobqz/All-skills-/issues/new?template=catalog-correction.md). Não é necessário saber programar.
-3. Para editar diretamente, faça um fork, crie uma branch, altere o README e abra um pull request para `main`. Uma contribuição por projeto facilita a revisão.
+3. Para editar diretamente, faça um fork, crie uma branch, altere `catalog/catalog.json` e abra um pull request para `main`. Uma contribuição por projeto facilita a revisão.
 4. Aguarde a revisão do mantenedor. A inclusão não é automática.
 
 ### Critérios de curadoria
@@ -22,13 +22,9 @@ O All Skills é um catálogo comunitário de skills, ferramentas, bibliotecas e 
 - Diferencie documentação do autor de experiência própria. Use **Experimental** quando a compatibilidade ou eficácia não estiver demonstrada.
 - Não envie credenciais, dados privados, código de terceiros sem autorização nem instruções de exploração de sistemas sem permissão.
 - Ferramentas de segurança devem ser descritas no contexto defensivo, de laboratórios e auditorias autorizadas.
-- Mantenha a tabela e a categoria existentes. Proponha nova categoria apenas quando nenhuma servir. Ao alterar uma entrada, atualize o [catálogo em português](README.md) e o [catálogo em inglês](README.en.md), incluindo os índices quando necessário. Se não puder traduzir, indique isso no pull request para revisão.
+- Edite apenas a fonte `catalog/catalog.json`; preserve IDs estáveis, preencha os campos PT/EN e use null para licença não confirmada. Proponha nova categoria apenas quando nenhuma servir. Execute `python -m scripts.generate`, `python -m scripts.validate_catalog` e `python -m unittest discover -s tests -v` antes do PR. READMEs, llms.txt e docs/catalog.json são gerados. Se não puder traduzir, indique no PR para revisão.
 
-Formato:
-
-```markdown
-| [Nome](https://github.com/autor/projeto) | Tipo | O que faz | Quando vale usar; requisitos e limitações. |
-```
+Formato: consulte [schema.json](catalog/schema.json) e uma entrada existente. A licença MIT cobre apenas código e documentação originais do All Skills; projetos, modelos e assets externos mantêm seus termos.
 
 Ao relatar testes, informe versão/commit, sistema, agente, configuração relevante, resultado e limitações. Não é obrigatório instalar uma ferramenta para sugeri-la; deixe claro quando a avaliação foi apenas documental.
 
@@ -40,8 +36,10 @@ All Skills is a community catalog of skills, tools, libraries and frameworks. Su
 
 1. Check the [catalog](README.md) and existing issues for duplicates.
 2. [Suggest a tool](https://github.com/Caiobqz/All-skills-/issues/new?template=suggest-tool.md) or [report a correction](https://github.com/Caiobqz/All-skills-/issues/new?template=catalog-correction.md). English submissions are welcome.
-3. Alternatively, fork the repository, create a branch, edit the appropriate tables in [Portuguese](README.md) and [English](README.en.md), update category indexes when needed, and open a pull request to `main`. If you cannot translate an entry, flag it in the PR for review.
+3. Alternatively, fork the repository, create a branch, edit `catalog/catalog.json` with both languages, keep stable IDs and regenerate the outputs with `python -m scripts.generate`, and open a pull request to `main`. If you cannot translate an entry, flag it in the PR for review.
 4. Include an official link, purpose, practical use case, requirements, license status, limitations, costs and relevant risks. Identify supported environments, clients or runtimes where applicable; distinguish official support, community integrations and actual testing. Distinguish documented claims from actual tests. Keep unverified candidates marked Experimental.
 5. Do not share secrets, personal information, unauthorized third-party code or instructions for attacking systems without permission. Be respectful.
+
+Run `python -m scripts.validate_catalog`, `python -m scripts.generate --check` and `python -m unittest discover -s tests -v`. The MIT license covers only original repository code and documentation; upstream projects, models and assets retain their own terms.
 
 Entries are reviewed by the maintainer. Listing is not a security audit, endorsement or guarantee of compatibility. The catalog does not redistribute the listed projects or grant rights to their code.

@@ -7,7 +7,7 @@
 ## Verificação / Verification
 
 - [ ] Conferi duplicatas e a categoria / Checked duplicates and category.
-- [ ] Mantive a estrutura das tabelas / Preserved table format.
+- [ ] Atualizei a fonte JSON, regenerei os arquivos e executei as verificações / Updated canonical JSON, regenerated outputs and ran checks.
 - [ ] Registrei requisitos, licença (ou incerteza) e riscos relevantes / Documented requirements, license status and relevant risks.
 - [ ] Diferenciei os ambientes de IA suportados de compatibilidade não verificada, quando aplicável / Distinguished supported AI environments from unverified compatibility, where applicable.
 - [ ] Distingui documentação de testes reais / Distinguished documentation from testing.

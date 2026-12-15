@@ -44,7 +44,7 @@ Ferramentas de segurança e engenharia reversa: use apenas em ambientes próprio
 
 ## English
 
-Browse the [catalog](README.md), pick a category and follow the official upstream link. Check requirements, license, compatibility and permissions. Test one candidate at a time in an isolated environment with synthetic data. Compare the outcome against your baseline.
+Browse the [catalog](README.en.md), pick a category and follow the official upstream link. Check requirements, license, compatibility and permissions. Test one candidate at a time in an isolated environment with synthetic data. Compare the outcome against your baseline.
 
 The catalog is vendor-neutral. Use it with chat assistants, coding agents, multimodal systems, local models, API-based workflows or without AI. Examples are not a guarantee of direct compatibility. If the assistant cannot read GitHub, provide the relevant README excerpt. Chat-only assistants can advise; tool-enabled agents may act only within their actual capabilities and authorized permissions. Local models need an appropriate runtime and orchestration layer to use tools.
 
@@ -64,3 +64,26 @@ send data to third parties or modify my environment without my approval.
 ```
 
 The catalog is a directory, not an installer or security certification. Use security tools only in authorized environments. See [Contributing](CONTRIBUTING.md) to share corrections or test results.
+
+## Consulta local / Local search
+
+Clone the repository, open its root and use Python 3.11+ (no dependencies for offline search):
+
+```sh
+python -m scripts.search_catalog memory --limit 10
+python -m scripts.search_catalog playwright --environment MCP
+python -m scripts.validate_catalog
+python -m scripts.generate --check
+python -m unittest discover -s tests -v
+python -m http.server 8000 --bind 127.0.0.1 --directory docs
+```
+
+Open http://127.0.0.1:8000 in your browser. The site loads the generated catalog and sends no data to external services. To publish via GitHub Pages, a maintainer must select Settings → Pages → Deploy from a branch → main → /docs. Do not assume the public site is live until GitHub reports a successful deployment.
+
+### MCP (local stdio)
+
+Environment tags are discovery hints from documentation, not verified compatibility; empty tags do not imply incompatibility.
+
+The server exposes only search_catalog, list_categories and get_resource; it does not execute catalog tools, write files or make network requests. Create an isolated Python environment, review and install the official MCP SDK with `pip install -r requirements-mcp.txt`, then use `python -m scripts.serve_mcp` from the repository root. Configure the client with the absolute Python path and working directory or PYTHONPATH as supported by that client. No remote MCP service is provided. Client interoperability must be tested separately.
+
+O catálogo também pode ser pesquisado sem IA usando os comandos acima. Para GitHub Pages, o mantenedor deve habilitar a publicação nas configurações. O MCP é local e somente leitura; não instala nem executa ferramentas catalogadas.
