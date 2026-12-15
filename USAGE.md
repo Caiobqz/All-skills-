@@ -71,6 +71,7 @@ Clone the repository, open its root and use Python 3.11+ (no dependencies for of
 
 ```sh
 python -m scripts.search_catalog memory --limit 10
+python -m scripts.search_catalog playwright --environment MCP
 python -m scripts.validate_catalog
 python -m scripts.generate --check
 python -m unittest discover -s tests -v
@@ -81,6 +82,8 @@ Open http://127.0.0.1:8000 in your browser. The site loads the generated catalog
 
 ### MCP (local stdio)
 
-The server exposes only search_catalog, list_categories and get_resource; it does not execute catalog tools, write files or make network requests. Create an isolated Python environment, review and install the official MCP SDK with `pip install -r requirements-mcp.txt`, then use `python mcp/server.py` only with the repository root on PYTHONPATH, or preferably `python -m scripts.serve_mcp` from the repository root. Configure the client with the absolute Python path and working directory or PYTHONPATH as supported by that client. No remote MCP service is provided. Client interoperability must be tested separately.
+Environment tags are discovery hints from documentation, not verified compatibility; empty tags do not imply incompatibility.
+
+The server exposes only search_catalog, list_categories and get_resource; it does not execute catalog tools, write files or make network requests. Create an isolated Python environment, review and install the official MCP SDK with `pip install -r requirements-mcp.txt`, then use `python -m scripts.serve_mcp` from the repository root. Configure the client with the absolute Python path and working directory or PYTHONPATH as supported by that client. No remote MCP service is provided. Client interoperability must be tested separately.
 
 O catálogo também pode ser pesquisado sem IA usando os comandos acima. Para GitHub Pages, o mantenedor deve habilitar a publicação nas configurações. O MCP é local e somente leitura; não instala nem executa ferramentas catalogadas.

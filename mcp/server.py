@@ -2,13 +2,13 @@
 from scripts.search_catalog import search, categories, get_entry
 
 def main():
-    from mcp.server.fastmcp import FastMCP
-    server = FastMCP("All Skills")
+    from mcp.server.mcpserver import MCPServer
+    server = MCPServer("All Skills")
 
     @server.tool()
-    def search_catalog(query: str = "", category: str = "", limit: int = 20) -> list[dict]:
+    def search_catalog(query: str = "", category: str = "", limit: int = 20, environment: str = "") -> list[dict]:
         """Search local catalog text; category is a category ID. Results are documentary."""
-        return search(query, category, limit)
+        return search(query, category, limit, environment)
 
     @server.tool()
     def list_categories() -> list[dict]:
@@ -16,9 +16,9 @@ def main():
         return categories()
 
     @server.tool()
-    def get_resource(resource_id: str) -> dict | None:
+    def get_resource(resource_id: str) -> dict:
         """Return one catalog record, or null for an unknown ID."""
-        return get_entry(resource_id)
+        return {"resource": get_entry(resource_id)}
 
     server.run(transport="stdio")
 

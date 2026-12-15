@@ -16,3 +16,16 @@ jobs:
       - run: python3 -m scripts.validate_catalog
       - run: python3 -m scripts.generate --check
       - run: python3 -m unittest discover -s tests -v
+      - run: node --check docs/app.js
+  integration:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683 # v4.2.2
+        with:
+          persist-credentials: false
+      - run: python3 -m venv .venv
+      - run: .venv/bin/python -m pip install -r requirements-mcp.txt playwright==1.66.0
+      - run: .venv/bin/python tests/integration_mcp.py
+      - run: .venv/bin/python -m playwright install chromium
+      - run: .venv/bin/python tests/integration_site.py
