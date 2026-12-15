@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "metadata_note": "Documentary migration; review date refers to catalog metadata, not individual execution or complete license audit. Null license means unconfirmed. See upstream files for exact terms.",
+  "metadata_note": "Documentary migration; review date refers to catalog metadata, not individual execution or complete license audit. Null license means unconfirmed. See upstream files for exact terms. Environment tags are discovery hints from documentary sources, not compatibility guarantees; empty tags do not imply incompatibility.",
   "categories": [
     {
       "id": "agent-assisted-development",
@@ -114,7 +114,10 @@
       "compatibility_notes": {
         "pt": "Consulte os requisitos na fonte oficial e as limitações da entrada.",
         "en": "Check upstream requirements and the entry's limitations."
-      }
+      },
+      "environment_tags": [
+        "coding-agents"
+      ]
     },
     {
       "id": "dietrichgebert-ponytail",
@@ -141,7 +144,10 @@
       "compatibility_notes": {
         "pt": "Consulte os requisitos na fonte oficial e as limitações da entrada.",
         "en": "Check upstream requirements and the entry's limitations."
-      }
+      },
+      "environment_tags": [
+        "coding-agents"
+      ]
     },
     {
       "id": "ruvnet-ruflo",
@@ -168,7 +174,10 @@
       "compatibility_notes": {
         "pt": "Consulte os requisitos na fonte oficial e as limitações da entrada.",
         "en": "Check upstream requirements and the entry's limitations."
-      }
+      },
+      "environment_tags": [
+        "coding-agents"
+      ]
     },
     {
       "id": "pingdotgg-t3code",
@@ -195,7 +204,14 @@
       "compatibility_notes": {
         "pt": "Consulte os requisitos na fonte oficial e as limitações da entrada.",
         "en": "Check upstream requirements and the entry's limitations."
-      }
+      },
+      "environment_tags": [
+        "Claude Code",
+        "Codex",
+        "OpenCode",
+        "web",
+        "desktop"
+      ]
     },
     {
       "id": "github-spec-kit",
@@ -222,7 +238,11 @@
       "compatibility_notes": {
         "pt": "Consulte os requisitos na fonte oficial e as limitações da entrada.",
         "en": "Check upstream requirements and the entry's limitations."
-      }
+      },
+      "environment_tags": [
+        "coding-agents",
+        "Python"
+      ]
     },
     {
       "id": "pydantic-pydantic-ai",
@@ -249,7 +269,11 @@
       "compatibility_notes": {
         "pt": "Consulte os requisitos na fonte oficial e as limitações da entrada.",
         "en": "Check upstream requirements and the entry's limitations."
-      }
+      },
+      "environment_tags": [
+        "Python",
+        "API"
+      ]
     },
     {
       "id": "langchain-ai-langgraph",
@@ -276,7 +300,10 @@
       "compatibility_notes": {
         "pt": "Consulte os requisitos na fonte oficial e as limitações da entrada.",
         "en": "Check upstream requirements and the entry's limitations."
-      }
+      },
+      "environment_tags": [
+        "Python"
+      ]
     },
     {
       "id": "huggingface-smolagents",
@@ -303,7 +330,10 @@
       "compatibility_notes": {
         "pt": "Consulte os requisitos na fonte oficial e as limitações da entrada.",
         "en": "Check upstream requirements and the entry's limitations."
-      }
+      },
+      "environment_tags": [
+        "Python"
+      ]
     },
     {
       "id": "nousresearch-hermes-agent",
@@ -330,7 +360,8 @@
       "compatibility_notes": {
         "pt": "Consulte os requisitos na fonte oficial e as limitações da entrada.",
         "en": "Check upstream requirements and the entry's limitations."
-      }
+      },
+      "environment_tags": []
     },
     {
       "id": "openclaw-openclaw",
@@ -357,7 +388,10 @@
       "compatibility_notes": {
         "pt": "Consulte os requisitos na fonte oficial e as limitações da entrada.",
         "en": "Check upstream requirements and the entry's limitations."
-      }
+      },
+      "environment_tags": [
+        "self-hosted"
+      ]
     },
     {
       "id": "multica-ai-multica",
@@ -384,7 +418,13 @@
       "compatibility_notes": {
         "pt": "Consulte os requisitos na fonte oficial e as limitações da entrada.",
         "en": "Check upstream requirements and the entry's limitations."
-      }
+      },
+      "environment_tags": [
+        "Claude Code",
+        "Codex",
+        "Antigravity",
+        "self-hosted"
+      ]
     },
     {
       "id": "primeintellect-ai-prime-agent",
@@ -411,7 +451,10 @@
       "compatibility_notes": {
         "pt": "Consulte os requisitos na fonte oficial e as limitações da entrada.",
         "en": "Check upstream requirements and the entry's limitations."
-      }
+      },
+      "environment_tags": [
+        "coding-agents"
+      ]
     },
     {
       "id": "cloudflare-cloudflare-os",
@@ -438,7 +481,10 @@
       "compatibility_notes": {
         "pt": "Consulte os requisitos na fonte oficial e as limitações da entrada.",
         "en": "Check upstream requirements and the entry's limitations."
-      }
+      },
+      "environment_tags": [
+        "Cloudflare Workers"
+      ]
     },
     {
       "id": "agentskills-agentskills",
@@ -465,7 +511,10 @@
       "compatibility_notes": {
         "pt": "Consulte os requisitos na fonte oficial e as limitações da entrada.",
         "en": "Check upstream requirements and the entry's limitations."
-      }
+      },
+      "environment_tags": [
+        "Agent Skills"
+      ]
     },
     {
       "id": "anthropics-skills",
@@ -492,7 +541,11 @@
       "compatibility_notes": {
         "pt": "Consulte os requisitos na fonte oficial e as limitações da entrada.",
         "en": "Check upstream requirements and the entry's limitations."
-      }
+      },
+      "environment_tags": [
+        "Claude",
+        "Agent Skills"
+      ]
     },
     {
       "id": "modelcontextprotocol-servers",
@@ -519,7 +572,10 @@
       "compatibility_notes": {
         "pt": "Consulte os requisitos na fonte oficial e as limitações da entrada.",
         "en": "Check upstream requirements and the entry's limitations."
-      }
+      },
+      "environment_tags": [
+        "MCP"
+      ]
     },
     {
       "id": "berriai-litellm",
@@ -546,7 +602,11 @@
       "compatibility_notes": {
         "pt": "Consulte os requisitos na fonte oficial e as limitações da entrada.",
         "en": "Check upstream requirements and the entry's limitations."
-      }
+      },
+      "environment_tags": [
+        "Python",
+        "API"
+      ]
     },
     {
       "id": "mattpocock-skills",
@@ -573,7 +633,11 @@
       "compatibility_notes": {
         "pt": "Consulte os requisitos na fonte oficial e as limitações da entrada.",
         "en": "Check upstream requirements and the entry's limitations."
-      }
+      },
+      "environment_tags": [
+        "coding-agents",
+        "Agent Skills"
+      ]
     },
     {
       "id": "graphify-labs-graphify",
@@ -600,7 +664,13 @@
       "compatibility_notes": {
         "pt": "Consulte os requisitos na fonte oficial e as limitações da entrada.",
         "en": "Check upstream requirements and the entry's limitations."
-      }
+      },
+      "environment_tags": [
+        "Claude Code",
+        "Codex",
+        "Cursor",
+        "Gemini CLI"
+      ]
     },
     {
       "id": "headroomlabs-ai-headroom",
@@ -627,7 +697,10 @@
       "compatibility_notes": {
         "pt": "Consulte os requisitos na fonte oficial e as limitações da entrada.",
         "en": "Check upstream requirements and the entry's limitations."
-      }
+      },
+      "environment_tags": [
+        "MCP"
+      ]
     },
     {
       "id": "jingyaogong-minimind",
@@ -654,7 +727,13 @@
       "compatibility_notes": {
         "pt": "Consulte os requisitos na fonte oficial e as limitações da entrada.",
         "en": "Check upstream requirements and the entry's limitations."
-      }
+      },
+      "environment_tags": [
+        "Python",
+        "Ollama",
+        "llama.cpp",
+        "vLLM"
+      ]
     },
     {
       "id": "unslothai-unsloth",
@@ -681,7 +760,10 @@
       "compatibility_notes": {
         "pt": "Consulte os requisitos na fonte oficial e as limitações da entrada.",
         "en": "Check upstream requirements and the entry's limitations."
-      }
+      },
+      "environment_tags": [
+        "Python"
+      ]
     },
     {
       "id": "huggingface-transformers",
@@ -708,7 +790,10 @@
       "compatibility_notes": {
         "pt": "Consulte os requisitos na fonte oficial e as limitações da entrada.",
         "en": "Check upstream requirements and the entry's limitations."
-      }
+      },
+      "environment_tags": [
+        "Python"
+      ]
     },
     {
       "id": "mem0ai-mem0",
@@ -735,7 +820,10 @@
       "compatibility_notes": {
         "pt": "Consulte os requisitos na fonte oficial e as limitações da entrada.",
         "en": "Check upstream requirements and the entry's limitations."
-      }
+      },
+      "environment_tags": [
+        "Python"
+      ]
     },
     {
       "id": "qdrant-qdrant",
@@ -762,7 +850,11 @@
       "compatibility_notes": {
         "pt": "Consulte os requisitos na fonte oficial e as limitações da entrada.",
         "en": "Check upstream requirements and the entry's limitations."
-      }
+      },
+      "environment_tags": [
+        "self-hosted",
+        "API"
+      ]
     },
     {
       "id": "docling-project-docling",
@@ -789,7 +881,10 @@
       "compatibility_notes": {
         "pt": "Consulte os requisitos na fonte oficial e as limitações da entrada.",
         "en": "Check upstream requirements and the entry's limitations."
-      }
+      },
+      "environment_tags": [
+        "Python"
+      ]
     },
     {
       "id": "microsoft-markitdown",
@@ -816,7 +911,10 @@
       "compatibility_notes": {
         "pt": "Consulte os requisitos na fonte oficial e as limitações da entrada.",
         "en": "Check upstream requirements and the entry's limitations."
-      }
+      },
+      "environment_tags": [
+        "Python"
+      ]
     },
     {
       "id": "garrytan-gbrain",
@@ -843,7 +941,11 @@
       "compatibility_notes": {
         "pt": "Consulte os requisitos na fonte oficial e as limitações da entrada.",
         "en": "Check upstream requirements and the entry's limitations."
-      }
+      },
+      "environment_tags": [
+        "Hermes Agent",
+        "OpenClaw"
+      ]
     },
     {
       "id": "volcengine-openviking",
@@ -870,7 +972,8 @@
       "compatibility_notes": {
         "pt": "Consulte os requisitos na fonte oficial e as limitações da entrada.",
         "en": "Check upstream requirements and the entry's limitations."
-      }
+      },
+      "environment_tags": []
     },
     {
       "id": "hindsightai-hindsight",
@@ -897,7 +1000,8 @@
       "compatibility_notes": {
         "pt": "Consulte os requisitos na fonte oficial e as limitações da entrada.",
         "en": "Check upstream requirements and the entry's limitations."
-      }
+      },
+      "environment_tags": []
     },
     {
       "id": "promptfoo-promptfoo",
@@ -924,7 +1028,11 @@
       "compatibility_notes": {
         "pt": "Consulte os requisitos na fonte oficial e as limitações da entrada.",
         "en": "Check upstream requirements and the entry's limitations."
-      }
+      },
+      "environment_tags": [
+        "CLI",
+        "CI"
+      ]
     },
     {
       "id": "langfuse-langfuse",
@@ -951,7 +1059,10 @@
       "compatibility_notes": {
         "pt": "Consulte os requisitos na fonte oficial e as limitações da entrada.",
         "en": "Check upstream requirements and the entry's limitations."
-      }
+      },
+      "environment_tags": [
+        "self-hosted"
+      ]
     },
     {
       "id": "ollama-ollama",
@@ -978,7 +1089,11 @@
       "compatibility_notes": {
         "pt": "Consulte os requisitos na fonte oficial e as limitações da entrada.",
         "en": "Check upstream requirements and the entry's limitations."
-      }
+      },
+      "environment_tags": [
+        "local",
+        "API"
+      ]
     },
     {
       "id": "ggml-org-llama-cpp",
@@ -1005,7 +1120,10 @@
       "compatibility_notes": {
         "pt": "Consulte os requisitos na fonte oficial e as limitações da entrada.",
         "en": "Check upstream requirements and the entry's limitations."
-      }
+      },
+      "environment_tags": [
+        "local"
+      ]
     },
     {
       "id": "open-webui-open-webui",
@@ -1032,7 +1150,12 @@
       "compatibility_notes": {
         "pt": "Consulte os requisitos na fonte oficial e as limitações da entrada.",
         "en": "Check upstream requirements and the entry's limitations."
-      }
+      },
+      "environment_tags": [
+        "Ollama",
+        "self-hosted",
+        "API"
+      ]
     },
     {
       "id": "vllm-project-vllm",
@@ -1059,7 +1182,11 @@
       "compatibility_notes": {
         "pt": "Consulte os requisitos na fonte oficial e as limitações da entrada.",
         "en": "Check upstream requirements and the entry's limitations."
-      }
+      },
+      "environment_tags": [
+        "Python",
+        "API"
+      ]
     },
     {
       "id": "sgl-project-sglang",
@@ -1086,7 +1213,11 @@
       "compatibility_notes": {
         "pt": "Consulte os requisitos na fonte oficial e as limitações da entrada.",
         "en": "Check upstream requirements and the entry's limitations."
-      }
+      },
+      "environment_tags": [
+        "Python",
+        "API"
+      ]
     },
     {
       "id": "elementalsouls-claude-bughunter",
@@ -1113,7 +1244,11 @@
       "compatibility_notes": {
         "pt": "Consulte os requisitos na fonte oficial e as limitações da entrada.",
         "en": "Check upstream requirements and the entry's limitations."
-      }
+      },
+      "environment_tags": [
+        "Claude Code",
+        "Codex"
+      ]
     },
     {
       "id": "baarai-artex",
@@ -1140,7 +1275,12 @@
       "compatibility_notes": {
         "pt": "Consulte os requisitos na fonte oficial e as limitações da entrada.",
         "en": "Check upstream requirements and the entry's limitations."
-      }
+      },
+      "environment_tags": [
+        "Ollama",
+        "self-hosted",
+        "API"
+      ]
     },
     {
       "id": "cloudflare-security-audit-skill",
@@ -1167,7 +1307,11 @@
       "compatibility_notes": {
         "pt": "Consulte os requisitos na fonte oficial e as limitações da entrada.",
         "en": "Check upstream requirements and the entry's limitations."
-      }
+      },
+      "environment_tags": [
+        "coding-agents",
+        "Node.js"
+      ]
     },
     {
       "id": "morluto-rea",
@@ -1194,7 +1338,12 @@
       "compatibility_notes": {
         "pt": "Consulte os requisitos na fonte oficial e as limitações da entrada.",
         "en": "Check upstream requirements and the entry's limitations."
-      }
+      },
+      "environment_tags": [
+        "MCP",
+        "Node.js",
+        "CLI"
+      ]
     },
     {
       "id": "gitleaks-gitleaks",
@@ -1221,7 +1370,11 @@
       "compatibility_notes": {
         "pt": "Consulte os requisitos na fonte oficial e as limitações da entrada.",
         "en": "Check upstream requirements and the entry's limitations."
-      }
+      },
+      "environment_tags": [
+        "CLI",
+        "CI"
+      ]
     },
     {
       "id": "aquasecurity-trivy",
@@ -1248,7 +1401,11 @@
       "compatibility_notes": {
         "pt": "Consulte os requisitos na fonte oficial e as limitações da entrada.",
         "en": "Check upstream requirements and the entry's limitations."
-      }
+      },
+      "environment_tags": [
+        "CLI",
+        "CI"
+      ]
     },
     {
       "id": "pierridotite-mobile-agent-testers",
@@ -1275,7 +1432,13 @@
       "compatibility_notes": {
         "pt": "Consulte os requisitos na fonte oficial e as limitações da entrada.",
         "en": "Check upstream requirements and the entry's limitations."
-      }
+      },
+      "environment_tags": [
+        "Claude Code",
+        "CI",
+        "Android",
+        "iOS"
+      ]
     },
     {
       "id": "browser-use-browser-use",
@@ -1302,7 +1465,11 @@
       "compatibility_notes": {
         "pt": "Consulte os requisitos na fonte oficial e as limitações da entrada.",
         "en": "Check upstream requirements and the entry's limitations."
-      }
+      },
+      "environment_tags": [
+        "Python",
+        "web"
+      ]
     },
     {
       "id": "microsoft-playwright",
@@ -1329,7 +1496,11 @@
       "compatibility_notes": {
         "pt": "Consulte os requisitos na fonte oficial e as limitações da entrada.",
         "en": "Check upstream requirements and the entry's limitations."
-      }
+      },
+      "environment_tags": [
+        "web",
+        "CI"
+      ]
     },
     {
       "id": "microsoft-playwright-mcp",
@@ -1356,7 +1527,11 @@
       "compatibility_notes": {
         "pt": "Consulte os requisitos na fonte oficial e as limitações da entrada.",
         "en": "Check upstream requirements and the entry's limitations."
-      }
+      },
+      "environment_tags": [
+        "MCP",
+        "web"
+      ]
     },
     {
       "id": "k-dense-ai-scientific-agent-skills",
@@ -1383,7 +1558,10 @@
       "compatibility_notes": {
         "pt": "Consulte os requisitos na fonte oficial e as limitações da entrada.",
         "en": "Check upstream requirements and the entry's limitations."
-      }
+      },
+      "environment_tags": [
+        "Agent Skills"
+      ]
     },
     {
       "id": "op7418-guizang-game-skill",
@@ -1410,7 +1588,14 @@
       "compatibility_notes": {
         "pt": "Consulte os requisitos na fonte oficial e as limitações da entrada.",
         "en": "Check upstream requirements and the entry's limitations."
-      }
+      },
+      "environment_tags": [
+        "coding-agents",
+        "Claude Code",
+        "Codex",
+        "Node.js",
+        "web"
+      ]
     },
     {
       "id": "godotengine-godot",
@@ -1437,7 +1622,10 @@
       "compatibility_notes": {
         "pt": "Consulte os requisitos na fonte oficial e as limitações da entrada.",
         "en": "Check upstream requirements and the entry's limitations."
-      }
+      },
+      "environment_tags": [
+        "desktop"
+      ]
     },
     {
       "id": "lottiefiles-motion-design-skill",
@@ -1464,7 +1652,8 @@
       "compatibility_notes": {
         "pt": "Consulte os requisitos na fonte oficial e as limitações da entrada.",
         "en": "Check upstream requirements and the entry's limitations."
-      }
+      },
+      "environment_tags": []
     },
     {
       "id": "niazmorshed2007-reanimate",
@@ -1491,7 +1680,10 @@
       "compatibility_notes": {
         "pt": "Consulte os requisitos na fonte oficial e as limitações da entrada.",
         "en": "Check upstream requirements and the entry's limitations."
-      }
+      },
+      "environment_tags": [
+        "Claude Code"
+      ]
     },
     {
       "id": "tejashmakwana-motionmaxxing",
@@ -1518,7 +1710,8 @@
       "compatibility_notes": {
         "pt": "Consulte os requisitos na fonte oficial e as limitações da entrada.",
         "en": "Check upstream requirements and the entry's limitations."
-      }
+      },
+      "environment_tags": []
     },
     {
       "id": "vincentwei1021-mg-styles-15",
@@ -1545,7 +1738,8 @@
       "compatibility_notes": {
         "pt": "Consulte os requisitos na fonte oficial e as limitações da entrada.",
         "en": "Check upstream requirements and the entry's limitations."
-      }
+      },
+      "environment_tags": []
     },
     {
       "id": "alchaincyf-huashu-art-motion",
@@ -1572,7 +1766,8 @@
       "compatibility_notes": {
         "pt": "Consulte os requisitos na fonte oficial e as limitações da entrada.",
         "en": "Check upstream requirements and the entry's limitations."
-      }
+      },
+      "environment_tags": []
     },
     {
       "id": "alexgreensh-anidoodle",
@@ -1599,7 +1794,8 @@
       "compatibility_notes": {
         "pt": "Consulte os requisitos na fonte oficial e as limitações da entrada.",
         "en": "Check upstream requirements and the entry's limitations."
-      }
+      },
+      "environment_tags": []
     },
     {
       "id": "cocopon-tweakpane",
@@ -1626,7 +1822,10 @@
       "compatibility_notes": {
         "pt": "Consulte os requisitos na fonte oficial e as limitações da entrada.",
         "en": "Check upstream requirements and the entry's limitations."
-      }
+      },
+      "environment_tags": [
+        "JavaScript"
+      ]
     },
     {
       "id": "remotion-dev-skills",
@@ -1653,7 +1852,10 @@
       "compatibility_notes": {
         "pt": "Consulte os requisitos na fonte oficial e as limitações da entrada.",
         "en": "Check upstream requirements and the entry's limitations."
-      }
+      },
+      "environment_tags": [
+        "React"
+      ]
     },
     {
       "id": "leonxlnx-cinetic",
@@ -1680,7 +1882,10 @@
       "compatibility_notes": {
         "pt": "Consulte os requisitos na fonte oficial e as limitações da entrada.",
         "en": "Check upstream requirements and the entry's limitations."
-      }
+      },
+      "environment_tags": [
+        "coding-agents"
+      ]
     },
     {
       "id": "ffmpeg-ffmpeg",
@@ -1707,7 +1912,10 @@
       "compatibility_notes": {
         "pt": "Consulte os requisitos na fonte oficial e as limitações da entrada.",
         "en": "Check upstream requirements and the entry's limitations."
-      }
+      },
+      "environment_tags": [
+        "CLI"
+      ]
     },
     {
       "id": "storytold-effectcraft",
@@ -1734,7 +1942,8 @@
       "compatibility_notes": {
         "pt": "Consulte os requisitos na fonte oficial e as limitações da entrada.",
         "en": "Check upstream requirements and the entry's limitations."
-      }
+      },
+      "environment_tags": []
     },
     {
       "id": "manimcommunity-manim",
@@ -1761,7 +1970,10 @@
       "compatibility_notes": {
         "pt": "Consulte os requisitos na fonte oficial e as limitações da entrada.",
         "en": "Check upstream requirements and the entry's limitations."
-      }
+      },
+      "environment_tags": [
+        "Python"
+      ]
     },
     {
       "id": "heygen-com-hyperframes",
@@ -1788,7 +2000,12 @@
       "compatibility_notes": {
         "pt": "Consulte os requisitos na fonte oficial e as limitações da entrada.",
         "en": "Check upstream requirements and the entry's limitations."
-      }
+      },
+      "environment_tags": [
+        "Claude Code",
+        "Codex",
+        "web"
+      ]
     },
     {
       "id": "el4cteo-blender-skills",
@@ -1815,7 +2032,15 @@
       "compatibility_notes": {
         "pt": "Consulte os requisitos na fonte oficial e as limitações da entrada.",
         "en": "Check upstream requirements and the entry's limitations."
-      }
+      },
+      "environment_tags": [
+        "Claude Code",
+        "Codex",
+        "Cursor",
+        "Gemini CLI",
+        "GitHub Copilot",
+        "Blender"
+      ]
     },
     {
       "id": "pmndrs-react-postprocessing",
@@ -1842,7 +2067,11 @@
       "compatibility_notes": {
         "pt": "Consulte os requisitos na fonte oficial e as limitações da entrada.",
         "en": "Check upstream requirements and the entry's limitations."
-      }
+      },
+      "environment_tags": [
+        "JavaScript",
+        "React"
+      ]
     },
     {
       "id": "alchemist0823-three-quarks",
@@ -1869,7 +2098,10 @@
       "compatibility_notes": {
         "pt": "Consulte os requisitos na fonte oficial e as limitações da entrada.",
         "en": "Check upstream requirements and the entry's limitations."
-      }
+      },
+      "environment_tags": [
+        "JavaScript"
+      ]
     },
     {
       "id": "comfy-org-comfyui",
@@ -1896,7 +2128,11 @@
       "compatibility_notes": {
         "pt": "Consulte os requisitos na fonte oficial e as limitações da entrada.",
         "en": "Check upstream requirements and the entry's limitations."
-      }
+      },
+      "environment_tags": [
+        "local",
+        "web"
+      ]
     },
     {
       "id": "huggingface-diffusers",
@@ -1923,7 +2159,10 @@
       "compatibility_notes": {
         "pt": "Consulte os requisitos na fonte oficial e as limitações da entrada.",
         "en": "Check upstream requirements and the entry's limitations."
-      }
+      },
+      "environment_tags": [
+        "Python"
+      ]
     },
     {
       "id": "librosa-librosa",
@@ -1950,7 +2189,10 @@
       "compatibility_notes": {
         "pt": "Consulte os requisitos na fonte oficial e as limitações da entrada.",
         "en": "Check upstream requirements and the entry's limitations."
-      }
+      },
+      "environment_tags": [
+        "Python"
+      ]
     },
     {
       "id": "m-bain-whisperx",
@@ -1977,7 +2219,10 @@
       "compatibility_notes": {
         "pt": "Consulte os requisitos na fonte oficial e as limitações da entrada.",
         "en": "Check upstream requirements and the entry's limitations."
-      }
+      },
+      "environment_tags": [
+        "Python"
+      ]
     },
     {
       "id": "openverse",
@@ -2004,7 +2249,11 @@
       "compatibility_notes": {
         "pt": "Consulte os requisitos na fonte oficial e as limitações da entrada.",
         "en": "Check upstream requirements and the entry's limitations."
-      }
+      },
+      "environment_tags": [
+        "API",
+        "web"
+      ]
     },
     {
       "id": "agent-wikis",
@@ -2031,7 +2280,11 @@
       "compatibility_notes": {
         "pt": "Consulte os requisitos na fonte oficial e as limitações da entrada.",
         "en": "Check upstream requirements and the entry's limitations."
-      }
+      },
+      "environment_tags": [
+        "MCP",
+        "web"
+      ]
     },
     {
       "id": "tonbistudio-aigarage-plugin",
@@ -2058,7 +2311,14 @@
       "compatibility_notes": {
         "pt": "Consulte os requisitos na fonte oficial e as limitações da entrada.",
         "en": "Check upstream requirements and the entry's limitations."
-      }
+      },
+      "environment_tags": [
+        "Claude Code",
+        "Codex",
+        "Cursor",
+        "Hermes Agent",
+        "MCP"
+      ]
     }
   ]
 }

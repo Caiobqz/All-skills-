@@ -31,12 +31,19 @@ class CatalogTests(unittest.TestCase):
         data["entries"][0]["test_evidence"] = []
         self.assertTrue(validate(data))
 
+    def test_missing_license_does_not_allow_empty_localization(self):
+        data = copy.deepcopy(self.data)
+        data["entries"][0]["license"] = None
+        data["entries"][0]["pt"]["description"] = None
+        self.assertTrue(validate(data))
+
     def test_unsafe_urls_rejected(self):
         for url in ["http://github.com/a/b", "https://github.com@localhost/a/b", "https://github.com/a/..", "https://127.0.0.1/", "https://github.com/a/b?token=x"]:
             self.assertFalse(allowed_url(url))
 
     def test_search(self):
         self.assertTrue(search("playwright"))
+        self.assertEqual([x["name"] for x in search("playwright", environment="MCP")], ["Playwright MCP"])
         self.assertEqual(search("zzzyyxxx-not-found"), [])
         self.assertEqual(len(search(limit=1)), 1)
         self.assertLessEqual(len(search(limit=1000)), 50)

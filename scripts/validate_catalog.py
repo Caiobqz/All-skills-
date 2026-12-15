@@ -35,6 +35,8 @@ def validate(data):
     ids, urls = set(), set()
     for x in entries:
         id_ = x["id"]
+        tags = x.get("environment_tags")
+        require(isinstance(tags, list) and all(isinstance(t, str) and t.strip() for t in tags) and len(tags) == len(set(tags)), f"Invalid environment tags: {id_}")
         require(bool(ID.fullmatch(id_)), f"Invalid ID: {id_}")
         require(id_ not in ids, f"Duplicate ID: {id_}")
         ids.add(id_)
@@ -53,9 +55,10 @@ def validate(data):
             datetime.date.fromisoformat(x["metadata_reviewed_on"])
         except (ValueError, TypeError):
             errors.append(f"Invalid metadata review date: {id_}")
-        for value in [x["name"], x["license"]] + [x[l][k] for l in ("pt", "en") for k in ("type", "description", "usage")]:
-            if value is None and x["license"] is None:
-                continue
+        values = [x["name"]] + [x[l][k] for l in ("pt", "en") for k in ("type", "description", "usage")]
+        if x["license"] is not None:
+            values.append(x["license"])
+        for value in values:
             require(isinstance(value, str) and bool(value.strip()) and not any(t in value for t in "\r\n|<>"), f"Unsafe or empty Markdown cell: {id_}")
         require(bool(x["name"]) and all(z not in x["name"] for z in "[]"), f"Invalid name: {id_}")
         for lang in ("pt", "en"):

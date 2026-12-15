@@ -63,7 +63,8 @@
           "test_evidence",
           "metadata_reviewed_on",
           "compatibility_verified",
-          "compatibility_notes"
+          "compatibility_notes",
+          "environment_tags"
         ],
         "properties": {
           "id": {
@@ -178,6 +179,14 @@
                 "type": "string",
                 "minLength": 1
               }
+            }
+          },
+          "environment_tags": {
+            "type": "array",
+            "uniqueItems": true,
+            "items": {
+              "type": "string",
+              "minLength": 1
             }
           }
         }
