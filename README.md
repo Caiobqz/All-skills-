@@ -1,10 +1,27 @@
 # All Skills
 
+**Idioma: Português (Brasil) (atual) · [English — full catalog](README.en.md)**
+
+[Guia de uso](USAGE.md) · [Como contribuir](CONTRIBUTING.md) · [Sugerir ferramenta](https://github.com/Caiobqz/All-skills-/issues/new?template=suggest-tool.md)
+
 Catálogo comunitário de skills, ferramentas, bibliotecas, frameworks e recursos para inteligência artificial, desenvolvimento de software, segurança, aprendizado e criação digital.
 
 **Para pessoas e IAs, independentemente de fornecedor ou modelo.** O All Skills ajuda estudantes, desenvolvedores, pesquisadores, criadores e equipes a descobrir recursos para suas tarefas, seja com assistentes de chat, agentes de programação, agentes autônomos, integrações via API ou modelos locais. Também pode ser consultado sem usar IA.
 
 **Como ler:** a coluna **Tipo** separa instruções para agentes de ferramentas que executam trabalho. “Experimental” indica um candidato para teste isolado, não uma recomendação de instalação. Os links apontam para as fontes originais. Esta é uma curadoria documental, não um atestado de segurança, qualidade ou compatibilidade com todo ambiente.
+
+## Explore por categoria
+
+- [Desenvolvimento com agentes](#desenvolvimento-com-agentes) — 5
+- [Leitura de código e contexto](#leitura-de-código-e-contexto) — 2
+- [Inteligência artificial e treinamento de LLMs](#inteligência-artificial-e-treinamento-de-llms) — 1
+- [Cibersegurança e auditoria](#cibersegurança-e-auditoria) — 4
+- [Testes automatizados e qualidade de software](#testes-automatizados-e-qualidade-de-software) — 1
+- [Desenvolvimento de jogos](#desenvolvimento-de-jogos) — 1
+- [Motion design e interfaces](#motion-design-e-interfaces) — 7
+- [Vídeo, composição e animação didática](#vídeo-composição-e-animação-didática) — 5
+- [3D e efeitos em tempo real](#3d-e-efeitos-em-tempo-real) — 3
+- [Áudio, legendas e acervo](#áudio-legendas-e-acervo) — 3
 
 ## Use e participe / Use and contribute
 
@@ -20,7 +37,7 @@ O catálogo é aberto à consulta pública e recebe sugestões da comunidade. N�
 
 Relatos de testes, requisitos de compatibilidade e limitações são especialmente úteis. As sugestões passam por revisão do mantenedor. Se o catálogo for útil, considere dar uma estrela para acompanhá-lo.
 
-**English:** All Skills is a community-curated, vendor-neutral directory of AI skills, tools, libraries, frameworks and resources for learners, developers, researchers, creators and teams. Use it with chat assistants, coding agents, autonomous agents, APIs or local models, or browse it yourself. Direct execution and integration depend on each environment; listing does not imply universal compatibility. Browse the categories below, read the upstream documentation and test candidates safely. English contributions are welcome. See the [usage guide](USAGE.md#english) and [contribution guide](CONTRIBUTING.md#english). The main catalog is currently in Brazilian Portuguese.
+**English:** All Skills is a community-curated, vendor-neutral directory of AI skills, tools, libraries, frameworks and resources for learners, developers, researchers, creators and teams. Use it with chat assistants, coding agents, autonomous agents, APIs or local models, or browse it yourself. Direct execution and integration depend on each environment; listing does not imply universal compatibility. Browse the categories below, read the upstream documentation and test candidates safely. English contributions are welcome. See the [usage guide](USAGE.md#english) and [contribution guide](CONTRIBUTING.md#english). Read the [complete English catalog](README.en.md).
 
 ## Para diferentes ambientes de IA
 
