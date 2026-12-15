@@ -487,6 +487,51 @@
       ]
     },
     {
+      "id": "stablyai-orca",
+      "name": "Orca",
+      "url": "https://github.com/stablyai/orca",
+      "category": "agent-assisted-development",
+      "pt": {
+        "type": "IDE e plataforma de orquestração de agentes",
+        "description": "Gerencia agentes de programação em chat ou terminal, com worktrees Git paralelas, coordenação de agentes, revisão de diffs, automações, bots e execução local ou remota. Oferece aplicativo móvel de acompanhamento e integrações com GitHub, Linear e Slack.",
+        "usage": "Experimental. Use para coordenar tarefas em múltiplos agentes e máquinas, com revisão humana. Disponível para Windows, macOS e Linux, com aplicativo iOS e Android. Requer agentes CLI instalados e autenticados conforme o fluxo; bots documentados usam Claude Code ou Codex. Revise permissões, telemetria, credenciais, custos e acesso remoto. Worktrees não substituem sandbox."
+      },
+      "en": {
+        "type": "Agent IDE and orchestration platform",
+        "description": "Manages coding agents in chat or terminal, with parallel Git worktrees, agent coordination, diff review, automation, bots and local or remote execution. Provides a mobile companion and GitHub, Linear and Slack integrations.",
+        "usage": "Experimental. Use to coordinate tasks across agents and machines with human review. Available for Windows, macOS and Linux, with iOS and Android companion apps. Requires installed and authenticated CLI agents as appropriate; documented bots use Claude Code or Codex. Review permissions, telemetry, credentials, costs and remote access. Worktrees are not a substitute for sandboxing."
+      },
+      "license": "MIT",
+      "license_source": "https://github.com/stablyai/orca",
+      "review_level": "documentary",
+      "experimental": true,
+      "test_evidence": [],
+      "metadata_reviewed_on": "2026-12-15",
+      "compatibility_verified": false,
+      "compatibility_notes": {
+        "pt": "O README declara suporte a agentes CLI em geral, incluindo Claude Code, Codex, Cursor, GitHub Copilot, OpenCode, Hermes Agent, Grok e Qwen Code; recursos nativos podem variar por agente. Não testado pelo All Skills.",
+        "en": "The README claims general CLI agent support, including Claude Code, Codex, Cursor, GitHub Copilot, OpenCode, Hermes Agent, Grok and Qwen Code; native features may differ by agent. Not tested by All Skills."
+      },
+      "environment_tags": [
+        "coding-agents",
+        "Claude Code",
+        "Codex",
+        "Cursor",
+        "GitHub Copilot",
+        "OpenCode",
+        "Hermes Agent",
+        "Grok",
+        "Qwen Code",
+        "CLI",
+        "desktop",
+        "Windows",
+        "macOS",
+        "Linux",
+        "Android",
+        "iOS"
+      ]
+    },
+    {
       "id": "agentskills-agentskills",
       "name": "Agent Skills",
       "url": "https://github.com/agentskills/agentskills",

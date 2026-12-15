@@ -14,7 +14,7 @@
 
 ## Browse by category
 
-- [Agent-assisted development](#agent-assisted-development) — 13
+- [Agent-assisted development](#agent-assisted-development) — 14
 - [Skills, protocols and interoperability](#skills-protocols-and-interoperability) — 5
 - [Code understanding and context](#code-understanding-and-context) — 2
 - [Artificial intelligence and LLM training](#artificial-intelligence-and-llm-training) — 3
@@ -72,6 +72,7 @@ These are examples of environments, not verified integrations. Skills may requir
 | [Multica](https://github.com/multica-ai/multica) | Agent workspace | Centralizes tasks and collaboration between people and coding agents on a shared board. | Experimental. Use to coordinate teams and compatible agents; review remote access, credentials and version-specific license. | Multica License (Apache-2.0 plus additional conditions; separate enterprise terms) |
 | [Prime Agent](https://github.com/PrimeIntellect-ai/prime-agent) | Coding agent | Uses a recursive language model architecture and persistent execution environment for long-running tasks. | Experimental. Evaluate in isolated tasks with budgets, execution limits and human approval. Check license and provider support. | MIT |
 | [Cloudflare OS](https://github.com/cloudflare/cloudflare-os) | AI productivity workspace | Cloudflare Workers-based platform for documents, apps and agents using organizational context. | Experimental. Evaluate for team workflows; requires infrastructure and access, cost and privacy configuration. Apache 2.0. | Apache-2.0 |
+| [Orca](https://github.com/stablyai/orca) | Agent IDE and orchestration platform | Manages coding agents in chat or terminal, with parallel Git worktrees, agent coordination, diff review, automation, bots and local or remote execution. Provides a mobile companion and GitHub, Linear and Slack integrations. | Experimental. Use to coordinate tasks across agents and machines with human review. Available for Windows, macOS and Linux, with iOS and Android companion apps. Requires installed and authenticated CLI agents as appropriate; documented bots use Claude Code or Codex. Review permissions, telemetry, credentials, costs and remote access. Worktrees are not a substitute for sandboxing. | MIT |
 
 ## Skills, protocols and interoperability
 
