@@ -12,22 +12,23 @@ Catálogo comunitário de skills, ferramentas, bibliotecas, frameworks e recurso
 
 ## Explore por categoria
 
-- [Desenvolvimento com agentes](#desenvolvimento-com-agentes) — 8
-- [Skills, protocolos e interoperabilidade](#skills-protocolos-e-interoperabilidade) — 4
+- [Desenvolvimento com agentes](#desenvolvimento-com-agentes) — 13
+- [Skills, protocolos e interoperabilidade](#skills-protocolos-e-interoperabilidade) — 5
 - [Leitura de código e contexto](#leitura-de-código-e-contexto) — 2
-- [Inteligência artificial e treinamento de LLMs](#inteligência-artificial-e-treinamento-de-llms) — 1
-- [Memória, busca e processamento de documentos](#memória-busca-e-processamento-de-documentos) — 4
+- [Inteligência artificial e treinamento de LLMs](#inteligência-artificial-e-treinamento-de-llms) — 3
+- [Memória, busca e processamento de documentos](#memória-busca-e-processamento-de-documentos) — 7
 - [Avaliação e observabilidade de IA](#avaliação-e-observabilidade-de-ia) — 2
-- [Execução local e interfaces de IA](#execução-local-e-interfaces-de-ia) — 3
+- [Execução local e interfaces de IA](#execução-local-e-interfaces-de-ia) — 5
 - [Cibersegurança e auditoria](#cibersegurança-e-auditoria) — 6
 - [Testes automatizados e qualidade de software](#testes-automatizados-e-qualidade-de-software) — 4
 - [Ciência, pesquisa e análise de dados](#ciência-pesquisa-e-análise-de-dados) — 1
-- [Desenvolvimento de jogos](#desenvolvimento-de-jogos) — 1
+- [Desenvolvimento de jogos](#desenvolvimento-de-jogos) — 2
 - [Motion design e interfaces](#motion-design-e-interfaces) — 7
-- [Vídeo, composição e animação didática](#vídeo-composição-e-animação-didática) — 5
+- [Vídeo, composição e animação didática](#vídeo-composição-e-animação-didática) — 6
 - [3D e efeitos em tempo real](#3d-e-efeitos-em-tempo-real) — 3
-- [Criação generativa com IA](#criação-generativa-com-ia) — 1
+- [Criação generativa com IA](#criação-generativa-com-ia) — 2
 - [Áudio, legendas e acervo](#áudio-legendas-e-acervo) — 3
+- [Conhecimento e documentação para IA](#conhecimento-e-documentação-para-ia) — 2
 
 ## Use e participe / Use and contribute
 
@@ -75,6 +76,11 @@ Os nomes acima são exemplos de ambientes de uso, não uma lista de integraçõe
 | [Pydantic AI](https://github.com/pydantic/pydantic-ai) | Framework Python para agentes | Cria agentes com saídas tipadas, ferramentas e integrações com diferentes modelos. | Use em aplicações Python que precisam de contratos de dados e integração com múltiplos provedores. Requer ambiente Python e acesso ao modelo escolhido; valide chamadas de ferramentas. MIT. |
 | [LangGraph](https://github.com/langchain-ai/langgraph) | Framework de orquestração | Organiza agentes em grafos de execução com estado, persistência e retomada. | Use em fluxos longos com etapas, aprovação humana e recuperação de falhas. Avalie complexidade e persistência antes de produção. MIT. |
 | [Smolagents](https://github.com/huggingface/smolagents) | Biblioteca Python de agentes | Permite criar agentes leves que utilizam ferramentas e podem executar código. | Experimental. Útil para prototipagem e aprendizado; isole execução de código, restrinja ferramentas e valide o modelo. Apache 2.0. |
+| [Hermes Agent](https://github.com/NousResearch/hermes-agent) | Agente de IA | Integra ferramentas, memória persistente, skills e automações. | Experimental. Avalie para assistentes personalizados; restrinja ferramentas, rede e acesso a dados. Confira requisitos do modelo e licença da versão. |
+| [OpenClaw](https://github.com/openclaw/openclaw) | Assistente self-hosted | Conecta agentes a canais de comunicação e ferramentas externas. | Experimental. Use para assistentes pessoais em ambiente controlado; configure autenticação, permissões e isolamento. MIT. |
+| [Multica](https://github.com/multica-ai/multica) | Workspace para agentes | Centraliza tarefas e colaboração entre pessoas e agentes de programação em um quadro compartilhado. | Experimental. Use para coordenar equipes e agentes compatíveis; revise acesso remoto, credenciais e licença da versão. |
+| [Prime Agent](https://github.com/PrimeIntellect-ai/prime-agent) | Agente de programação | Usa uma arquitetura de modelo de linguagem recursivo e ambiente de execução persistente para tarefas longas. | Experimental. Avalie em tarefas isoladas com orçamento, limites de execução e aprovação humana. Confira licença e suporte do provedor. |
+| [Cloudflare OS](https://github.com/cloudflare/cloudflare-os) | Workspace de produtividade com IA | Plataforma baseada em Cloudflare Workers para documentos, aplicativos e agentes com contexto organizacional. | Experimental. Avalie para fluxos de equipe; requer infraestrutura e configuração de acesso, custos e privacidade. Apache 2.0. |
 
 ## Skills, protocolos e interoperabilidade
 
@@ -84,6 +90,7 @@ Os nomes acima são exemplos de ambientes de uso, não uma lista de integraçõe
 | [Anthropic Skills](https://github.com/anthropics/skills) | Coleção de skills | Reúne exemplos de fluxos para documentos, design, desenvolvimento e outras atividades no sistema de skills do Claude. | Use como referência ou em clientes compatíveis após revisão de scripts e requisitos. Nem todas as skills são portáveis; licenças variam por pasta, incluindo exemplos Apache 2.0 e skills com termos próprios. |
 | [MCP Servers](https://github.com/modelcontextprotocol/servers) | Implementações de referência MCP | Demonstra como servidores MCP disponibilizam ferramentas e recursos a clientes compatíveis. | Use para aprender e desenvolver integrações. São exemplos educacionais, não soluções prontas para produção; restrinja permissões e verifique cada servidor. Apache 2.0 para novas contribuições e MIT para código anterior. |
 | [LiteLLM](https://github.com/BerriAI/litellm) | Gateway e SDK de IA | Unifica acesso a diferentes APIs de modelos, com roteamento, acompanhamento de custos e controles de uso. | Use quando precisar alternar provedores ou centralizar chamadas. Requer configuração de credenciais e políticas de dados; funcionalidades comerciais têm termos próprios. Confira a licença da versão. |
+| [Matt Pocock Skills](https://github.com/mattpocock/skills) | Coleção de skills | Reúne instruções de engenharia de software para planejamento, testes e qualidade de código. | Use como referência em agentes compatíveis com o formato; revise instruções, dependências e adequação ao projeto. MIT. |
 
 ## Leitura de código e contexto
 
@@ -97,6 +104,8 @@ Os nomes acima são exemplos de ambientes de uso, não uma lista de integraçõe
 | Projeto | Tipo | O que faz | Quando vale usar |
 | --- | --- | --- | --- |
 | [MiniMind](https://github.com/jingyaogong/minimind) | Projeto educacional / implementação de LLMs | Implementa modelos leves em PyTorch, incluindo uma versão de 64 milhões de parâmetros, com pré-treinamento, SFT, LoRA, DPO, PPO, GRPO, destilação e treinamento de agentes com ferramentas. | Use para estudar a arquitetura e o treinamento de LLMs e experimentar modelos locais. A documentação indica compatibilidade com Ollama, llama.cpp e vLLM; valide desempenho, idioma e requisitos de hardware antes de adotar. Licença Apache 2.0. |
+| [Unsloth](https://github.com/unslothai/unsloth) | Ferramentas de treinamento e execução | Facilita fine-tuning e experimentação com modelos, incluindo LLMs. | Use para treinamento com dados autorizados; confira GPU, backend, memória e métodos disponíveis. Apache 2.0; modelos e serviços podem ter termos próprios. |
+| [Transformers](https://github.com/huggingface/transformers) | Biblioteca de aprendizado de máquina | Oferece arquiteturas e interfaces para treinamento e inferência de modelos de texto, visão, áudio e multimodais. | Use para pesquisa e integração de modelos; verifique dependências, hardware, licença dos pesos e segurança de código remoto. Apache 2.0. |
 
 ## Memória, busca e processamento de documentos
 
@@ -106,6 +115,9 @@ Os nomes acima são exemplos de ambientes de uso, não uma lista de integraçõe
 | [Qdrant](https://github.com/qdrant/qdrant) | Banco de dados vetorial | Armazena vetores e metadados e realiza buscas por similaridade com filtros. | Use em RAG e recuperação semântica; requer embeddings compatíveis e configuração de armazenamento e acesso. Apache 2.0. |
 | [Docling](https://github.com/docling-project/docling) | Biblioteca de processamento de documentos | Converte documentos, incluindo PDFs, em estruturas úteis para aplicações de IA, preservando elementos de layout conforme o formato. | Use em pipelines RAG e extração de tabelas e texto. Valide OCR, ordem de leitura, tabelas e requisitos de modelos. MIT. |
 | [MarkItDown](https://github.com/microsoft/markitdown) | Conversor de documentos Python | Converte arquivos e documentos de escritório em Markdown para leitura e processamento. | Use para preparar conteúdo textual para assistentes; formatos e dependências variam, e conversão pode perder layout. MIT. |
+| [GBrain](https://github.com/garrytan/gbrain) | Base de conhecimento para agentes | Organiza conhecimento persistente e recuperação de contexto, com foco em OpenClaw e Hermes. | Experimental. Compare recuperação, atualização e exclusão de dados; confirme requisitos de integração e armazenamento. MIT. |
+| [OpenViking](https://github.com/volcengine/OpenViking) | Banco de contexto para agentes | Unifica memória, conhecimento para RAG e skills em uma estrutura de contexto. | Experimental. Avalie relevância da recuperação, isolamento, retenção e dependências de modelos. AGPL-3.0. |
+| [Hindsight](https://github.com/hindsightai/hindsight) | Sistema de memória de agentes | Armazena e recupera conhecimento e experiências para apoiar continuidade de agentes. | Experimental. Teste atribuição de fontes, memória incorreta, exclusão, privacidade e custos de inferência. MIT. |
 
 ## Avaliação e observabilidade de IA
 
@@ -121,6 +133,8 @@ Os nomes acima são exemplos de ambientes de uso, não uma lista de integraçõe
 | [Ollama](https://github.com/ollama/ollama) | Runtime de modelos de IA | Facilita obter e executar modelos de linguagem localmente e disponibilizá-los por API. | Use para protótipos locais; confira memória, aceleração, contexto e suporte a ferramentas de cada modelo. Runtime MIT; pesos têm licenças próprias. |
 | [llama.cpp](https://github.com/ggml-org/llama.cpp) | Motor de inferência C/C++ | Executa modelos de linguagem, incluindo versões quantizadas, em diferentes plataformas e backends. | Use para controle fino de inferência local. Verifique formato GGUF, suporte a hardware e recursos do modelo. MIT; licenças dos pesos variam. |
 | [Open WebUI](https://github.com/open-webui/open-webui) | Interface de IA self-hosted | Oferece interface de conversa e integrações com Ollama e APIs compatíveis com OpenAI. | Use para acesso a modelos locais ou remotos; configure autenticação, privacidade e rede. Licença Open WebUI exige preservar a marca, com contribuições anteriores sob termos originais. |
+| [vLLM](https://github.com/vllm-project/vllm) | Motor de inferência e serving | Executa e serve LLMs com foco em throughput e eficiência de memória. | Use para servir modelos em ambientes compatíveis; confira GPU, drivers, quantização e requisitos de memória. Apache 2.0; pesos têm termos próprios. |
+| [SGLang](https://github.com/sgl-project/sglang) | Framework de serving | Oferece infraestrutura de inferência para modelos de linguagem e multimodais. | Use para avaliar desempenho e concorrência de serving; confirme suporte de hardware, modelos e dependências. Apache 2.0. |
 
 ## Cibersegurança e auditoria
 
@@ -153,6 +167,7 @@ Os nomes acima são exemplos de ambientes de uso, não uma lista de integraçõe
 | Projeto | Tipo | O que faz | Quando vale usar |
 | --- | --- | --- | --- |
 | [Guizang Game Skill](https://github.com/op7418/guizang-game-skill) | Skill para agentes de programação | Orienta a criação de jogos de ação 3D para navegador com Three.js e WebGL, incluindo planejamento, geração de assets, animação, combate, efeitos, testes visuais e empacotamento. | Experimental. Útil para protótipos web e como referência de game design. Compatibilidade com Claude Code e Codex declarada pelo autor; requer Node.js 18+ e pode depender de serviços externos de assets. Integração nativa com Roblox Studio e Luau não confirmada. Validada integralmente em um único projeto segundo o autor. Skill AGPL-3.0; assets da demonstração têm direitos reservados. |
+| [Godot](https://github.com/godotengine/godot) | Motor de jogos 2D e 3D | Oferece editor, engine e ferramentas para desenvolver jogos multiplataforma. | Use para jogos independentes e protótipos; confirme requisitos das plataformas de exportação e licenças de assets. Não substitui Roblox Studio. MIT. |
 
 ## Motion design e interfaces
 
@@ -175,6 +190,7 @@ Os nomes acima são exemplos de ambientes de uso, não uma lista de integraçõe
 | [FFmpeg](https://github.com/FFmpeg/FFmpeg) | Ferramenta de mídia | Converte, codifica, combina e exporta áudio e vídeo. | Ferramenta base para finalizar ou automatizar mídias. |
 | [EffectCraft](https://github.com/storytold/effectcraft) | Aplicativo de composição | Ferramenta em Rust para composição visual e motion graphics. | Avalie quando precisar de uma etapa de composição separada. |
 | [Manim](https://github.com/ManimCommunity/manim) | Framework Python | Cria animações matemáticas e visualizações programáticas. | Use para aulas, fórmulas e explicações, não para animar um avatar. |
+| [HyperFrames](https://github.com/heygen-com/hyperframes) | Editor e framework de vídeo | Cria e edita vídeos programáticos usando HTML e renderização para MP4. | Use em vídeos reproduzíveis e protótipos; confira dependências de renderização, compatibilidade do agente e direitos dos assets. Apache 2.0. |
 
 ## 3D e efeitos em tempo real
 
@@ -189,6 +205,7 @@ Os nomes acima são exemplos de ambientes de uso, não uma lista de integraçõe
 | Projeto | Tipo | O que faz | Quando vale usar |
 | --- | --- | --- | --- |
 | [ComfyUI](https://github.com/Comfy-Org/ComfyUI) | Interface e backend de IA generativa | Monta fluxos de geração visual por nós, com modelos e extensões configuráveis. | Use em criação e experimentação visual; avalie GPU, memória, licenças dos modelos e segurança de nós externos. GPL-3.0; pesos e extensões têm termos próprios. |
+| [Diffusers](https://github.com/huggingface/diffusers) | Biblioteca de modelos de difusão | Disponibiliza pipelines PyTorch para geração de imagens, vídeo e áudio. | Use para integrar e experimentar modelos generativos; confira hardware, licenças dos pesos, dados e requisitos de cada pipeline. Apache 2.0. |
 
 ## Áudio, legendas e acervo
 
@@ -197,6 +214,13 @@ Os nomes acima são exemplos de ambientes de uso, não uma lista de integraçõe
 | [Librosa](https://github.com/librosa/librosa) | Biblioteca Python | Analisa áudio e detecta eventos como batidas. | Use para marcar o ritmo; a sincronização visual fica a cargo da aplicação. |
 | [WhisperX](https://github.com/m-bain/whisperX) | Ferramenta de transcrição | Transcreve e alinha palavras ao áudio, com opção de separar falantes. | Bom para legendas. Revise a transcrição e o alinhamento; timestamps não garantem precisão de milissegundos. |
 | [Openverse](https://openverse.org/about) | Busca / API | Indexa imagens e áudios reutilizáveis de diversas fontes. | Use para buscar material e confirme licença e atribuição na fonte original. |
+
+## Conhecimento e documentação para IA
+
+| Projeto | Tipo | O que faz | Quando vale usar |
+| --- | --- | --- | --- |
+| [Agent Wikis](https://agentwikis.com) | Serviço de conhecimento técnico | Organiza documentação e referências técnicas em wikis com Markdown, índice JSON, llms.txt e MCP. | Use para descoberta e consulta de referências; confirme informações nas fontes primárias. Serviço externo com conteúdo gratuito e Pro; não envie dados confidenciais. Consulte termos de uso. |
+| [AI Garage Plugin](https://github.com/tonbistudio/aigarage-plugin) | Plugin e integração MCP | Conecta agentes aos servidores de conhecimento Agent Wikis e AI Garage, com skills de consulta. | Experimental. Use com clientes compatíveis e revise configuração e dados enviados. Plugin MIT segundo documentação do serviço; conteúdo e planos têm termos próprios. |
 
 ## Antes de adotar
 
