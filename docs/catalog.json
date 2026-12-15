@@ -1,0 +1,2064 @@
+{
+  "schema_version": 1,
+  "metadata_note": "Documentary migration; review date refers to catalog metadata, not individual execution or complete license audit. Null license means unconfirmed. See upstream files for exact terms.",
+  "categories": [
+    {
+      "id": "agent-assisted-development",
+      "pt": "Desenvolvimento com agentes",
+      "en": "Agent-assisted development"
+    },
+    {
+      "id": "skills-protocols-and-interoperability",
+      "pt": "Skills, protocolos e interoperabilidade",
+      "en": "Skills, protocols and interoperability"
+    },
+    {
+      "id": "code-understanding-and-context",
+      "pt": "Leitura de código e contexto",
+      "en": "Code understanding and context"
+    },
+    {
+      "id": "artificial-intelligence-and-llm-training",
+      "pt": "Inteligência artificial e treinamento de LLMs",
+      "en": "Artificial intelligence and LLM training"
+    },
+    {
+      "id": "memory-retrieval-and-document-processing",
+      "pt": "Memória, busca e processamento de documentos",
+      "en": "Memory, retrieval and document processing"
+    },
+    {
+      "id": "ai-evaluation-and-observability",
+      "pt": "Avaliação e observabilidade de IA",
+      "en": "AI evaluation and observability"
+    },
+    {
+      "id": "local-inference-and-ai-interfaces",
+      "pt": "Execução local e interfaces de IA",
+      "en": "Local inference and AI interfaces"
+    },
+    {
+      "id": "cybersecurity-and-auditing",
+      "pt": "Cibersegurança e auditoria",
+      "en": "Cybersecurity and auditing"
+    },
+    {
+      "id": "automated-testing-and-software-quality",
+      "pt": "Testes automatizados e qualidade de software",
+      "en": "Automated testing and software quality"
+    },
+    {
+      "id": "science-research-and-data-analysis",
+      "pt": "Ciência, pesquisa e análise de dados",
+      "en": "Science, research and data analysis"
+    },
+    {
+      "id": "game-development",
+      "pt": "Desenvolvimento de jogos",
+      "en": "Game development"
+    },
+    {
+      "id": "motion-design-and-interfaces",
+      "pt": "Motion design e interfaces",
+      "en": "Motion design and interfaces"
+    },
+    {
+      "id": "video-compositing-and-educational-animation",
+      "pt": "Vídeo, composição e animação didática",
+      "en": "Video, compositing and educational animation"
+    },
+    {
+      "id": "3d-and-real-time-effects",
+      "pt": "3D e efeitos em tempo real",
+      "en": "3D and real-time effects"
+    },
+    {
+      "id": "generative-ai-creation",
+      "pt": "Criação generativa com IA",
+      "en": "Generative AI creation"
+    },
+    {
+      "id": "audio-subtitles-and-media-collections",
+      "pt": "Áudio, legendas e acervo",
+      "en": "Audio, subtitles and media collections"
+    },
+    {
+      "id": "ai-knowledge-and-documentation",
+      "pt": "Conhecimento e documentação para IA",
+      "en": "AI knowledge and documentation"
+    }
+  ],
+  "entries": [
+    {
+      "id": "obra-superpowers",
+      "name": "Superpowers",
+      "url": "https://github.com/obra/superpowers",
+      "category": "agent-assisted-development",
+      "pt": {
+        "type": "Pacote de skills",
+        "description": "Organiza planejamento, depuração, testes e revisão de código.",
+        "usage": "Prioridade para bugs difíceis e mudanças com risco de regressão; pode pesar em tarefas curtas."
+      },
+      "en": {
+        "type": "Skill package",
+        "description": "Organizes planning, debugging, testing and code review.",
+        "usage": "Useful for difficult bugs and changes with regression risk; may be excessive for small tasks."
+      },
+      "license": "MIT",
+      "license_source": "https://github.com/obra/superpowers",
+      "review_level": "documentary",
+      "experimental": false,
+      "test_evidence": [],
+      "metadata_reviewed_on": "2026-12-15",
+      "compatibility_verified": false,
+      "compatibility_notes": {
+        "pt": "Consulte os requisitos na fonte oficial e as limitações da entrada.",
+        "en": "Check upstream requirements and the entry's limitations."
+      }
+    },
+    {
+      "id": "dietrichgebert-ponytail",
+      "name": "Ponytail",
+      "url": "https://github.com/DietrichGebert/ponytail",
+      "category": "agent-assisted-development",
+      "pt": {
+        "type": "Skill",
+        "description": "Orienta o agente a reaproveitar o que já existe e reduzir a complexidade da solução.",
+        "usage": "Experimental. Útil para contrariar o excesso de abstrações; não é motivo para cortar testes necessários."
+      },
+      "en": {
+        "type": "Skill",
+        "description": "Guides agents to reuse existing components and reduce solution complexity.",
+        "usage": "Experimental. Helps prevent unnecessary abstractions; not a reason to skip necessary tests."
+      },
+      "license": "MIT",
+      "license_source": "https://github.com/DietrichGebert/ponytail",
+      "review_level": "documentary",
+      "experimental": true,
+      "test_evidence": [],
+      "metadata_reviewed_on": "2026-12-15",
+      "compatibility_verified": false,
+      "compatibility_notes": {
+        "pt": "Consulte os requisitos na fonte oficial e as limitações da entrada.",
+        "en": "Check upstream requirements and the entry's limitations."
+      }
+    },
+    {
+      "id": "ruvnet-ruflo",
+      "name": "Ruflo",
+      "url": "https://github.com/ruvnet/ruflo",
+      "category": "agent-assisted-development",
+      "pt": {
+        "type": "Framework de agentes",
+        "description": "Coordena múltiplos agentes e oferece recursos de memória e recuperação de contexto.",
+        "usage": "Experimental. Só vale avaliar quando houver tarefas realmente independentes e um fluxo simples não der conta."
+      },
+      "en": {
+        "type": "Agent framework",
+        "description": "Coordinates multiple agents and provides memory and context retrieval.",
+        "usage": "Experimental. Evaluate when tasks are genuinely independent and a simpler workflow is insufficient."
+      },
+      "license": "MIT",
+      "license_source": "https://github.com/ruvnet/ruflo",
+      "review_level": "documentary",
+      "experimental": true,
+      "test_evidence": [],
+      "metadata_reviewed_on": "2026-12-15",
+      "compatibility_verified": false,
+      "compatibility_notes": {
+        "pt": "Consulte os requisitos na fonte oficial e as limitações da entrada.",
+        "en": "Check upstream requirements and the entry's limitations."
+      }
+    },
+    {
+      "id": "pingdotgg-t3code",
+      "name": "T3 Code",
+      "url": "https://github.com/pingdotgg/t3code",
+      "category": "agent-assisted-development",
+      "pt": {
+        "type": "Plataforma de gerenciamento de agentes",
+        "description": "Centraliza Codex, Claude Code, OpenCode e outros agentes locais em interfaces desktop, web e móvel; permite transferência de tarefas, aprovação remota, Git worktrees, revisão de diffs, commits e pull requests.",
+        "usage": "Prioridade para quem usa vários agentes e precisa acompanhar tarefas remotamente. Requer agentes instalados e autenticados; valide permissões e acesso remoto antes de adotar. Código sob licença MIT, com restrições próprias de marca."
+      },
+      "en": {
+        "type": "Agent management platform",
+        "description": "Centralizes Codex, Claude Code, OpenCode and other local agents across desktop, web and mobile; supports task handoffs, remote approvals, Git worktrees, diff reviews, commits and pull requests.",
+        "usage": "Useful for managing multiple agents remotely. Requires installed, authenticated agents; verify permissions and remote access. MIT code license with separate trademark restrictions."
+      },
+      "license": "MIT (separate trademark terms)",
+      "license_source": "https://github.com/pingdotgg/t3code",
+      "review_level": "documentary",
+      "experimental": false,
+      "test_evidence": [],
+      "metadata_reviewed_on": "2026-12-15",
+      "compatibility_verified": false,
+      "compatibility_notes": {
+        "pt": "Consulte os requisitos na fonte oficial e as limitações da entrada.",
+        "en": "Check upstream requirements and the entry's limitations."
+      }
+    },
+    {
+      "id": "github-spec-kit",
+      "name": "Spec Kit",
+      "url": "https://github.com/github/spec-kit",
+      "category": "agent-assisted-development",
+      "pt": {
+        "type": "Toolkit de desenvolvimento orientado por especificações (SDD)",
+        "description": "Estrutura o trabalho de agentes de programação em princípios do projeto, requisitos, planejamento, tarefas, implementação e verificação de convergência. Oferece extensões para correção de bugs e avaliação de ideias.",
+        "usage": "Use em funcionalidades complexas e projetos que exigem rastreabilidade e critérios de aceite. Requer Python 3.11+, uv e um agente compatível. Revise as especificações e os resultados de cada etapa; pode ser excessivo para mudanças pequenas. Licença MIT."
+      },
+      "en": {
+        "type": "Specification-driven development (SDD) toolkit",
+        "description": "Structures agent work around project principles, requirements, plans, tasks, implementation and convergence verification. Offers extensions for bug fixing and idea assessment.",
+        "usage": "Use for complex features and projects requiring traceability and acceptance criteria. Requires Python 3.11+, uv and a compatible agent. Review every stage; may be excessive for small changes. MIT license."
+      },
+      "license": "MIT",
+      "license_source": "https://github.com/github/spec-kit",
+      "review_level": "documentary",
+      "experimental": false,
+      "test_evidence": [],
+      "metadata_reviewed_on": "2026-12-15",
+      "compatibility_verified": false,
+      "compatibility_notes": {
+        "pt": "Consulte os requisitos na fonte oficial e as limitações da entrada.",
+        "en": "Check upstream requirements and the entry's limitations."
+      }
+    },
+    {
+      "id": "pydantic-pydantic-ai",
+      "name": "Pydantic AI",
+      "url": "https://github.com/pydantic/pydantic-ai",
+      "category": "agent-assisted-development",
+      "pt": {
+        "type": "Framework Python para agentes",
+        "description": "Cria agentes com saídas tipadas, ferramentas e integrações com diferentes modelos.",
+        "usage": "Use em aplicações Python que precisam de contratos de dados e integração com múltiplos provedores. Requer ambiente Python e acesso ao modelo escolhido; valide chamadas de ferramentas. MIT."
+      },
+      "en": {
+        "type": "Python agent framework",
+        "description": "Builds agents with typed outputs, tools and integrations with multiple models.",
+        "usage": "Use for Python applications requiring data contracts and multiple providers. Requires Python and access to the chosen model; verify tool calling. MIT."
+      },
+      "license": "MIT",
+      "license_source": "https://github.com/pydantic/pydantic-ai",
+      "review_level": "documentary",
+      "experimental": false,
+      "test_evidence": [],
+      "metadata_reviewed_on": "2026-12-15",
+      "compatibility_verified": false,
+      "compatibility_notes": {
+        "pt": "Consulte os requisitos na fonte oficial e as limitações da entrada.",
+        "en": "Check upstream requirements and the entry's limitations."
+      }
+    },
+    {
+      "id": "langchain-ai-langgraph",
+      "name": "LangGraph",
+      "url": "https://github.com/langchain-ai/langgraph",
+      "category": "agent-assisted-development",
+      "pt": {
+        "type": "Framework de orquestração",
+        "description": "Organiza agentes em grafos de execução com estado, persistência e retomada.",
+        "usage": "Use em fluxos longos com etapas, aprovação humana e recuperação de falhas. Avalie complexidade e persistência antes de produção. MIT."
+      },
+      "en": {
+        "type": "Orchestration framework",
+        "description": "Organizes agents into execution graphs with state, persistence and resumption.",
+        "usage": "Use for long workflows with multiple steps, human approval and recovery. Evaluate complexity and persistence before production. MIT."
+      },
+      "license": "MIT",
+      "license_source": "https://github.com/langchain-ai/langgraph",
+      "review_level": "documentary",
+      "experimental": false,
+      "test_evidence": [],
+      "metadata_reviewed_on": "2026-12-15",
+      "compatibility_verified": false,
+      "compatibility_notes": {
+        "pt": "Consulte os requisitos na fonte oficial e as limitações da entrada.",
+        "en": "Check upstream requirements and the entry's limitations."
+      }
+    },
+    {
+      "id": "huggingface-smolagents",
+      "name": "Smolagents",
+      "url": "https://github.com/huggingface/smolagents",
+      "category": "agent-assisted-development",
+      "pt": {
+        "type": "Biblioteca Python de agentes",
+        "description": "Permite criar agentes leves que utilizam ferramentas e podem executar código.",
+        "usage": "Experimental. Útil para prototipagem e aprendizado; isole execução de código, restrinja ferramentas e valide o modelo. Apache 2.0."
+      },
+      "en": {
+        "type": "Python agent library",
+        "description": "Builds lightweight agents that use tools and can execute code.",
+        "usage": "Experimental. Useful for prototyping and learning; isolate code execution, restrict tools and validate the model. Apache 2.0."
+      },
+      "license": "Apache-2.0",
+      "license_source": "https://github.com/huggingface/smolagents",
+      "review_level": "documentary",
+      "experimental": true,
+      "test_evidence": [],
+      "metadata_reviewed_on": "2026-12-15",
+      "compatibility_verified": false,
+      "compatibility_notes": {
+        "pt": "Consulte os requisitos na fonte oficial e as limitações da entrada.",
+        "en": "Check upstream requirements and the entry's limitations."
+      }
+    },
+    {
+      "id": "nousresearch-hermes-agent",
+      "name": "Hermes Agent",
+      "url": "https://github.com/NousResearch/hermes-agent",
+      "category": "agent-assisted-development",
+      "pt": {
+        "type": "Agente de IA",
+        "description": "Integra ferramentas, memória persistente, skills e automações.",
+        "usage": "Experimental. Avalie para assistentes personalizados; restrinja ferramentas, rede e acesso a dados. Confira requisitos do modelo e licença da versão."
+      },
+      "en": {
+        "type": "AI agent",
+        "description": "Integrates tools, persistent memory, skills and automation.",
+        "usage": "Experimental. Evaluate for custom assistants; restrict tools, networking and data access. Check model requirements and version-specific license."
+      },
+      "license": "MIT",
+      "license_source": "https://github.com/NousResearch/hermes-agent",
+      "review_level": "documentary",
+      "experimental": true,
+      "test_evidence": [],
+      "metadata_reviewed_on": "2026-12-15",
+      "compatibility_verified": false,
+      "compatibility_notes": {
+        "pt": "Consulte os requisitos na fonte oficial e as limitações da entrada.",
+        "en": "Check upstream requirements and the entry's limitations."
+      }
+    },
+    {
+      "id": "openclaw-openclaw",
+      "name": "OpenClaw",
+      "url": "https://github.com/openclaw/openclaw",
+      "category": "agent-assisted-development",
+      "pt": {
+        "type": "Assistente self-hosted",
+        "description": "Conecta agentes a canais de comunicação e ferramentas externas.",
+        "usage": "Experimental. Use para assistentes pessoais em ambiente controlado; configure autenticação, permissões e isolamento. MIT."
+      },
+      "en": {
+        "type": "Self-hosted assistant",
+        "description": "Connects agents to communication channels and external tools.",
+        "usage": "Experimental. Use for personal assistants in controlled environments; configure authentication, permissions and isolation. MIT."
+      },
+      "license": "MIT",
+      "license_source": "https://github.com/openclaw/openclaw",
+      "review_level": "documentary",
+      "experimental": true,
+      "test_evidence": [],
+      "metadata_reviewed_on": "2026-12-15",
+      "compatibility_verified": false,
+      "compatibility_notes": {
+        "pt": "Consulte os requisitos na fonte oficial e as limitações da entrada.",
+        "en": "Check upstream requirements and the entry's limitations."
+      }
+    },
+    {
+      "id": "multica-ai-multica",
+      "name": "Multica",
+      "url": "https://github.com/multica-ai/multica",
+      "category": "agent-assisted-development",
+      "pt": {
+        "type": "Workspace para agentes",
+        "description": "Centraliza tarefas e colaboração entre pessoas e agentes de programação em um quadro compartilhado.",
+        "usage": "Experimental. Use para coordenar equipes e agentes compatíveis; revise acesso remoto, credenciais e licença da versão."
+      },
+      "en": {
+        "type": "Agent workspace",
+        "description": "Centralizes tasks and collaboration between people and coding agents on a shared board.",
+        "usage": "Experimental. Use to coordinate teams and compatible agents; review remote access, credentials and version-specific license."
+      },
+      "license": "Multica License (Apache-2.0 plus additional conditions; separate enterprise terms)",
+      "license_source": "https://github.com/multica-ai/multica",
+      "review_level": "documentary",
+      "experimental": true,
+      "test_evidence": [],
+      "metadata_reviewed_on": "2026-12-15",
+      "compatibility_verified": false,
+      "compatibility_notes": {
+        "pt": "Consulte os requisitos na fonte oficial e as limitações da entrada.",
+        "en": "Check upstream requirements and the entry's limitations."
+      }
+    },
+    {
+      "id": "primeintellect-ai-prime-agent",
+      "name": "Prime Agent",
+      "url": "https://github.com/PrimeIntellect-ai/prime-agent",
+      "category": "agent-assisted-development",
+      "pt": {
+        "type": "Agente de programação",
+        "description": "Usa uma arquitetura de modelo de linguagem recursivo e ambiente de execução persistente para tarefas longas.",
+        "usage": "Experimental. Avalie em tarefas isoladas com orçamento, limites de execução e aprovação humana. Confira licença e suporte do provedor."
+      },
+      "en": {
+        "type": "Coding agent",
+        "description": "Uses a recursive language model architecture and persistent execution environment for long-running tasks.",
+        "usage": "Experimental. Evaluate in isolated tasks with budgets, execution limits and human approval. Check license and provider support."
+      },
+      "license": "MIT",
+      "license_source": "https://github.com/PrimeIntellect-ai/prime-agent",
+      "review_level": "documentary",
+      "experimental": true,
+      "test_evidence": [],
+      "metadata_reviewed_on": "2026-12-15",
+      "compatibility_verified": false,
+      "compatibility_notes": {
+        "pt": "Consulte os requisitos na fonte oficial e as limitações da entrada.",
+        "en": "Check upstream requirements and the entry's limitations."
+      }
+    },
+    {
+      "id": "cloudflare-cloudflare-os",
+      "name": "Cloudflare OS",
+      "url": "https://github.com/cloudflare/cloudflare-os",
+      "category": "agent-assisted-development",
+      "pt": {
+        "type": "Workspace de produtividade com IA",
+        "description": "Plataforma baseada em Cloudflare Workers para documentos, aplicativos e agentes com contexto organizacional.",
+        "usage": "Experimental. Avalie para fluxos de equipe; requer infraestrutura e configuração de acesso, custos e privacidade. Apache 2.0."
+      },
+      "en": {
+        "type": "AI productivity workspace",
+        "description": "Cloudflare Workers-based platform for documents, apps and agents using organizational context.",
+        "usage": "Experimental. Evaluate for team workflows; requires infrastructure and access, cost and privacy configuration. Apache 2.0."
+      },
+      "license": "Apache-2.0",
+      "license_source": "https://github.com/cloudflare/cloudflare-os",
+      "review_level": "documentary",
+      "experimental": true,
+      "test_evidence": [],
+      "metadata_reviewed_on": "2026-12-15",
+      "compatibility_verified": false,
+      "compatibility_notes": {
+        "pt": "Consulte os requisitos na fonte oficial e as limitações da entrada.",
+        "en": "Check upstream requirements and the entry's limitations."
+      }
+    },
+    {
+      "id": "agentskills-agentskills",
+      "name": "Agent Skills",
+      "url": "https://github.com/agentskills/agentskills",
+      "category": "skills-protocols-and-interoperability",
+      "pt": {
+        "type": "Especificação de skills",
+        "description": "Define formato e documentação para skills reutilizáveis, incluindo instruções e recursos associados.",
+        "usage": "Use como referência para criar skills portáveis; cada cliente precisa implementar o padrão e pode oferecer capacidades diferentes. Apache 2.0."
+      },
+      "en": {
+        "type": "Skills specification",
+        "description": "Defines a format and documentation for reusable skills, including instructions and associated resources.",
+        "usage": "Use as a reference for portable skills; each client must implement the standard and may offer different capabilities. Apache 2.0."
+      },
+      "license": "Apache-2.0",
+      "license_source": "https://github.com/agentskills/agentskills",
+      "review_level": "documentary",
+      "experimental": false,
+      "test_evidence": [],
+      "metadata_reviewed_on": "2026-12-15",
+      "compatibility_verified": false,
+      "compatibility_notes": {
+        "pt": "Consulte os requisitos na fonte oficial e as limitações da entrada.",
+        "en": "Check upstream requirements and the entry's limitations."
+      }
+    },
+    {
+      "id": "anthropics-skills",
+      "name": "Anthropic Skills",
+      "url": "https://github.com/anthropics/skills",
+      "category": "skills-protocols-and-interoperability",
+      "pt": {
+        "type": "Coleção de skills",
+        "description": "Reúne exemplos de fluxos para documentos, design, desenvolvimento e outras atividades no sistema de skills do Claude.",
+        "usage": "Use como referência ou em clientes compatíveis após revisão de scripts e requisitos. Nem todas as skills são portáveis; licenças variam por pasta, incluindo exemplos Apache 2.0 e skills com termos próprios."
+      },
+      "en": {
+        "type": "Skill collection",
+        "description": "Provides example workflows for documents, design, development and other tasks in Claude's skills system.",
+        "usage": "Use as a reference or with compatible clients after reviewing scripts and requirements. Not all skills are portable; licenses vary by folder, including Apache 2.0 examples and skills with separate terms."
+      },
+      "license": "Mixed; check individual skill license",
+      "license_source": "https://github.com/anthropics/skills",
+      "review_level": "documentary",
+      "experimental": false,
+      "test_evidence": [],
+      "metadata_reviewed_on": "2026-12-15",
+      "compatibility_verified": false,
+      "compatibility_notes": {
+        "pt": "Consulte os requisitos na fonte oficial e as limitações da entrada.",
+        "en": "Check upstream requirements and the entry's limitations."
+      }
+    },
+    {
+      "id": "modelcontextprotocol-servers",
+      "name": "MCP Servers",
+      "url": "https://github.com/modelcontextprotocol/servers",
+      "category": "skills-protocols-and-interoperability",
+      "pt": {
+        "type": "Implementações de referência MCP",
+        "description": "Demonstra como servidores MCP disponibilizam ferramentas e recursos a clientes compatíveis.",
+        "usage": "Use para aprender e desenvolver integrações. São exemplos educacionais, não soluções prontas para produção; restrinja permissões e verifique cada servidor. Apache 2.0 para novas contribuições e MIT para código anterior."
+      },
+      "en": {
+        "type": "MCP reference implementations",
+        "description": "Demonstrates how MCP servers expose tools and resources to compatible clients.",
+        "usage": "Use to learn and develop integrations. Educational examples, not production-ready solutions; restrict permissions and verify each server. Apache 2.0 for new contributions and MIT for existing code."
+      },
+      "license": "Apache-2.0 (new contributions), MIT (existing code)",
+      "license_source": "https://github.com/modelcontextprotocol/servers",
+      "review_level": "documentary",
+      "experimental": false,
+      "test_evidence": [],
+      "metadata_reviewed_on": "2026-12-15",
+      "compatibility_verified": false,
+      "compatibility_notes": {
+        "pt": "Consulte os requisitos na fonte oficial e as limitações da entrada.",
+        "en": "Check upstream requirements and the entry's limitations."
+      }
+    },
+    {
+      "id": "berriai-litellm",
+      "name": "LiteLLM",
+      "url": "https://github.com/BerriAI/litellm",
+      "category": "skills-protocols-and-interoperability",
+      "pt": {
+        "type": "Gateway e SDK de IA",
+        "description": "Unifica acesso a diferentes APIs de modelos, com roteamento, acompanhamento de custos e controles de uso.",
+        "usage": "Use quando precisar alternar provedores ou centralizar chamadas. Requer configuração de credenciais e políticas de dados; funcionalidades comerciais têm termos próprios. Confira a licença da versão."
+      },
+      "en": {
+        "type": "AI gateway and SDK",
+        "description": "Unifies access to different model APIs with routing, cost tracking and usage controls.",
+        "usage": "Use when switching providers or centralizing calls. Requires credential and data-policy configuration; commercial features have separate terms. Check the version's license."
+      },
+      "license": "Mixed; check version and commercial terms",
+      "license_source": "https://github.com/BerriAI/litellm",
+      "review_level": "documentary",
+      "experimental": false,
+      "test_evidence": [],
+      "metadata_reviewed_on": "2026-12-15",
+      "compatibility_verified": false,
+      "compatibility_notes": {
+        "pt": "Consulte os requisitos na fonte oficial e as limitações da entrada.",
+        "en": "Check upstream requirements and the entry's limitations."
+      }
+    },
+    {
+      "id": "mattpocock-skills",
+      "name": "Matt Pocock Skills",
+      "url": "https://github.com/mattpocock/skills",
+      "category": "skills-protocols-and-interoperability",
+      "pt": {
+        "type": "Coleção de skills",
+        "description": "Reúne instruções de engenharia de software para planejamento, testes e qualidade de código.",
+        "usage": "Use como referência em agentes compatíveis com o formato; revise instruções, dependências e adequação ao projeto. MIT."
+      },
+      "en": {
+        "type": "Skill collection",
+        "description": "Collects software engineering instructions for planning, testing and code quality.",
+        "usage": "Use as a reference with agents supporting the format; review instructions, dependencies and project fit. MIT."
+      },
+      "license": "MIT",
+      "license_source": "https://github.com/mattpocock/skills",
+      "review_level": "documentary",
+      "experimental": false,
+      "test_evidence": [],
+      "metadata_reviewed_on": "2026-12-15",
+      "compatibility_verified": false,
+      "compatibility_notes": {
+        "pt": "Consulte os requisitos na fonte oficial e as limitações da entrada.",
+        "en": "Check upstream requirements and the entry's limitations."
+      }
+    },
+    {
+      "id": "graphify-labs-graphify",
+      "name": "Graphify",
+      "url": "https://github.com/Graphify-Labs/graphify",
+      "category": "code-understanding-and-context",
+      "pt": {
+        "type": "Skill / ferramenta",
+        "description": "Cria um grafo consultável a partir de código e outros materiais do projeto.",
+        "usage": "Prioridade para mapear dependências em bases grandes. Confira as relações no código-fonte antes de decidir."
+      },
+      "en": {
+        "type": "Skill / tool",
+        "description": "Builds a queryable graph from code and other project materials.",
+        "usage": "Useful for mapping dependencies in large codebases. Verify relationships against source code."
+      },
+      "license": "Apache-2.0",
+      "license_source": "https://github.com/Graphify-Labs/graphify",
+      "review_level": "documentary",
+      "experimental": false,
+      "test_evidence": [],
+      "metadata_reviewed_on": "2026-12-15",
+      "compatibility_verified": false,
+      "compatibility_notes": {
+        "pt": "Consulte os requisitos na fonte oficial e as limitações da entrada.",
+        "en": "Check upstream requirements and the entry's limitations."
+      }
+    },
+    {
+      "id": "headroomlabs-ai-headroom",
+      "name": "Headroom",
+      "url": "https://github.com/headroomlabs-ai/headroom",
+      "category": "code-understanding-and-context",
+      "pt": {
+        "type": "Biblioteca / proxy / MCP",
+        "description": "Comprime logs, saídas de ferramentas e outros textos antes de chegarem ao modelo.",
+        "usage": "Experimental. Compare qualidade e tamanho com e sem compressão; preserve erros, IDs e informações necessárias à auditoria."
+      },
+      "en": {
+        "type": "Library / proxy / MCP",
+        "description": "Compresses logs, tool outputs and other text before it reaches the model.",
+        "usage": "Experimental. Compare output quality and size with and without compression; preserve errors, IDs and audit-relevant details."
+      },
+      "license": "Apache-2.0",
+      "license_source": "https://github.com/headroomlabs-ai/headroom",
+      "review_level": "documentary",
+      "experimental": true,
+      "test_evidence": [],
+      "metadata_reviewed_on": "2026-12-15",
+      "compatibility_verified": false,
+      "compatibility_notes": {
+        "pt": "Consulte os requisitos na fonte oficial e as limitações da entrada.",
+        "en": "Check upstream requirements and the entry's limitations."
+      }
+    },
+    {
+      "id": "jingyaogong-minimind",
+      "name": "MiniMind",
+      "url": "https://github.com/jingyaogong/minimind",
+      "category": "artificial-intelligence-and-llm-training",
+      "pt": {
+        "type": "Projeto educacional / implementação de LLMs",
+        "description": "Implementa modelos leves em PyTorch, incluindo uma versão de 64 milhões de parâmetros, com pré-treinamento, SFT, LoRA, DPO, PPO, GRPO, destilação e treinamento de agentes com ferramentas.",
+        "usage": "Use para estudar a arquitetura e o treinamento de LLMs e experimentar modelos locais. A documentação indica compatibilidade com Ollama, llama.cpp e vLLM; valide desempenho, idioma e requisitos de hardware antes de adotar. Licença Apache 2.0."
+      },
+      "en": {
+        "type": "Educational project / LLM implementation",
+        "description": "Implements lightweight PyTorch models, including a 64-million-parameter version, with pretraining, SFT, LoRA, DPO, PPO, GRPO, distillation and tool-using agent training.",
+        "usage": "Use to learn LLM architecture and training and experiment with local models. Documentation indicates Ollama, llama.cpp and vLLM compatibility; validate performance, language support and hardware needs. Apache 2.0 license."
+      },
+      "license": "Apache-2.0",
+      "license_source": "https://github.com/jingyaogong/minimind",
+      "review_level": "documentary",
+      "experimental": false,
+      "test_evidence": [],
+      "metadata_reviewed_on": "2026-12-15",
+      "compatibility_verified": false,
+      "compatibility_notes": {
+        "pt": "Consulte os requisitos na fonte oficial e as limitações da entrada.",
+        "en": "Check upstream requirements and the entry's limitations."
+      }
+    },
+    {
+      "id": "unslothai-unsloth",
+      "name": "Unsloth",
+      "url": "https://github.com/unslothai/unsloth",
+      "category": "artificial-intelligence-and-llm-training",
+      "pt": {
+        "type": "Ferramentas de treinamento e execução",
+        "description": "Facilita fine-tuning e experimentação com modelos, incluindo LLMs.",
+        "usage": "Use para treinamento com dados autorizados; confira GPU, backend, memória e métodos disponíveis. Apache 2.0; modelos e serviços podem ter termos próprios."
+      },
+      "en": {
+        "type": "Training and inference tools",
+        "description": "Simplifies fine-tuning and experimentation with models, including LLMs.",
+        "usage": "Use for training with authorized data; check GPU, backend, memory and available methods. Apache 2.0; models and services may have separate terms."
+      },
+      "license": "Apache-2.0",
+      "license_source": "https://github.com/unslothai/unsloth",
+      "review_level": "documentary",
+      "experimental": false,
+      "test_evidence": [],
+      "metadata_reviewed_on": "2026-12-15",
+      "compatibility_verified": false,
+      "compatibility_notes": {
+        "pt": "Consulte os requisitos na fonte oficial e as limitações da entrada.",
+        "en": "Check upstream requirements and the entry's limitations."
+      }
+    },
+    {
+      "id": "huggingface-transformers",
+      "name": "Transformers",
+      "url": "https://github.com/huggingface/transformers",
+      "category": "artificial-intelligence-and-llm-training",
+      "pt": {
+        "type": "Biblioteca de aprendizado de máquina",
+        "description": "Oferece arquiteturas e interfaces para treinamento e inferência de modelos de texto, visão, áudio e multimodais.",
+        "usage": "Use para pesquisa e integração de modelos; verifique dependências, hardware, licença dos pesos e segurança de código remoto. Apache 2.0."
+      },
+      "en": {
+        "type": "Machine learning library",
+        "description": "Provides architectures and interfaces for training and inference of text, vision, audio and multimodal models.",
+        "usage": "Use for model research and integration; check dependencies, hardware, weight licenses and remote-code security. Apache 2.0."
+      },
+      "license": "Apache-2.0",
+      "license_source": "https://github.com/huggingface/transformers",
+      "review_level": "documentary",
+      "experimental": false,
+      "test_evidence": [],
+      "metadata_reviewed_on": "2026-12-15",
+      "compatibility_verified": false,
+      "compatibility_notes": {
+        "pt": "Consulte os requisitos na fonte oficial e as limitações da entrada.",
+        "en": "Check upstream requirements and the entry's limitations."
+      }
+    },
+    {
+      "id": "mem0ai-mem0",
+      "name": "Mem0",
+      "url": "https://github.com/mem0ai/mem0",
+      "category": "memory-retrieval-and-document-processing",
+      "pt": {
+        "type": "Camada de memória para IA",
+        "description": "Extrai, organiza e recupera informações persistentes para agentes e aplicações.",
+        "usage": "Experimental. Use para personalização e continuidade; teste precisão, exclusão, isolamento por usuário e privacidade. Requer configuração de modelo e armazenamento. Apache 2.0."
+      },
+      "en": {
+        "type": "AI memory layer",
+        "description": "Extracts, organizes and retrieves persistent information for agents and applications.",
+        "usage": "Experimental. Use for personalization and continuity; test accuracy, deletion, user isolation and privacy. Requires model and storage configuration. Apache 2.0."
+      },
+      "license": "Apache-2.0",
+      "license_source": "https://github.com/mem0ai/mem0",
+      "review_level": "documentary",
+      "experimental": true,
+      "test_evidence": [],
+      "metadata_reviewed_on": "2026-12-15",
+      "compatibility_verified": false,
+      "compatibility_notes": {
+        "pt": "Consulte os requisitos na fonte oficial e as limitações da entrada.",
+        "en": "Check upstream requirements and the entry's limitations."
+      }
+    },
+    {
+      "id": "qdrant-qdrant",
+      "name": "Qdrant",
+      "url": "https://github.com/qdrant/qdrant",
+      "category": "memory-retrieval-and-document-processing",
+      "pt": {
+        "type": "Banco de dados vetorial",
+        "description": "Armazena vetores e metadados e realiza buscas por similaridade com filtros.",
+        "usage": "Use em RAG e recuperação semântica; requer embeddings compatíveis e configuração de armazenamento e acesso. Apache 2.0."
+      },
+      "en": {
+        "type": "Vector database",
+        "description": "Stores vectors and metadata and performs filtered similarity searches.",
+        "usage": "Use for RAG and semantic retrieval; requires compatible embeddings and storage/access configuration. Apache 2.0."
+      },
+      "license": "Apache-2.0",
+      "license_source": "https://github.com/qdrant/qdrant",
+      "review_level": "documentary",
+      "experimental": false,
+      "test_evidence": [],
+      "metadata_reviewed_on": "2026-12-15",
+      "compatibility_verified": false,
+      "compatibility_notes": {
+        "pt": "Consulte os requisitos na fonte oficial e as limitações da entrada.",
+        "en": "Check upstream requirements and the entry's limitations."
+      }
+    },
+    {
+      "id": "docling-project-docling",
+      "name": "Docling",
+      "url": "https://github.com/docling-project/docling",
+      "category": "memory-retrieval-and-document-processing",
+      "pt": {
+        "type": "Biblioteca de processamento de documentos",
+        "description": "Converte documentos, incluindo PDFs, em estruturas úteis para aplicações de IA, preservando elementos de layout conforme o formato.",
+        "usage": "Use em pipelines RAG e extração de tabelas e texto. Valide OCR, ordem de leitura, tabelas e requisitos de modelos. MIT."
+      },
+      "en": {
+        "type": "Document processing library",
+        "description": "Converts documents, including PDFs, into AI-ready structures, preserving layout elements as supported by the format.",
+        "usage": "Use in RAG pipelines and table/text extraction. Validate OCR, reading order, tables and model requirements. MIT."
+      },
+      "license": "MIT",
+      "license_source": "https://github.com/docling-project/docling",
+      "review_level": "documentary",
+      "experimental": false,
+      "test_evidence": [],
+      "metadata_reviewed_on": "2026-12-15",
+      "compatibility_verified": false,
+      "compatibility_notes": {
+        "pt": "Consulte os requisitos na fonte oficial e as limitações da entrada.",
+        "en": "Check upstream requirements and the entry's limitations."
+      }
+    },
+    {
+      "id": "microsoft-markitdown",
+      "name": "MarkItDown",
+      "url": "https://github.com/microsoft/markitdown",
+      "category": "memory-retrieval-and-document-processing",
+      "pt": {
+        "type": "Conversor de documentos Python",
+        "description": "Converte arquivos e documentos de escritório em Markdown para leitura e processamento.",
+        "usage": "Use para preparar conteúdo textual para assistentes; formatos e dependências variam, e conversão pode perder layout. MIT."
+      },
+      "en": {
+        "type": "Python document converter",
+        "description": "Converts files and office documents into Markdown for reading and processing.",
+        "usage": "Use to prepare textual content for assistants; formats and dependencies vary, and conversion may lose layout. MIT."
+      },
+      "license": "MIT",
+      "license_source": "https://github.com/microsoft/markitdown",
+      "review_level": "documentary",
+      "experimental": false,
+      "test_evidence": [],
+      "metadata_reviewed_on": "2026-12-15",
+      "compatibility_verified": false,
+      "compatibility_notes": {
+        "pt": "Consulte os requisitos na fonte oficial e as limitações da entrada.",
+        "en": "Check upstream requirements and the entry's limitations."
+      }
+    },
+    {
+      "id": "garrytan-gbrain",
+      "name": "GBrain",
+      "url": "https://github.com/garrytan/gbrain",
+      "category": "memory-retrieval-and-document-processing",
+      "pt": {
+        "type": "Base de conhecimento para agentes",
+        "description": "Organiza conhecimento persistente e recuperação de contexto, com foco em OpenClaw e Hermes.",
+        "usage": "Experimental. Compare recuperação, atualização e exclusão de dados; confirme requisitos de integração e armazenamento. MIT."
+      },
+      "en": {
+        "type": "Agent knowledge base",
+        "description": "Organizes persistent knowledge and context retrieval, with a focus on OpenClaw and Hermes.",
+        "usage": "Experimental. Compare retrieval, updates and deletion; verify integration and storage requirements. MIT."
+      },
+      "license": "MIT",
+      "license_source": "https://github.com/garrytan/gbrain",
+      "review_level": "documentary",
+      "experimental": true,
+      "test_evidence": [],
+      "metadata_reviewed_on": "2026-12-15",
+      "compatibility_verified": false,
+      "compatibility_notes": {
+        "pt": "Consulte os requisitos na fonte oficial e as limitações da entrada.",
+        "en": "Check upstream requirements and the entry's limitations."
+      }
+    },
+    {
+      "id": "volcengine-openviking",
+      "name": "OpenViking",
+      "url": "https://github.com/volcengine/OpenViking",
+      "category": "memory-retrieval-and-document-processing",
+      "pt": {
+        "type": "Banco de contexto para agentes",
+        "description": "Unifica memória, conhecimento para RAG e skills em uma estrutura de contexto.",
+        "usage": "Experimental. Avalie relevância da recuperação, isolamento, retenção e dependências de modelos. AGPL-3.0."
+      },
+      "en": {
+        "type": "Agent context database",
+        "description": "Unifies memory, RAG knowledge and skills in a context structure.",
+        "usage": "Experimental. Evaluate retrieval relevance, isolation, retention and model dependencies. AGPL-3.0."
+      },
+      "license": "AGPL-3.0",
+      "license_source": "https://github.com/volcengine/OpenViking",
+      "review_level": "documentary",
+      "experimental": true,
+      "test_evidence": [],
+      "metadata_reviewed_on": "2026-12-15",
+      "compatibility_verified": false,
+      "compatibility_notes": {
+        "pt": "Consulte os requisitos na fonte oficial e as limitações da entrada.",
+        "en": "Check upstream requirements and the entry's limitations."
+      }
+    },
+    {
+      "id": "hindsightai-hindsight",
+      "name": "Hindsight",
+      "url": "https://github.com/hindsightai/hindsight",
+      "category": "memory-retrieval-and-document-processing",
+      "pt": {
+        "type": "Sistema de memória de agentes",
+        "description": "Armazena e recupera conhecimento e experiências para apoiar continuidade de agentes.",
+        "usage": "Experimental. Teste atribuição de fontes, memória incorreta, exclusão, privacidade e custos de inferência. MIT."
+      },
+      "en": {
+        "type": "Agent memory system",
+        "description": "Stores and retrieves knowledge and experiences to support agent continuity.",
+        "usage": "Experimental. Test source attribution, incorrect memories, deletion, privacy and inference costs. MIT."
+      },
+      "license": "MIT",
+      "license_source": "https://github.com/hindsightai/hindsight",
+      "review_level": "documentary",
+      "experimental": true,
+      "test_evidence": [],
+      "metadata_reviewed_on": "2026-12-15",
+      "compatibility_verified": false,
+      "compatibility_notes": {
+        "pt": "Consulte os requisitos na fonte oficial e as limitações da entrada.",
+        "en": "Check upstream requirements and the entry's limitations."
+      }
+    },
+    {
+      "id": "promptfoo-promptfoo",
+      "name": "Promptfoo",
+      "url": "https://github.com/promptfoo/promptfoo",
+      "category": "ai-evaluation-and-observability",
+      "pt": {
+        "type": "Ferramenta de avaliação de IA",
+        "description": "Compara prompts, modelos, agentes e pipelines RAG; integra testes de regressão e avaliações de segurança ao CI.",
+        "usage": "Use para estabelecer critérios mensuráveis de qualidade e segurança em ambientes autorizados. Controle custos e dados enviados aos provedores. MIT."
+      },
+      "en": {
+        "type": "AI evaluation tool",
+        "description": "Compares prompts, models, agents and RAG pipelines; integrates regression and security evaluations into CI.",
+        "usage": "Use to establish measurable quality and security criteria in authorized environments. Control costs and data sent to providers. MIT."
+      },
+      "license": "MIT",
+      "license_source": "https://github.com/promptfoo/promptfoo",
+      "review_level": "documentary",
+      "experimental": false,
+      "test_evidence": [],
+      "metadata_reviewed_on": "2026-12-15",
+      "compatibility_verified": false,
+      "compatibility_notes": {
+        "pt": "Consulte os requisitos na fonte oficial e as limitações da entrada.",
+        "en": "Check upstream requirements and the entry's limitations."
+      }
+    },
+    {
+      "id": "langfuse-langfuse",
+      "name": "Langfuse",
+      "url": "https://github.com/langfuse/langfuse",
+      "category": "ai-evaluation-and-observability",
+      "pt": {
+        "type": "Plataforma de observabilidade de IA",
+        "description": "Registra traces, métricas, avaliações e versões de prompts para acompanhar aplicações e agentes.",
+        "usage": "Use para investigar latência, custos e qualidade. Configure retenção, mascaramento de dados e controle de acesso; hospedagem própria ou cloud. MIT exceto diretórios ee, com termos próprios."
+      },
+      "en": {
+        "type": "AI observability platform",
+        "description": "Records traces, metrics, evaluations and prompt versions to monitor applications and agents.",
+        "usage": "Use to investigate latency, costs and quality. Configure retention, data masking and access controls; self-hosted or cloud. MIT except ee directories, which have separate terms."
+      },
+      "license": "MIT (except ee directories)",
+      "license_source": "https://github.com/langfuse/langfuse",
+      "review_level": "documentary",
+      "experimental": false,
+      "test_evidence": [],
+      "metadata_reviewed_on": "2026-12-15",
+      "compatibility_verified": false,
+      "compatibility_notes": {
+        "pt": "Consulte os requisitos na fonte oficial e as limitações da entrada.",
+        "en": "Check upstream requirements and the entry's limitations."
+      }
+    },
+    {
+      "id": "ollama-ollama",
+      "name": "Ollama",
+      "url": "https://github.com/ollama/ollama",
+      "category": "local-inference-and-ai-interfaces",
+      "pt": {
+        "type": "Runtime de modelos de IA",
+        "description": "Facilita obter e executar modelos de linguagem localmente e disponibilizá-los por API.",
+        "usage": "Use para protótipos locais; confira memória, aceleração, contexto e suporte a ferramentas de cada modelo. Runtime MIT; pesos têm licenças próprias."
+      },
+      "en": {
+        "type": "AI model runtime",
+        "description": "Simplifies obtaining and running language models locally and exposing them via an API.",
+        "usage": "Use for local prototypes; check memory, acceleration, context and tool support per model. MIT runtime; model weights have separate licenses."
+      },
+      "license": "MIT",
+      "license_source": "https://github.com/ollama/ollama",
+      "review_level": "documentary",
+      "experimental": false,
+      "test_evidence": [],
+      "metadata_reviewed_on": "2026-12-15",
+      "compatibility_verified": false,
+      "compatibility_notes": {
+        "pt": "Consulte os requisitos na fonte oficial e as limitações da entrada.",
+        "en": "Check upstream requirements and the entry's limitations."
+      }
+    },
+    {
+      "id": "ggml-org-llama-cpp",
+      "name": "llama.cpp",
+      "url": "https://github.com/ggml-org/llama.cpp",
+      "category": "local-inference-and-ai-interfaces",
+      "pt": {
+        "type": "Motor de inferência C/C++",
+        "description": "Executa modelos de linguagem, incluindo versões quantizadas, em diferentes plataformas e backends.",
+        "usage": "Use para controle fino de inferência local. Verifique formato GGUF, suporte a hardware e recursos do modelo. MIT; licenças dos pesos variam."
+      },
+      "en": {
+        "type": "C/C++ inference engine",
+        "description": "Runs language models, including quantized versions, across platforms and backends.",
+        "usage": "Use for fine-grained local inference control. Check GGUF format, hardware support and model capabilities. MIT; weight licenses vary."
+      },
+      "license": "MIT",
+      "license_source": "https://github.com/ggml-org/llama.cpp",
+      "review_level": "documentary",
+      "experimental": false,
+      "test_evidence": [],
+      "metadata_reviewed_on": "2026-12-15",
+      "compatibility_verified": false,
+      "compatibility_notes": {
+        "pt": "Consulte os requisitos na fonte oficial e as limitações da entrada.",
+        "en": "Check upstream requirements and the entry's limitations."
+      }
+    },
+    {
+      "id": "open-webui-open-webui",
+      "name": "Open WebUI",
+      "url": "https://github.com/open-webui/open-webui",
+      "category": "local-inference-and-ai-interfaces",
+      "pt": {
+        "type": "Interface de IA self-hosted",
+        "description": "Oferece interface de conversa e integrações com Ollama e APIs compatíveis com OpenAI.",
+        "usage": "Use para acesso a modelos locais ou remotos; configure autenticação, privacidade e rede. Licença Open WebUI exige preservar a marca, com contribuições anteriores sob termos originais."
+      },
+      "en": {
+        "type": "Self-hosted AI interface",
+        "description": "Provides a chat interface and integrations with Ollama and OpenAI-compatible APIs.",
+        "usage": "Use for access to local or remote models; configure authentication, privacy and networking. Open WebUI License requires preserving branding; earlier contributions retain original terms."
+      },
+      "license": "Open WebUI License (branding conditions; prior code under original terms)",
+      "license_source": "https://github.com/open-webui/open-webui",
+      "review_level": "documentary",
+      "experimental": false,
+      "test_evidence": [],
+      "metadata_reviewed_on": "2026-12-15",
+      "compatibility_verified": false,
+      "compatibility_notes": {
+        "pt": "Consulte os requisitos na fonte oficial e as limitações da entrada.",
+        "en": "Check upstream requirements and the entry's limitations."
+      }
+    },
+    {
+      "id": "vllm-project-vllm",
+      "name": "vLLM",
+      "url": "https://github.com/vllm-project/vllm",
+      "category": "local-inference-and-ai-interfaces",
+      "pt": {
+        "type": "Motor de inferência e serving",
+        "description": "Executa e serve LLMs com foco em throughput e eficiência de memória.",
+        "usage": "Use para servir modelos em ambientes compatíveis; confira GPU, drivers, quantização e requisitos de memória. Apache 2.0; pesos têm termos próprios."
+      },
+      "en": {
+        "type": "Inference and serving engine",
+        "description": "Runs and serves LLMs with a focus on throughput and memory efficiency.",
+        "usage": "Use to serve models in compatible environments; check GPU, drivers, quantization and memory requirements. Apache 2.0; weights have separate terms."
+      },
+      "license": "Apache-2.0",
+      "license_source": "https://github.com/vllm-project/vllm",
+      "review_level": "documentary",
+      "experimental": false,
+      "test_evidence": [],
+      "metadata_reviewed_on": "2026-12-15",
+      "compatibility_verified": false,
+      "compatibility_notes": {
+        "pt": "Consulte os requisitos na fonte oficial e as limitações da entrada.",
+        "en": "Check upstream requirements and the entry's limitations."
+      }
+    },
+    {
+      "id": "sgl-project-sglang",
+      "name": "SGLang",
+      "url": "https://github.com/sgl-project/sglang",
+      "category": "local-inference-and-ai-interfaces",
+      "pt": {
+        "type": "Framework de serving",
+        "description": "Oferece infraestrutura de inferência para modelos de linguagem e multimodais.",
+        "usage": "Use para avaliar desempenho e concorrência de serving; confirme suporte de hardware, modelos e dependências. Apache 2.0."
+      },
+      "en": {
+        "type": "Serving framework",
+        "description": "Provides inference infrastructure for language and multimodal models.",
+        "usage": "Use to evaluate serving performance and concurrency; confirm hardware, model and dependency support. Apache 2.0."
+      },
+      "license": "Apache-2.0",
+      "license_source": "https://github.com/sgl-project/sglang",
+      "review_level": "documentary",
+      "experimental": false,
+      "test_evidence": [],
+      "metadata_reviewed_on": "2026-12-15",
+      "compatibility_verified": false,
+      "compatibility_notes": {
+        "pt": "Consulte os requisitos na fonte oficial e as limitações da entrada.",
+        "en": "Check upstream requirements and the entry's limitations."
+      }
+    },
+    {
+      "id": "elementalsouls-claude-bughunter",
+      "name": "Claude-BugHunter",
+      "url": "https://github.com/elementalsouls/Claude-BugHunter",
+      "category": "cybersecurity-and-auditing",
+      "pt": {
+        "type": "Pacote de skills",
+        "description": "Reúne 85 skills de segurança de aplicações, bug bounty, avaliação de superfície externa, validação de vulnerabilidades e elaboração de relatórios.",
+        "usage": "Experimental. Use em auditorias autorizadas e laboratórios próprios. O formato SKILL.md é compatível com Claude Code e Codex CLI segundo a documentação original; os comandos específicos do Claude não são portáveis."
+      },
+      "en": {
+        "type": "Skill package",
+        "description": "Collects 85 skills for application security, bug bounty, external attack-surface assessment, vulnerability validation and reporting.",
+        "usage": "Experimental. Use only in authorized audits and owned labs. Upstream documentation states SKILL.md compatibility with Claude Code and Codex CLI; Claude-specific commands are not portable."
+      },
+      "license": "MIT",
+      "license_source": "https://github.com/elementalsouls/Claude-BugHunter",
+      "review_level": "documentary",
+      "experimental": true,
+      "test_evidence": [],
+      "metadata_reviewed_on": "2026-12-15",
+      "compatibility_verified": false,
+      "compatibility_notes": {
+        "pt": "Consulte os requisitos na fonte oficial e as limitações da entrada.",
+        "en": "Check upstream requirements and the entry's limitations."
+      }
+    },
+    {
+      "id": "baarai-artex",
+      "name": "ARTEX",
+      "url": "https://github.com/BaaRai/ARTEX",
+      "category": "cybersecurity-and-auditing",
+      "pt": {
+        "type": "Plataforma multiagente de pentest self-hosted",
+        "description": "Coordena agentes de planejamento e execução de testes de segurança, registra evidências HTTP, organiza ativos e resultados em grafos e oferece controles de escopo, aprovação humana e isolamento. Suporta Ollama e endpoints compatíveis com OpenAI e Anthropic.",
+        "usage": "Experimental. Use em laboratórios próprios e auditorias explicitamente autorizadas, com escopo restrito, sandbox e supervisão humana. Licença AGPL-3.0."
+      },
+      "en": {
+        "type": "Self-hosted multi-agent penetration-testing platform",
+        "description": "Coordinates security-test planning and execution, records HTTP evidence, organizes assets and results in graphs, and provides scope, human approval and isolation controls. Supports Ollama and OpenAI- and Anthropic-compatible endpoints.",
+        "usage": "Experimental. Use only in owned labs and explicitly authorized audits, with restricted scope, sandboxing and human oversight. AGPL-3.0 license."
+      },
+      "license": "AGPL-3.0",
+      "license_source": "https://github.com/BaaRai/ARTEX",
+      "review_level": "documentary",
+      "experimental": true,
+      "test_evidence": [],
+      "metadata_reviewed_on": "2026-12-15",
+      "compatibility_verified": false,
+      "compatibility_notes": {
+        "pt": "Consulte os requisitos na fonte oficial e as limitações da entrada.",
+        "en": "Check upstream requirements and the entry's limitations."
+      }
+    },
+    {
+      "id": "cloudflare-security-audit-skill",
+      "name": "Cloudflare Security Audit Skill",
+      "url": "https://github.com/cloudflare/security-audit-skill",
+      "category": "cybersecurity-and-auditing",
+      "pt": {
+        "type": "Skill de auditoria de segurança com subagentes",
+        "description": "Realiza revisão de segurança de código, modelagem de ameaças, revisão de mudanças em CI e investigação aprofundada de achados em sandbox. Produz relatórios com evidências, impacto, correções e verificação independente.",
+        "usage": "Experimental. Use em código próprio ou auditorias autorizadas. Requer Node.js 18+, Git e agente com subagentes. Execute em contêiner descartável ou VM, com código somente leitura e rede restrita; o kit de contêiner documenta limitações do Codex. A auditoria padrão é estática e os achados precisam ser confirmados. Considere o custo de modelos."
+      },
+      "en": {
+        "type": "Security auditing skill with subagents",
+        "description": "Performs source-code security reviews, threat modeling, CI change reviews and deeper sandboxed investigation. Reports evidence, impact, fixes and independent verification.",
+        "usage": "Experimental. Use on owned code or authorized audits. Requires Node.js 18+, Git and an agent with subagents. Use a disposable container or VM, read-only code and restricted networking; the container kit documents Codex limitations. Default auditing is static and findings require confirmation. Consider model costs."
+      },
+      "license": "MIT",
+      "license_source": "https://github.com/cloudflare/security-audit-skill",
+      "review_level": "documentary",
+      "experimental": true,
+      "test_evidence": [],
+      "metadata_reviewed_on": "2026-12-15",
+      "compatibility_verified": false,
+      "compatibility_notes": {
+        "pt": "Consulte os requisitos na fonte oficial e as limitações da entrada.",
+        "en": "Check upstream requirements and the entry's limitations."
+      }
+    },
+    {
+      "id": "morluto-rea",
+      "name": "REA — Reverse Engineer Anything",
+      "url": "https://github.com/morluto/rea",
+      "category": "cybersecurity-and-auditing",
+      "pt": {
+        "type": "Ferramenta de engenharia reversa / MCP / CLI",
+        "description": "Conecta agentes a ferramentas de análise de binários, aplicações JavaScript/Electron, .NET, Android, firmware e sites, produzindo evidências para explicar comportamentos mesmo sem código-fonte. Pode integrar Hopper, Ghidra e IDA conforme o alvo.",
+        "usage": "Experimental. Use para interoperabilidade, investigação de software próprio ou autorizado, análise defensiva e aprendizado em laboratório. Requer Node.js e, conforme o formato, um provedor de análise compatível. Respeite licenças, direitos autorais e permissões; não use para contornar controles de acesso. Código próprio do REA sob MIT, componentes externos com termos próprios."
+      },
+      "en": {
+        "type": "Reverse engineering tool / MCP / CLI",
+        "description": "Connects agents to analysis tools for binaries, JavaScript/Electron, .NET, Android, firmware and websites, providing evidence of behavior even without source code. Can integrate Hopper, Ghidra and IDA depending on the target.",
+        "usage": "Experimental. Use for interoperability, owned or authorized software investigation, defensive analysis and lab learning. Requires Node.js and a suitable analysis provider for some formats. Respect licenses, copyright and permissions; do not bypass access controls. REA-authored code is MIT; external components have separate terms."
+      },
+      "license": "MIT (REA-authored code; third-party terms vary)",
+      "license_source": "https://github.com/morluto/rea",
+      "review_level": "documentary",
+      "experimental": true,
+      "test_evidence": [],
+      "metadata_reviewed_on": "2026-12-15",
+      "compatibility_verified": false,
+      "compatibility_notes": {
+        "pt": "Consulte os requisitos na fonte oficial e as limitações da entrada.",
+        "en": "Check upstream requirements and the entry's limitations."
+      }
+    },
+    {
+      "id": "gitleaks-gitleaks",
+      "name": "Gitleaks",
+      "url": "https://github.com/gitleaks/gitleaks",
+      "category": "cybersecurity-and-auditing",
+      "pt": {
+        "type": "Scanner de segredos",
+        "description": "Detecta possíveis credenciais, tokens e outros segredos em arquivos e histórico Git.",
+        "usage": "Use em pre-commit e CI de projetos próprios. Revise falsos positivos e revogue segredos realmente expostos; não publique achados sensíveis. MIT."
+      },
+      "en": {
+        "type": "Secret scanner",
+        "description": "Detects potential credentials, tokens and other secrets in files and Git history.",
+        "usage": "Use in pre-commit and CI for owned projects. Review false positives and revoke exposed secrets; do not publish sensitive findings. MIT."
+      },
+      "license": "MIT",
+      "license_source": "https://github.com/gitleaks/gitleaks",
+      "review_level": "documentary",
+      "experimental": false,
+      "test_evidence": [],
+      "metadata_reviewed_on": "2026-12-15",
+      "compatibility_verified": false,
+      "compatibility_notes": {
+        "pt": "Consulte os requisitos na fonte oficial e as limitações da entrada.",
+        "en": "Check upstream requirements and the entry's limitations."
+      }
+    },
+    {
+      "id": "aquasecurity-trivy",
+      "name": "Trivy",
+      "url": "https://github.com/aquasecurity/trivy",
+      "category": "cybersecurity-and-auditing",
+      "pt": {
+        "type": "Scanner de segurança",
+        "description": "Identifica vulnerabilidades, configurações inseguras, segredos e componentes de software em ambientes como containers e repositórios.",
+        "usage": "Use em CI e auditorias defensivas; mantenha bases de vulnerabilidades atualizadas e valide resultados e impacto. Apache 2.0."
+      },
+      "en": {
+        "type": "Security scanner",
+        "description": "Identifies vulnerabilities, misconfigurations, secrets and software components in environments such as containers and repositories.",
+        "usage": "Use in CI and defensive audits; keep vulnerability databases current and validate findings and impact. Apache 2.0."
+      },
+      "license": "Apache-2.0",
+      "license_source": "https://github.com/aquasecurity/trivy",
+      "review_level": "documentary",
+      "experimental": false,
+      "test_evidence": [],
+      "metadata_reviewed_on": "2026-12-15",
+      "compatibility_verified": false,
+      "compatibility_notes": {
+        "pt": "Consulte os requisitos na fonte oficial e as limitações da entrada.",
+        "en": "Check upstream requirements and the entry's limitations."
+      }
+    },
+    {
+      "id": "pierridotite-mobile-agent-testers",
+      "name": "Mobile Agent Testers",
+      "url": "https://github.com/pierridotite/mobile-agent-testers",
+      "category": "automated-testing-and-software-quality",
+      "pt": {
+        "type": "Framework de testes exploratórios com agentes",
+        "description": "Executa agentes Claude Code em emuladores Android e simuladores iOS via GitHub Actions, com personas, idiomas e configurações de acessibilidade diferentes; gera relatórios com capturas de tela e permite converter trajetórias Android em testes reproduzíveis com Maestro.",
+        "usage": "Experimental. Use para detectar falhas de interface, navegação, acessibilidade e regressões em aplicativos móveis. Requer configuração de credenciais e custos de modelo; runners podem ter custos conforme o plano e o repositório. Integração direta com Codex não confirmada. Licença MIT."
+      },
+      "en": {
+        "type": "Agent-based exploratory testing framework",
+        "description": "Runs Claude Code agents on Android emulators and iOS simulators via GitHub Actions, using different personas, languages and accessibility settings. Produces screenshot reports and converts Android journeys into reproducible Maestro tests.",
+        "usage": "Experimental. Use to detect UI, navigation, accessibility and regression issues in mobile apps. Requires credentials and incurs model costs; runner costs depend on the plan and repository. Direct Codex integration is unconfirmed. MIT license."
+      },
+      "license": "MIT",
+      "license_source": "https://github.com/pierridotite/mobile-agent-testers",
+      "review_level": "documentary",
+      "experimental": true,
+      "test_evidence": [],
+      "metadata_reviewed_on": "2026-12-15",
+      "compatibility_verified": false,
+      "compatibility_notes": {
+        "pt": "Consulte os requisitos na fonte oficial e as limitações da entrada.",
+        "en": "Check upstream requirements and the entry's limitations."
+      }
+    },
+    {
+      "id": "browser-use-browser-use",
+      "name": "Browser Use",
+      "url": "https://github.com/browser-use/browser-use",
+      "category": "automated-testing-and-software-quality",
+      "pt": {
+        "type": "Agente e biblioteca de automação web",
+        "description": "Permite que modelos orientem ações em navegadores reais por meio de ferramentas e código.",
+        "usage": "Experimental. Use em testes próprios e automações autorizadas; limite domínios, credenciais e ações com efeitos externos. Biblioteca MIT; modelos e serviços cloud podem cobrar."
+      },
+      "en": {
+        "type": "Browser automation agent and library",
+        "description": "Allows models to direct actions in real browsers through tools and code.",
+        "usage": "Experimental. Use for owned tests and authorized automation; restrict domains, credentials and external side effects. MIT library; model and cloud services may incur costs."
+      },
+      "license": "MIT",
+      "license_source": "https://github.com/browser-use/browser-use",
+      "review_level": "documentary",
+      "experimental": true,
+      "test_evidence": [],
+      "metadata_reviewed_on": "2026-12-15",
+      "compatibility_verified": false,
+      "compatibility_notes": {
+        "pt": "Consulte os requisitos na fonte oficial e as limitações da entrada.",
+        "en": "Check upstream requirements and the entry's limitations."
+      }
+    },
+    {
+      "id": "microsoft-playwright",
+      "name": "Playwright",
+      "url": "https://github.com/microsoft/playwright",
+      "category": "automated-testing-and-software-quality",
+      "pt": {
+        "type": "Framework de testes web",
+        "description": "Automatiza Chromium, Firefox e WebKit com uma API comum.",
+        "usage": "Use para testes ponta a ponta reproduzíveis, inclusive sem IA. Requer instalação de navegadores e dependências do ambiente. Apache 2.0."
+      },
+      "en": {
+        "type": "Web testing framework",
+        "description": "Automates Chromium, Firefox and WebKit through a common API.",
+        "usage": "Use for reproducible end-to-end tests, including without AI. Requires browser installation and environment dependencies. Apache 2.0."
+      },
+      "license": "Apache-2.0",
+      "license_source": "https://github.com/microsoft/playwright",
+      "review_level": "documentary",
+      "experimental": false,
+      "test_evidence": [],
+      "metadata_reviewed_on": "2026-12-15",
+      "compatibility_verified": false,
+      "compatibility_notes": {
+        "pt": "Consulte os requisitos na fonte oficial e as limitações da entrada.",
+        "en": "Check upstream requirements and the entry's limitations."
+      }
+    },
+    {
+      "id": "microsoft-playwright-mcp",
+      "name": "Playwright MCP",
+      "url": "https://github.com/microsoft/playwright-mcp",
+      "category": "automated-testing-and-software-quality",
+      "pt": {
+        "type": "Servidor MCP de automação web",
+        "description": "Expõe funções de navegador do Playwright a clientes MCP compatíveis.",
+        "usage": "Experimental. Use em testes autorizados com agentes; restrinja navegação, dados e permissões. Não substitui testes determinísticos nem isolamento. Apache 2.0."
+      },
+      "en": {
+        "type": "Browser automation MCP server",
+        "description": "Exposes Playwright browser functions to compatible MCP clients.",
+        "usage": "Experimental. Use in authorized agent-driven tests; restrict navigation, data and permissions. Does not replace deterministic tests or isolation. Apache 2.0."
+      },
+      "license": "Apache-2.0",
+      "license_source": "https://github.com/microsoft/playwright-mcp",
+      "review_level": "documentary",
+      "experimental": true,
+      "test_evidence": [],
+      "metadata_reviewed_on": "2026-12-15",
+      "compatibility_verified": false,
+      "compatibility_notes": {
+        "pt": "Consulte os requisitos na fonte oficial e as limitações da entrada.",
+        "en": "Check upstream requirements and the entry's limitations."
+      }
+    },
+    {
+      "id": "k-dense-ai-scientific-agent-skills",
+      "name": "Scientific Agent Skills",
+      "url": "https://github.com/K-Dense-AI/scientific-agent-skills",
+      "category": "science-research-and-data-analysis",
+      "pt": {
+        "type": "Coleção de skills científicas",
+        "description": "Reúne fluxos de pesquisa, análise e acesso a recursos científicos para agentes, incluindo biologia, química e medicina.",
+        "usage": "Experimental. Use para estudo e pesquisa com revisão humana; verifique fontes, dependências, credenciais, licenças de dados e reprodutibilidade. Não substitui avaliação especializada. MIT."
+      },
+      "en": {
+        "type": "Scientific skill collection",
+        "description": "Provides research, analysis and scientific-resource workflows for agents, including biology, chemistry and medicine.",
+        "usage": "Experimental. Use for learning and research with human review; verify sources, dependencies, credentials, data licenses and reproducibility. Not a substitute for expert assessment. MIT."
+      },
+      "license": "MIT",
+      "license_source": "https://github.com/K-Dense-AI/scientific-agent-skills",
+      "review_level": "documentary",
+      "experimental": true,
+      "test_evidence": [],
+      "metadata_reviewed_on": "2026-12-15",
+      "compatibility_verified": false,
+      "compatibility_notes": {
+        "pt": "Consulte os requisitos na fonte oficial e as limitações da entrada.",
+        "en": "Check upstream requirements and the entry's limitations."
+      }
+    },
+    {
+      "id": "op7418-guizang-game-skill",
+      "name": "Guizang Game Skill",
+      "url": "https://github.com/op7418/guizang-game-skill",
+      "category": "game-development",
+      "pt": {
+        "type": "Skill para agentes de programação",
+        "description": "Orienta a criação de jogos de ação 3D para navegador com Three.js e WebGL, incluindo planejamento, geração de assets, animação, combate, efeitos, testes visuais e empacotamento.",
+        "usage": "Experimental. Útil para protótipos web e como referência de game design. Compatibilidade com Claude Code e Codex declarada pelo autor; requer Node.js 18+ e pode depender de serviços externos de assets. Integração nativa com Roblox Studio e Luau não confirmada. Validada integralmente em um único projeto segundo o autor. Skill AGPL-3.0; assets da demonstração têm direitos reservados."
+      },
+      "en": {
+        "type": "Coding agent skill",
+        "description": "Guides creation of browser-based 3D action games with Three.js and WebGL, including planning, asset generation, animation, combat, effects, visual tests and packaging.",
+        "usage": "Experimental. Useful for web prototypes and game design reference. The author claims Claude Code and Codex compatibility; requires Node.js 18+ and may depend on external asset services. Native Roblox Studio and Luau integration is unconfirmed. According to the author, end-to-end validation covers one project. Skill is AGPL-3.0; demo assets are all rights reserved."
+      },
+      "license": "AGPL-3.0 (skill only; demo assets reserved)",
+      "license_source": "https://github.com/op7418/guizang-game-skill",
+      "review_level": "documentary",
+      "experimental": true,
+      "test_evidence": [],
+      "metadata_reviewed_on": "2026-12-15",
+      "compatibility_verified": false,
+      "compatibility_notes": {
+        "pt": "Consulte os requisitos na fonte oficial e as limitações da entrada.",
+        "en": "Check upstream requirements and the entry's limitations."
+      }
+    },
+    {
+      "id": "godotengine-godot",
+      "name": "Godot",
+      "url": "https://github.com/godotengine/godot",
+      "category": "game-development",
+      "pt": {
+        "type": "Motor de jogos 2D e 3D",
+        "description": "Oferece editor, engine e ferramentas para desenvolver jogos multiplataforma.",
+        "usage": "Use para jogos independentes e protótipos; confirme requisitos das plataformas de exportação e licenças de assets. Não substitui Roblox Studio. MIT."
+      },
+      "en": {
+        "type": "2D and 3D game engine",
+        "description": "Provides an editor, engine and tools for cross-platform game development.",
+        "usage": "Use for independent games and prototypes; check export platform requirements and asset licenses. Not a Roblox Studio replacement. MIT."
+      },
+      "license": "MIT",
+      "license_source": "https://github.com/godotengine/godot",
+      "review_level": "documentary",
+      "experimental": false,
+      "test_evidence": [],
+      "metadata_reviewed_on": "2026-12-15",
+      "compatibility_verified": false,
+      "compatibility_notes": {
+        "pt": "Consulte os requisitos na fonte oficial e as limitações da entrada.",
+        "en": "Check upstream requirements and the entry's limitations."
+      }
+    },
+    {
+      "id": "lottiefiles-motion-design-skill",
+      "name": "Motion Design Skill",
+      "url": "https://github.com/LottieFiles/motion-design-skill",
+      "category": "motion-design-and-interfaces",
+      "pt": {
+        "type": "Skill",
+        "description": "Orienta ritmo, transições e movimento na interface.",
+        "usage": "Primeira escolha para melhorar microinterações e expressões; não exige trocar o motor de animação."
+      },
+      "en": {
+        "type": "Skill",
+        "description": "Guides rhythm, transitions and interface motion.",
+        "usage": "Useful for improving microinteractions and expressions without replacing the animation engine."
+      },
+      "license": "MIT",
+      "license_source": "https://github.com/LottieFiles/motion-design-skill",
+      "review_level": "documentary",
+      "experimental": false,
+      "test_evidence": [],
+      "metadata_reviewed_on": "2026-12-15",
+      "compatibility_verified": false,
+      "compatibility_notes": {
+        "pt": "Consulte os requisitos na fonte oficial e as limitações da entrada.",
+        "en": "Check upstream requirements and the entry's limitations."
+      }
+    },
+    {
+      "id": "niazmorshed2007-reanimate",
+      "name": "Reanimate",
+      "url": "https://github.com/NiazMorshed2007/reanimate",
+      "category": "motion-design-and-interfaces",
+      "pt": {
+        "type": "Skill",
+        "description": "Captura e compara movimento de referências web para apoiar a recriação quadro a quadro.",
+        "usage": "Use em animações próprias ou autorizadas, quando timing e alinhamento precisam bater."
+      },
+      "en": {
+        "type": "Skill",
+        "description": "Captures and compares motion from web references to support frame-by-frame recreation.",
+        "usage": "Use owned or authorized animations when timing and alignment must match."
+      },
+      "license": "MIT",
+      "license_source": "https://github.com/NiazMorshed2007/reanimate",
+      "review_level": "documentary",
+      "experimental": false,
+      "test_evidence": [],
+      "metadata_reviewed_on": "2026-12-15",
+      "compatibility_verified": false,
+      "compatibility_notes": {
+        "pt": "Consulte os requisitos na fonte oficial e as limitações da entrada.",
+        "en": "Check upstream requirements and the entry's limitations."
+      }
+    },
+    {
+      "id": "tejashmakwana-motionmaxxing",
+      "name": "Motionmaxxing",
+      "url": "https://github.com/Tejashmakwana/motionmaxxing",
+      "category": "motion-design-and-interfaces",
+      "pt": {
+        "type": "Skill",
+        "description": "Orienta o acabamento visual de vídeos e motion graphics feitos com agentes.",
+        "usage": "Experimental. Use para revisar hierarquia visual, composição e ritmo."
+      },
+      "en": {
+        "type": "Skill",
+        "description": "Guides visual refinement of agent-produced videos and motion graphics.",
+        "usage": "Experimental. Use to review visual hierarchy, composition and rhythm."
+      },
+      "license": "Apache-2.0",
+      "license_source": "https://github.com/Tejashmakwana/motionmaxxing",
+      "review_level": "documentary",
+      "experimental": true,
+      "test_evidence": [],
+      "metadata_reviewed_on": "2026-12-15",
+      "compatibility_verified": false,
+      "compatibility_notes": {
+        "pt": "Consulte os requisitos na fonte oficial e as limitações da entrada.",
+        "en": "Check upstream requirements and the entry's limitations."
+      }
+    },
+    {
+      "id": "vincentwei1021-mg-styles-15",
+      "name": "MG Styles 15",
+      "url": "https://github.com/Vincentwei1021/mg-styles-15",
+      "category": "motion-design-and-interfaces",
+      "pt": {
+        "type": "Catálogo de estilos e demos",
+        "description": "Reúne 15 abordagens de motion design com exemplos e código.",
+        "usage": "Use como referência de estilo, não como motor de animação."
+      },
+      "en": {
+        "type": "Style and demo catalog",
+        "description": "Collects 15 motion design approaches with examples and code.",
+        "usage": "Use as a style reference, not an animation engine."
+      },
+      "license": "MIT",
+      "license_source": "https://github.com/Vincentwei1021/mg-styles-15",
+      "review_level": "documentary",
+      "experimental": false,
+      "test_evidence": [],
+      "metadata_reviewed_on": "2026-12-15",
+      "compatibility_verified": false,
+      "compatibility_notes": {
+        "pt": "Consulte os requisitos na fonte oficial e as limitações da entrada.",
+        "en": "Check upstream requirements and the entry's limitations."
+      }
+    },
+    {
+      "id": "alchaincyf-huashu-art-motion",
+      "name": "Huashu Art Motion",
+      "url": "https://github.com/alchaincyf/huashu-art-motion",
+      "category": "motion-design-and-interfaces",
+      "pt": {
+        "type": "Skill",
+        "description": "Propõe estilos e técnicas para animar ilustrações por código.",
+        "usage": "Experimental. Bom para explorar linguagem visual de clipes."
+      },
+      "en": {
+        "type": "Skill",
+        "description": "Suggests styles and techniques for animating illustrations through code.",
+        "usage": "Experimental. Useful for exploring a clip's visual language."
+      },
+      "license": "MIT",
+      "license_source": "https://github.com/alchaincyf/huashu-art-motion",
+      "review_level": "documentary",
+      "experimental": true,
+      "test_evidence": [],
+      "metadata_reviewed_on": "2026-12-15",
+      "compatibility_verified": false,
+      "compatibility_notes": {
+        "pt": "Consulte os requisitos na fonte oficial e as limitações da entrada.",
+        "en": "Check upstream requirements and the entry's limitations."
+      }
+    },
+    {
+      "id": "alexgreensh-anidoodle",
+      "name": "Anidoodle",
+      "url": "https://github.com/alexgreensh/anidoodle",
+      "category": "motion-design-and-interfaces",
+      "pt": {
+        "type": "Skill / ferramenta",
+        "description": "Cria ilustrações, loops e arte interativa escritos em código.",
+        "usage": "Experimente com pequenos loops e elementos visuais independentes."
+      },
+      "en": {
+        "type": "Skill / tool",
+        "description": "Creates code-based illustrations, loops and interactive art.",
+        "usage": "Experiment with small loops and independent visual elements."
+      },
+      "license": "Apache-2.0",
+      "license_source": "https://github.com/alexgreensh/anidoodle",
+      "review_level": "documentary",
+      "experimental": false,
+      "test_evidence": [],
+      "metadata_reviewed_on": "2026-12-15",
+      "compatibility_verified": false,
+      "compatibility_notes": {
+        "pt": "Consulte os requisitos na fonte oficial e as limitações da entrada.",
+        "en": "Check upstream requirements and the entry's limitations."
+      }
+    },
+    {
+      "id": "cocopon-tweakpane",
+      "name": "Tweakpane",
+      "url": "https://github.com/cocopon/tweakpane",
+      "category": "motion-design-and-interfaces",
+      "pt": {
+        "type": "Biblioteca JavaScript",
+        "description": "Cria painéis para ajustar parâmetros e observar valores em tempo real.",
+        "usage": "Útil para calibrar escala, duração e intensidade sem reeditar valores a cada teste."
+      },
+      "en": {
+        "type": "JavaScript library",
+        "description": "Creates panels for adjusting parameters and monitoring values in real time.",
+        "usage": "Useful for tuning scale, duration and intensity without editing values for each test."
+      },
+      "license": "MIT",
+      "license_source": "https://github.com/cocopon/tweakpane",
+      "review_level": "documentary",
+      "experimental": false,
+      "test_evidence": [],
+      "metadata_reviewed_on": "2026-12-15",
+      "compatibility_verified": false,
+      "compatibility_notes": {
+        "pt": "Consulte os requisitos na fonte oficial e as limitações da entrada.",
+        "en": "Check upstream requirements and the entry's limitations."
+      }
+    },
+    {
+      "id": "remotion-dev-skills",
+      "name": "Remotion Skills",
+      "url": "https://github.com/remotion-dev/skills",
+      "category": "video-compositing-and-educational-animation",
+      "pt": {
+        "type": "Pacote de skills",
+        "description": "Orienta a criação de vídeos programáticos com React e Remotion.",
+        "usage": "Primeira escolha para demos curtas, vídeos repetíveis e variações de conteúdo."
+      },
+      "en": {
+        "type": "Skill package",
+        "description": "Guides programmatic video creation with React and Remotion.",
+        "usage": "Useful for short demos, repeatable videos and content variations."
+      },
+      "license": null,
+      "license_source": "https://github.com/remotion-dev/skills",
+      "review_level": "documentary",
+      "experimental": false,
+      "test_evidence": [],
+      "metadata_reviewed_on": "2026-12-15",
+      "compatibility_verified": false,
+      "compatibility_notes": {
+        "pt": "Consulte os requisitos na fonte oficial e as limitações da entrada.",
+        "en": "Check upstream requirements and the entry's limitations."
+      }
+    },
+    {
+      "id": "leonxlnx-cinetic",
+      "name": "Cinetic",
+      "url": "https://github.com/Leonxlnx/cinetic",
+      "category": "video-compositing-and-educational-animation",
+      "pt": {
+        "type": "Skill / fluxo de vídeo",
+        "description": "Usa código para criar vídeos de lançamento e peças de motion design.",
+        "usage": "Alternativa para experimentar em um vídeo curto, fora da aplicação."
+      },
+      "en": {
+        "type": "Skill / video workflow",
+        "description": "Uses code to create launch videos and motion graphics.",
+        "usage": "Experiment with a short video outside the application."
+      },
+      "license": "MIT",
+      "license_source": "https://github.com/Leonxlnx/cinetic",
+      "review_level": "documentary",
+      "experimental": false,
+      "test_evidence": [],
+      "metadata_reviewed_on": "2026-12-15",
+      "compatibility_verified": false,
+      "compatibility_notes": {
+        "pt": "Consulte os requisitos na fonte oficial e as limitações da entrada.",
+        "en": "Check upstream requirements and the entry's limitations."
+      }
+    },
+    {
+      "id": "ffmpeg-ffmpeg",
+      "name": "FFmpeg",
+      "url": "https://github.com/FFmpeg/FFmpeg",
+      "category": "video-compositing-and-educational-animation",
+      "pt": {
+        "type": "Ferramenta de mídia",
+        "description": "Converte, codifica, combina e exporta áudio e vídeo.",
+        "usage": "Ferramenta base para finalizar ou automatizar mídias."
+      },
+      "en": {
+        "type": "Media tool",
+        "description": "Converts, encodes, combines and exports audio and video.",
+        "usage": "A foundational tool for media finishing and automation."
+      },
+      "license": "Mainly LGPL; optional GPL components; check build",
+      "license_source": "https://github.com/FFmpeg/FFmpeg",
+      "review_level": "documentary",
+      "experimental": false,
+      "test_evidence": [],
+      "metadata_reviewed_on": "2026-12-15",
+      "compatibility_verified": false,
+      "compatibility_notes": {
+        "pt": "Consulte os requisitos na fonte oficial e as limitações da entrada.",
+        "en": "Check upstream requirements and the entry's limitations."
+      }
+    },
+    {
+      "id": "storytold-effectcraft",
+      "name": "EffectCraft",
+      "url": "https://github.com/storytold/effectcraft",
+      "category": "video-compositing-and-educational-animation",
+      "pt": {
+        "type": "Aplicativo de composição",
+        "description": "Ferramenta em Rust para composição visual e motion graphics.",
+        "usage": "Avalie quando precisar de uma etapa de composição separada."
+      },
+      "en": {
+        "type": "Compositing application",
+        "description": "Rust-based visual compositing and motion graphics tool.",
+        "usage": "Evaluate when a separate compositing stage is needed."
+      },
+      "license": "Apache-2.0",
+      "license_source": "https://github.com/storytold/effectcraft",
+      "review_level": "documentary",
+      "experimental": false,
+      "test_evidence": [],
+      "metadata_reviewed_on": "2026-12-15",
+      "compatibility_verified": false,
+      "compatibility_notes": {
+        "pt": "Consulte os requisitos na fonte oficial e as limitações da entrada.",
+        "en": "Check upstream requirements and the entry's limitations."
+      }
+    },
+    {
+      "id": "manimcommunity-manim",
+      "name": "Manim",
+      "url": "https://github.com/ManimCommunity/manim",
+      "category": "video-compositing-and-educational-animation",
+      "pt": {
+        "type": "Framework Python",
+        "description": "Cria animações matemáticas e visualizações programáticas.",
+        "usage": "Use para aulas, fórmulas e explicações, não para animar um avatar."
+      },
+      "en": {
+        "type": "Python framework",
+        "description": "Creates mathematical animations and programmatic visualizations.",
+        "usage": "Use for lessons, formulas and explanations, not avatar animation."
+      },
+      "license": "MIT",
+      "license_source": "https://github.com/ManimCommunity/manim",
+      "review_level": "documentary",
+      "experimental": false,
+      "test_evidence": [],
+      "metadata_reviewed_on": "2026-12-15",
+      "compatibility_verified": false,
+      "compatibility_notes": {
+        "pt": "Consulte os requisitos na fonte oficial e as limitações da entrada.",
+        "en": "Check upstream requirements and the entry's limitations."
+      }
+    },
+    {
+      "id": "heygen-com-hyperframes",
+      "name": "HyperFrames",
+      "url": "https://github.com/heygen-com/hyperframes",
+      "category": "video-compositing-and-educational-animation",
+      "pt": {
+        "type": "Editor e framework de vídeo",
+        "description": "Cria e edita vídeos programáticos usando HTML e renderização para MP4.",
+        "usage": "Use em vídeos reproduzíveis e protótipos; confira dependências de renderização, compatibilidade do agente e direitos dos assets. Apache 2.0."
+      },
+      "en": {
+        "type": "Video editor and framework",
+        "description": "Creates and edits programmatic videos using HTML and MP4 rendering.",
+        "usage": "Use for reproducible videos and prototypes; check rendering dependencies, agent compatibility and asset rights. Apache 2.0."
+      },
+      "license": "Apache-2.0",
+      "license_source": "https://github.com/heygen-com/hyperframes",
+      "review_level": "documentary",
+      "experimental": false,
+      "test_evidence": [],
+      "metadata_reviewed_on": "2026-12-15",
+      "compatibility_verified": false,
+      "compatibility_notes": {
+        "pt": "Consulte os requisitos na fonte oficial e as limitações da entrada.",
+        "en": "Check upstream requirements and the entry's limitations."
+      }
+    },
+    {
+      "id": "el4cteo-blender-skills",
+      "name": "Blender Skills",
+      "url": "https://github.com/EL4CTEO/blender-skills",
+      "category": "3d-and-real-time-effects",
+      "pt": {
+        "type": "Pacote de skills",
+        "description": "Orienta modelagem, materiais, rig, animação e exportação no Blender.",
+        "usage": "Use em uma frente 3D; não substitui um rig Live2D."
+      },
+      "en": {
+        "type": "Skill package",
+        "description": "Guides modeling, materials, rigging, animation and export in Blender.",
+        "usage": "Use for 3D workflows; does not replace a Live2D rig."
+      },
+      "license": "MIT",
+      "license_source": "https://github.com/EL4CTEO/blender-skills",
+      "review_level": "documentary",
+      "experimental": false,
+      "test_evidence": [],
+      "metadata_reviewed_on": "2026-12-15",
+      "compatibility_verified": false,
+      "compatibility_notes": {
+        "pt": "Consulte os requisitos na fonte oficial e as limitações da entrada.",
+        "en": "Check upstream requirements and the entry's limitations."
+      }
+    },
+    {
+      "id": "pmndrs-react-postprocessing",
+      "name": "React Postprocessing",
+      "url": "https://github.com/pmndrs/react-postprocessing",
+      "category": "3d-and-real-time-effects",
+      "pt": {
+        "type": "Biblioteca JavaScript",
+        "description": "Adiciona efeitos de pós-processamento em cenas React Three Fiber.",
+        "usage": "Só vale se o projeto já usa esse ecossistema e precisa de efeitos de câmera."
+      },
+      "en": {
+        "type": "JavaScript library",
+        "description": "Adds post-processing effects to React Three Fiber scenes.",
+        "usage": "Useful only when the project already uses that ecosystem and needs camera effects."
+      },
+      "license": "MIT",
+      "license_source": "https://github.com/pmndrs/react-postprocessing",
+      "review_level": "documentary",
+      "experimental": false,
+      "test_evidence": [],
+      "metadata_reviewed_on": "2026-12-15",
+      "compatibility_verified": false,
+      "compatibility_notes": {
+        "pt": "Consulte os requisitos na fonte oficial e as limitações da entrada.",
+        "en": "Check upstream requirements and the entry's limitations."
+      }
+    },
+    {
+      "id": "alchemist0823-three-quarks",
+      "name": "Three.quarks",
+      "url": "https://github.com/Alchemist0823/three.quarks",
+      "category": "3d-and-real-time-effects",
+      "pt": {
+        "type": "Biblioteca JavaScript",
+        "description": "Adiciona sistemas de partículas e efeitos visuais ao Three.js.",
+        "usage": "Use para partículas em 3D; não adicione um motor 3D só para microanimações."
+      },
+      "en": {
+        "type": "JavaScript library",
+        "description": "Adds particle systems and visual effects to Three.js.",
+        "usage": "Use for 3D particles; do not add a 3D engine solely for microanimations."
+      },
+      "license": "MIT",
+      "license_source": "https://github.com/Alchemist0823/three.quarks",
+      "review_level": "documentary",
+      "experimental": false,
+      "test_evidence": [],
+      "metadata_reviewed_on": "2026-12-15",
+      "compatibility_verified": false,
+      "compatibility_notes": {
+        "pt": "Consulte os requisitos na fonte oficial e as limitações da entrada.",
+        "en": "Check upstream requirements and the entry's limitations."
+      }
+    },
+    {
+      "id": "comfy-org-comfyui",
+      "name": "ComfyUI",
+      "url": "https://github.com/Comfy-Org/ComfyUI",
+      "category": "generative-ai-creation",
+      "pt": {
+        "type": "Interface e backend de IA generativa",
+        "description": "Monta fluxos de geração visual por nós, com modelos e extensões configuráveis.",
+        "usage": "Use em criação e experimentação visual; avalie GPU, memória, licenças dos modelos e segurança de nós externos. GPL-3.0; pesos e extensões têm termos próprios."
+      },
+      "en": {
+        "type": "Generative AI interface and backend",
+        "description": "Builds visual generation workflows with nodes, configurable models and extensions.",
+        "usage": "Use for creative work and visual experimentation; evaluate GPU, memory, model licenses and external-node security. GPL-3.0; weights and extensions have separate terms."
+      },
+      "license": "GPL-3.0",
+      "license_source": "https://github.com/Comfy-Org/ComfyUI",
+      "review_level": "documentary",
+      "experimental": false,
+      "test_evidence": [],
+      "metadata_reviewed_on": "2026-12-15",
+      "compatibility_verified": false,
+      "compatibility_notes": {
+        "pt": "Consulte os requisitos na fonte oficial e as limitações da entrada.",
+        "en": "Check upstream requirements and the entry's limitations."
+      }
+    },
+    {
+      "id": "huggingface-diffusers",
+      "name": "Diffusers",
+      "url": "https://github.com/huggingface/diffusers",
+      "category": "generative-ai-creation",
+      "pt": {
+        "type": "Biblioteca de modelos de difusão",
+        "description": "Disponibiliza pipelines PyTorch para geração de imagens, vídeo e áudio.",
+        "usage": "Use para integrar e experimentar modelos generativos; confira hardware, licenças dos pesos, dados e requisitos de cada pipeline. Apache 2.0."
+      },
+      "en": {
+        "type": "Diffusion model library",
+        "description": "Provides PyTorch pipelines for image, video and audio generation.",
+        "usage": "Use to integrate and experiment with generative models; check hardware, weight licenses, data and pipeline requirements. Apache 2.0."
+      },
+      "license": "Apache-2.0",
+      "license_source": "https://github.com/huggingface/diffusers",
+      "review_level": "documentary",
+      "experimental": false,
+      "test_evidence": [],
+      "metadata_reviewed_on": "2026-12-15",
+      "compatibility_verified": false,
+      "compatibility_notes": {
+        "pt": "Consulte os requisitos na fonte oficial e as limitações da entrada.",
+        "en": "Check upstream requirements and the entry's limitations."
+      }
+    },
+    {
+      "id": "librosa-librosa",
+      "name": "Librosa",
+      "url": "https://github.com/librosa/librosa",
+      "category": "audio-subtitles-and-media-collections",
+      "pt": {
+        "type": "Biblioteca Python",
+        "description": "Analisa áudio e detecta eventos como batidas.",
+        "usage": "Use para marcar o ritmo; a sincronização visual fica a cargo da aplicação."
+      },
+      "en": {
+        "type": "Python library",
+        "description": "Analyzes audio and detects events such as beats.",
+        "usage": "Use to identify rhythm; visual synchronization remains the application's responsibility."
+      },
+      "license": "ISC",
+      "license_source": "https://github.com/librosa/librosa",
+      "review_level": "documentary",
+      "experimental": false,
+      "test_evidence": [],
+      "metadata_reviewed_on": "2026-12-15",
+      "compatibility_verified": false,
+      "compatibility_notes": {
+        "pt": "Consulte os requisitos na fonte oficial e as limitações da entrada.",
+        "en": "Check upstream requirements and the entry's limitations."
+      }
+    },
+    {
+      "id": "m-bain-whisperx",
+      "name": "WhisperX",
+      "url": "https://github.com/m-bain/whisperX",
+      "category": "audio-subtitles-and-media-collections",
+      "pt": {
+        "type": "Ferramenta de transcrição",
+        "description": "Transcreve e alinha palavras ao áudio, com opção de separar falantes.",
+        "usage": "Bom para legendas. Revise a transcrição e o alinhamento; timestamps não garantem precisão de milissegundos."
+      },
+      "en": {
+        "type": "Transcription tool",
+        "description": "Transcribes and aligns words to audio, with optional speaker diarization.",
+        "usage": "Useful for subtitles. Review transcription and alignment; timestamps do not guarantee millisecond accuracy."
+      },
+      "license": "BSD-2-Clause",
+      "license_source": "https://github.com/m-bain/whisperX",
+      "review_level": "documentary",
+      "experimental": false,
+      "test_evidence": [],
+      "metadata_reviewed_on": "2026-12-15",
+      "compatibility_verified": false,
+      "compatibility_notes": {
+        "pt": "Consulte os requisitos na fonte oficial e as limitações da entrada.",
+        "en": "Check upstream requirements and the entry's limitations."
+      }
+    },
+    {
+      "id": "openverse",
+      "name": "Openverse",
+      "url": "https://openverse.org/about",
+      "category": "audio-subtitles-and-media-collections",
+      "pt": {
+        "type": "Busca / API",
+        "description": "Indexa imagens e áudios reutilizáveis de diversas fontes.",
+        "usage": "Use para buscar material e confirme licença e atribuição na fonte original."
+      },
+      "en": {
+        "type": "Search / API",
+        "description": "Indexes reusable images and audio from multiple sources.",
+        "usage": "Use to discover material and verify license and attribution at the original source."
+      },
+      "license": "Asset-specific licenses; check original source",
+      "license_source": null,
+      "review_level": "documentary",
+      "experimental": false,
+      "test_evidence": [],
+      "metadata_reviewed_on": "2026-12-15",
+      "compatibility_verified": false,
+      "compatibility_notes": {
+        "pt": "Consulte os requisitos na fonte oficial e as limitações da entrada.",
+        "en": "Check upstream requirements and the entry's limitations."
+      }
+    },
+    {
+      "id": "agent-wikis",
+      "name": "Agent Wikis",
+      "url": "https://agentwikis.com",
+      "category": "ai-knowledge-and-documentation",
+      "pt": {
+        "type": "Serviço de conhecimento técnico",
+        "description": "Organiza documentação e referências técnicas em wikis com Markdown, índice JSON, llms.txt e MCP.",
+        "usage": "Use para descoberta e consulta de referências; confirme informações nas fontes primárias. Serviço externo com conteúdo gratuito e Pro; não envie dados confidenciais. Consulte termos de uso."
+      },
+      "en": {
+        "type": "Technical knowledge service",
+        "description": "Organizes technical documentation and references into wikis with Markdown, a JSON index, llms.txt and MCP.",
+        "usage": "Use for discovery and reference lookup; verify claims against primary sources. External service with free and Pro content; do not send confidential data. Review terms of use."
+      },
+      "license": "External service; terms of use apply",
+      "license_source": null,
+      "review_level": "documentary",
+      "experimental": false,
+      "test_evidence": [],
+      "metadata_reviewed_on": "2026-12-15",
+      "compatibility_verified": false,
+      "compatibility_notes": {
+        "pt": "Consulte os requisitos na fonte oficial e as limitações da entrada.",
+        "en": "Check upstream requirements and the entry's limitations."
+      }
+    },
+    {
+      "id": "tonbistudio-aigarage-plugin",
+      "name": "AI Garage Plugin",
+      "url": "https://github.com/tonbistudio/aigarage-plugin",
+      "category": "ai-knowledge-and-documentation",
+      "pt": {
+        "type": "Plugin e integração MCP",
+        "description": "Conecta agentes aos servidores de conhecimento Agent Wikis e AI Garage, com skills de consulta.",
+        "usage": "Experimental. Use com clientes compatíveis e revise configuração e dados enviados. Plugin MIT segundo documentação do serviço; conteúdo e planos têm termos próprios."
+      },
+      "en": {
+        "type": "Plugin and MCP integration",
+        "description": "Connects agents to Agent Wikis and AI Garage knowledge servers with lookup skills.",
+        "usage": "Experimental. Use with compatible clients and review configuration and transmitted data. MIT plugin according to service documentation; content and plans have separate terms."
+      },
+      "license": "MIT (plugin; service terms separate)",
+      "license_source": "https://github.com/tonbistudio/aigarage-plugin",
+      "review_level": "documentary",
+      "experimental": true,
+      "test_evidence": [],
+      "metadata_reviewed_on": "2026-12-15",
+      "compatibility_verified": false,
+      "compatibility_notes": {
+        "pt": "Consulte os requisitos na fonte oficial e as limitações da entrada.",
+        "en": "Check upstream requirements and the entry's limitations."
+      }
+    }
+  ]
+}
