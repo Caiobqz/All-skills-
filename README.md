@@ -17,6 +17,7 @@ Catálogo em português de skills para agentes, bibliotecas e ferramentas úteis
 | [Superpowers](https://github.com/obra/superpowers) | Pacote de skills | Organiza planejamento, depuração, testes e revisão de código. | Prioridade para bugs difíceis e mudanças com risco de regressão; pode pesar em tarefas curtas. |
 | [Ponytail](https://github.com/DietrichGebert/ponytail) | Skill | Orienta o agente a reaproveitar o que já existe e reduzir a complexidade da solução. | Experimental. Útil para contrariar o excesso de abstrações; não é motivo para cortar testes necessários. |
 | [Ruflo](https://github.com/ruvnet/ruflo) | Framework de agentes | Coordena múltiplos agentes e oferece recursos de memória e recuperação de contexto. | Experimental. Só vale avaliar quando houver tarefas realmente independentes e um fluxo simples não der conta. |
+| [T3 Code](https://github.com/pingdotgg/t3code) | Plataforma de gerenciamento de agentes | Centraliza Codex, Claude Code, OpenCode e outros agentes locais em interfaces desktop, web e móvel; permite transferência de tarefas, aprovação remota, Git worktrees, revisão de diffs, commits e pull requests. | Prioridade para quem usa vários agentes e precisa acompanhar tarefas remotamente. Requer agentes instalados e autenticados; valide permissões e acesso remoto antes de adotar. Código sob licença MIT, com restrições próprias de marca. |
 
 ## Leitura de código e contexto
 
