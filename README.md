@@ -25,6 +25,12 @@ Catálogo em português de skills para agentes, bibliotecas e ferramentas úteis
 | [Graphify](https://github.com/Graphify-Labs/graphify) | Skill / ferramenta | Cria um grafo consultável a partir de código e outros materiais do projeto. | Prioridade para mapear dependências em bases grandes. Confira as relações no código-fonte antes de decidir. |
 | [Headroom](https://github.com/headroomlabs-ai/headroom) | Biblioteca / proxy / MCP | Comprime logs, saídas de ferramentas e outros textos antes de chegarem ao modelo. | Experimental. Compare qualidade e tamanho com e sem compressão; preserve erros, IDs e informações necessárias à auditoria. |
 
+## Cibersegurança e auditoria
+
+| Projeto | Tipo | O que faz | Quando vale usar |
+| --- | --- | --- | --- |
+| [Claude-BugHunter](https://github.com/elementalsouls/Claude-BugHunter) | Pacote de skills | Reúne 85 skills de segurança de aplicações, bug bounty, avaliação de superfície externa, validação de vulnerabilidades e elaboração de relatórios. | Experimental. Use em auditorias autorizadas e laboratórios próprios. O formato SKILL.md é compatível com Claude Code e Codex CLI segundo a documentação original; os comandos específicos do Claude não são portáveis. |
+
 ## Motion design e interfaces
 
 | Projeto | Tipo | O que faz | Quando vale usar |
