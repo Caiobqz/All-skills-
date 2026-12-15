@@ -14,7 +14,11 @@ title: "[Sugestão] "
 
 ## Quando usar / Practical use case
 
-## Requisitos, agentes compatíveis e licença / Requirements, compatibility and license
+## Ambientes de IA, modelos, clientes ou runtimes compatíveis (se aplicável) / Supported AI environments, models, clients or runtimes (if applicable)
+
+Indique suporte oficial, integração comunitária, uso manual ou compatibilidade ainda não verificada. / Indicate official support, community integration, manual use or unverified compatibility.
+
+## Requisitos e licença / Requirements and license
 
 ## Limitações, custos e riscos / Limitations, costs and risks
 
