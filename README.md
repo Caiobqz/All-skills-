@@ -25,6 +25,12 @@ Catálogo em português de skills para agentes, bibliotecas e ferramentas úteis
 | [Graphify](https://github.com/Graphify-Labs/graphify) | Skill / ferramenta | Cria um grafo consultável a partir de código e outros materiais do projeto. | Prioridade para mapear dependências em bases grandes. Confira as relações no código-fonte antes de decidir. |
 | [Headroom](https://github.com/headroomlabs-ai/headroom) | Biblioteca / proxy / MCP | Comprime logs, saídas de ferramentas e outros textos antes de chegarem ao modelo. | Experimental. Compare qualidade e tamanho com e sem compressão; preserve erros, IDs e informações necessárias à auditoria. |
 
+## Inteligência artificial e treinamento de LLMs
+
+| Projeto | Tipo | O que faz | Quando vale usar |
+| --- | --- | --- | --- |
+| [MiniMind](https://github.com/jingyaogong/minimind) | Projeto educacional / implementação de LLMs | Implementa modelos leves em PyTorch, incluindo uma versão de 64 milhões de parâmetros, com pré-treinamento, SFT, LoRA, DPO, PPO, GRPO, destilação e treinamento de agentes com ferramentas. | Use para estudar a arquitetura e o treinamento de LLMs e experimentar modelos locais. A documentação indica compatibilidade com Ollama, llama.cpp e vLLM; valide desempenho, idioma e requisitos de hardware antes de adotar. Licença Apache 2.0. |
+
 ## Cibersegurança e auditoria
 
 | Projeto | Tipo | O que faz | Quando vale usar |
