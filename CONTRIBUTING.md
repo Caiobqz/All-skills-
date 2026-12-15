@@ -22,7 +22,7 @@ O All Skills é um catálogo comunitário de skills, ferramentas, bibliotecas e 
 - Diferencie documentação do autor de experiência própria. Use **Experimental** quando a compatibilidade ou eficácia não estiver demonstrada.
 - Não envie credenciais, dados privados, código de terceiros sem autorização nem instruções de exploração de sistemas sem permissão.
 - Ferramentas de segurança devem ser descritas no contexto defensivo, de laboratórios e auditorias autorizadas.
-- Mantenha a tabela e a categoria existentes. Proponha nova categoria apenas quando nenhuma servir.
+- Mantenha a tabela e a categoria existentes. Proponha nova categoria apenas quando nenhuma servir. Ao alterar uma entrada, atualize o [catálogo em português](README.md) e o [catálogo em inglês](README.en.md), incluindo os índices quando necessário. Se não puder traduzir, indique isso no pull request para revisão.
 
 Formato:
 
@@ -40,7 +40,7 @@ All Skills is a community catalog of skills, tools, libraries and frameworks. Su
 
 1. Check the [catalog](README.md) and existing issues for duplicates.
 2. [Suggest a tool](https://github.com/Caiobqz/All-skills-/issues/new?template=suggest-tool.md) or [report a correction](https://github.com/Caiobqz/All-skills-/issues/new?template=catalog-correction.md). English submissions are welcome.
-3. Alternatively, fork the repository, create a branch, edit the appropriate README table and open a pull request to `main`.
+3. Alternatively, fork the repository, create a branch, edit the appropriate tables in [Portuguese](README.md) and [English](README.en.md), update category indexes when needed, and open a pull request to `main`. If you cannot translate an entry, flag it in the PR for review.
 4. Include an official link, purpose, practical use case, requirements, license status, limitations, costs and relevant risks. Identify supported environments, clients or runtimes where applicable; distinguish official support, community integrations and actual testing. Distinguish documented claims from actual tests. Keep unverified candidates marked Experimental.
 5. Do not share secrets, personal information, unauthorized third-party code or instructions for attacking systems without permission. Be respectful.
 
