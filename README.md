@@ -45,6 +45,12 @@ Catálogo em português de skills para agentes, bibliotecas e ferramentas úteis
 | --- | --- | --- | --- |
 | [Mobile Agent Testers](https://github.com/pierridotite/mobile-agent-testers) | Framework de testes exploratórios com agentes | Executa agentes Claude Code em emuladores Android e simuladores iOS via GitHub Actions, com personas, idiomas e configurações de acessibilidade diferentes; gera relatórios com capturas de tela e permite converter trajetórias Android em testes reproduzíveis com Maestro. | Experimental. Use para detectar falhas de interface, navegação, acessibilidade e regressões em aplicativos móveis. Requer configuração de credenciais e custos de modelo; runners podem ter custos conforme o plano e o repositório. Integração direta com Codex não confirmada. Licença MIT. |
 
+## Desenvolvimento de jogos
+
+| Projeto | Tipo | O que faz | Quando vale usar |
+| --- | --- | --- | --- |
+| [Guizang Game Skill](https://github.com/op7418/guizang-game-skill) | Skill para agentes de programação | Orienta a criação de jogos de ação 3D para navegador com Three.js e WebGL, incluindo planejamento, geração de assets, animação, combate, efeitos, testes visuais e empacotamento. | Experimental. Útil para protótipos web e como referência de game design. Compatibilidade com Claude Code e Codex declarada pelo autor; requer Node.js 18+ e pode depender de serviços externos de assets. Integração nativa com Roblox Studio e Luau não confirmada. Validada integralmente em um único projeto segundo o autor. Skill AGPL-3.0; assets da demonstração têm direitos reservados. |
+
 ## Motion design e interfaces
 
 | Projeto | Tipo | O que faz | Quando vale usar |
