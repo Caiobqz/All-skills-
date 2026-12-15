@@ -1,0 +1,68 @@
+# All Skills
+
+Catálogo em português de skills para agentes, bibliotecas e ferramentas úteis para desenvolvimento, design e produção audiovisual.
+
+**Como ler:** a coluna **Tipo** separa instruções para agentes de ferramentas que executam trabalho. “Experimental” indica um candidato para teste isolado, não uma recomendação de instalação. Os links apontam para as fontes originais. Esta é uma curadoria documental, não um atestado de segurança, qualidade ou compatibilidade com todo ambiente.
+
+## Por onde começar
+
+- **Codex e qualidade de código:** Superpowers para depuração e verificação; Graphify quando o desafio é entender uma base grande.
+- **Interface e avatar 2D:** Motion Design Skill para refinar uma microinteração; Reanimate se for preciso comparar com uma referência própria. Nenhum substitui um rig Live2D.
+- **Vídeo de demonstração:** Remotion Skills para produzir um clipe; FFmpeg quando for preciso converter ou finalizar a mídia.
+
+## Desenvolvimento com agentes
+
+| Projeto | Tipo | O que faz | Quando vale usar |
+| --- | --- | --- | --- |
+| [Superpowers](https://github.com/obra/superpowers) | Pacote de skills | Organiza planejamento, depuração, testes e revisão de código. | Prioridade para bugs difíceis e mudanças com risco de regressão; pode pesar em tarefas curtas. |
+| [Ponytail](https://github.com/DietrichGebert/ponytail) | Skill | Orienta o agente a reaproveitar o que já existe e reduzir a complexidade da solução. | Experimental. Útil para contrariar o excesso de abstrações; não é motivo para cortar testes necessários. |
+| [Ruflo](https://github.com/ruvnet/ruflo) | Framework de agentes | Coordena múltiplos agentes e oferece recursos de memória e recuperação de contexto. | Experimental. Só vale avaliar quando houver tarefas realmente independentes e um fluxo simples não der conta. |
+
+## Leitura de código e contexto
+
+| Projeto | Tipo | O que faz | Quando vale usar |
+| --- | --- | --- | --- |
+| [Graphify](https://github.com/Graphify-Labs/graphify) | Skill / ferramenta | Cria um grafo consultável a partir de código e outros materiais do projeto. | Prioridade para mapear dependências em bases grandes. Confira as relações no código-fonte antes de decidir. |
+| [Headroom](https://github.com/headroomlabs-ai/headroom) | Biblioteca / proxy / MCP | Comprime logs, saídas de ferramentas e outros textos antes de chegarem ao modelo. | Experimental. Compare qualidade e tamanho com e sem compressão; preserve erros, IDs e informações necessárias à auditoria. |
+
+## Motion design e interfaces
+
+| Projeto | Tipo | O que faz | Quando vale usar |
+| --- | --- | --- | --- |
+| [Motion Design Skill](https://github.com/LottieFiles/motion-design-skill) | Skill | Orienta ritmo, transições e movimento na interface. | Primeira escolha para melhorar microinterações e expressões; não exige trocar o motor de animação. |
+| [Reanimate](https://github.com/NiazMorshed2007/reanimate) | Skill | Captura e compara movimento de referências web para apoiar a recriação quadro a quadro. | Use em animações próprias ou autorizadas, quando timing e alinhamento precisam bater. |
+| [Motionmaxxing](https://github.com/Tejashmakwana/motionmaxxing) | Skill | Orienta o acabamento visual de vídeos e motion graphics feitos com agentes. | Experimental. Use para revisar hierarquia visual, composição e ritmo. |
+| [MG Styles 15](https://github.com/Vincentwei1021/mg-styles-15) | Catálogo de estilos e demos | Reúne 15 abordagens de motion design com exemplos e código. | Use como referência de estilo, não como motor de animação. |
+| [Huashu Art Motion](https://github.com/alchaincyf/huashu-art-motion) | Skill | Propõe estilos e técnicas para animar ilustrações por código. | Experimental. Bom para explorar linguagem visual de clipes. |
+| [Anidoodle](https://github.com/alexgreensh/anidoodle) | Skill / ferramenta | Cria ilustrações, loops e arte interativa escritos em código. | Experimente com pequenos loops e elementos visuais independentes. |
+| [Tweakpane](https://github.com/cocopon/tweakpane) | Biblioteca JavaScript | Cria painéis para ajustar parâmetros e observar valores em tempo real. | Útil para calibrar escala, duração e intensidade sem reeditar valores a cada teste. |
+
+## Vídeo, composição e animação didática
+
+| Projeto | Tipo | O que faz | Quando vale usar |
+| --- | --- | --- | --- |
+| [Remotion Skills](https://github.com/remotion-dev/skills) | Pacote de skills | Orienta a criação de vídeos programáticos com React e Remotion. | Primeira escolha para demos curtas, vídeos repetíveis e variações de conteúdo. |
+| [Cinetic](https://github.com/Leonxlnx/cinetic) | Skill / fluxo de vídeo | Usa código para criar vídeos de lançamento e peças de motion design. | Alternativa para experimentar em um vídeo curto, fora da aplicação. |
+| [FFmpeg](https://github.com/FFmpeg/FFmpeg) | Ferramenta de mídia | Converte, codifica, combina e exporta áudio e vídeo. | Ferramenta base para finalizar ou automatizar mídias. |
+| [EffectCraft](https://github.com/storytold/effectcraft) | Aplicativo de composição | Ferramenta em Rust para composição visual e motion graphics. | Avalie quando precisar de uma etapa de composição separada. |
+| [Manim](https://github.com/ManimCommunity/manim) | Framework Python | Cria animações matemáticas e visualizações programáticas. | Use para aulas, fórmulas e explicações, não para animar um avatar. |
+
+## 3D e efeitos em tempo real
+
+| Projeto | Tipo | O que faz | Quando vale usar |
+| --- | --- | --- | --- |
+| [Blender Skills](https://github.com/EL4CTEO/blender-skills) | Pacote de skills | Orienta modelagem, materiais, rig, animação e exportação no Blender. | Use em uma frente 3D; não substitui um rig Live2D. |
+| [React Postprocessing](https://github.com/pmndrs/react-postprocessing) | Biblioteca JavaScript | Adiciona efeitos de pós-processamento em cenas React Three Fiber. | Só vale se o projeto já usa esse ecossistema e precisa de efeitos de câmera. |
+| [Three.quarks](https://github.com/Alchemist0823/three.quarks) | Biblioteca JavaScript | Adiciona sistemas de partículas e efeitos visuais ao Three.js. | Use para partículas em 3D; não adicione um motor 3D só para microanimações. |
+
+## Áudio, legendas e acervo
+
+| Projeto | Tipo | O que faz | Quando vale usar |
+| --- | --- | --- | --- |
+| [Librosa](https://github.com/librosa/librosa) | Biblioteca Python | Analisa áudio e detecta eventos como batidas. | Use para marcar o ritmo; a sincronização visual fica a cargo da aplicação. |
+| [WhisperX](https://github.com/m-bain/whisperX) | Ferramenta de transcrição | Transcreve e alinha palavras ao áudio, com opção de separar falantes. | Bom para legendas. Revise a transcrição e o alinhamento; timestamps não garantem precisão de milissegundos. |
+| [Openverse](https://openverse.org/about) | Busca / API | Indexa imagens e áudios reutilizáveis de diversas fontes. | Use para buscar material e confirme licença e atribuição na fonte original. |
+
+## Antes de adotar
+
+Leia o código e a licença no projeto de origem. Teste uma ferramenta por vez, com dados de exemplo e permissões mínimas, antes de usar em um projeto real. Este catálogo não instala dependências nem redistribui código de terceiros.
