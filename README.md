@@ -4,6 +4,22 @@ Catálogo em português de skills para agentes, bibliotecas e ferramentas úteis
 
 **Como ler:** a coluna **Tipo** separa instruções para agentes de ferramentas que executam trabalho. “Experimental” indica um candidato para teste isolado, não uma recomendação de instalação. Os links apontam para as fontes originais. Esta é uma curadoria documental, não um atestado de segurança, qualidade ou compatibilidade com todo ambiente.
 
+## Use e participe / Use and contribute
+
+O catálogo é aberto à consulta pública e recebe sugestões da comunidade. Não é necessário instalar nada para começar.
+
+| Quero... | Acesso |
+| --- | --- |
+| Escolher e testar uma ferramenta | [Guia de uso / Usage guide](USAGE.md) |
+| Usar o catálogo com Codex ou Claude Code | [Prompt reutilizável para agentes](USAGE.md#usar-com-codex-claude-code-ou-outro-agente) |
+| Sugerir uma nova skill ou ferramenta | [Abrir sugestão / Suggest a tool](https://github.com/Caiobqz/All-skills-/issues/new?template=suggest-tool.md) |
+| Corrigir uma informação | [Reportar correção / Report a correction](https://github.com/Caiobqz/All-skills-/issues/new?template=catalog-correction.md) |
+| Contribuir via pull request | [Guia de contribuição / Contributing](CONTRIBUTING.md) |
+
+Relatos de testes, requisitos de compatibilidade e limitações são especialmente úteis. As sugestões passam por revisão do mantenedor. Se o catálogo for útil, considere dar uma estrela para acompanhá-lo.
+
+**English:** All Skills is a curated directory of tools and agent skills. Browse the categories below, read the upstream documentation and test candidates safely. English contributions are welcome. See the [usage guide](USAGE.md#english) and [contribution guide](CONTRIBUTING.md#english). The main catalog is currently in Brazilian Portuguese.
+
 ## Por onde começar
 
 - **Codex e qualidade de código:** Superpowers para depuração e verificação; Graphify quando o desafio é entender uma base grande.
