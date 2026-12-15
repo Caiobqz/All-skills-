@@ -4,7 +4,7 @@
 
 ## Português
 
-O All Skills é um catálogo comunitário de skills, ferramentas, bibliotecas e frameworks para desenvolvimento, IA, segurança e criação digital. Sugestões, correções e relatos de testes são bem-vindos, inclusive de iniciantes.
+O All Skills é um catálogo comunitário de skills, ferramentas, bibliotecas e frameworks para desenvolvimento, IA, segurança e criação digital. Sugestões, correções e relatos de testes são bem-vindos, inclusive de iniciantes. O catálogo é independente de fornecedor: contribuições para assistentes de chat, agentes de programação, modelos locais, sistemas multimodais, APIs, automações e ferramentas de uso humano são bem-vindas.
 
 ### Enviar uma contribuição
 
@@ -17,6 +17,7 @@ O All Skills é um catálogo comunitário de skills, ferramentas, bibliotecas e 
 
 - Link oficial e documentação acessível; evite duplicatas, links de afiliados e publicidade sem contexto técnico.
 - Descreva o problema resolvido, tipo da ferramenta e quando ela é útil.
+- Informe os ambientes, modelos, clientes ou runtimes compatíveis quando relevantes, distinguindo suporte oficial, integração comunitária e testes próprios. Não presuma compatibilidade universal.
 - Informe requisitos, integrações, licença (ou indique que não foi confirmada), limitações, custos e riscos relevantes.
 - Diferencie documentação do autor de experiência própria. Use **Experimental** quando a compatibilidade ou eficácia não estiver demonstrada.
 - Não envie credenciais, dados privados, código de terceiros sem autorização nem instruções de exploração de sistemas sem permissão.
@@ -35,12 +36,12 @@ Mantenha as conversas respeitosas e técnicas. O mantenedor pode solicitar ajust
 
 ## English
 
-All Skills is a community catalog of skills, tools, libraries and frameworks. Suggestions, corrections and test reports are welcome.
+All Skills is a community catalog of skills, tools, libraries and frameworks. Suggestions, corrections and test reports are welcome, regardless of AI vendor, model or platform. Chat assistants, coding agents, local models, multimodal systems, APIs, automations and manual-use tools are all within scope.
 
 1. Check the [catalog](README.md) and existing issues for duplicates.
 2. [Suggest a tool](https://github.com/Caiobqz/All-skills-/issues/new?template=suggest-tool.md) or [report a correction](https://github.com/Caiobqz/All-skills-/issues/new?template=catalog-correction.md). English submissions are welcome.
 3. Alternatively, fork the repository, create a branch, edit the appropriate README table and open a pull request to `main`.
-4. Include an official link, purpose, practical use case, requirements, license status, limitations, costs and relevant risks. Distinguish documented claims from actual tests. Keep unverified candidates marked Experimental.
+4. Include an official link, purpose, practical use case, requirements, license status, limitations, costs and relevant risks. Identify supported environments, clients or runtimes where applicable; distinguish official support, community integrations and actual testing. Distinguish documented claims from actual tests. Keep unverified candidates marked Experimental.
 5. Do not share secrets, personal information, unauthorized third-party code or instructions for attacking systems without permission. Be respectful.
 
 Entries are reviewed by the maintainer. Listing is not a security audit, endorsement or guarantee of compatibility. The catalog does not redistribute the listed projects or grant rights to their code.
