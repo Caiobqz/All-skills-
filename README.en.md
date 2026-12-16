@@ -15,7 +15,7 @@
 ## Browse by category
 
 - [Agent-assisted development](#agent-assisted-development) — 14
-- [Skills, protocols and interoperability](#skills-protocols-and-interoperability) — 5
+- [Skills, protocols and interoperability](#skills-protocols-and-interoperability) — 6
 - [Code understanding and context](#code-understanding-and-context) — 2
 - [Artificial intelligence and LLM training](#artificial-intelligence-and-llm-training) — 3
 - [Memory, retrieval and document processing](#memory-retrieval-and-document-processing) — 7
@@ -83,6 +83,7 @@ These are examples of environments, not verified integrations. Skills may requir
 | [MCP Servers](https://github.com/modelcontextprotocol/servers) | MCP reference implementations | Demonstrates how MCP servers expose tools and resources to compatible clients. | Use to learn and develop integrations. Educational examples, not production-ready solutions; restrict permissions and verify each server. Apache 2.0 for new contributions and MIT for existing code. | Apache-2.0 (new contributions), MIT (existing code) |
 | [LiteLLM](https://github.com/BerriAI/litellm) | AI gateway and SDK | Unifies access to different model APIs with routing, cost tracking and usage controls. | Use when switching providers or centralizing calls. Requires credential and data-policy configuration; commercial features have separate terms. Check the version's license. | Mixed; check version and commercial terms |
 | [Matt Pocock Skills](https://github.com/mattpocock/skills) | Skill collection | Collects software engineering instructions for planning, testing and code quality. | Use as a reference with agents supporting the format; review instructions, dependencies and project fit. MIT. | MIT |
+| [Vercel Skills CLI](https://github.com/vercel-labs/skills) | Skill management CLI and library | Discovers skills through skills.sh, installs, lists, updates, removes and syncs reusable instructions from Git repositories, URLs and local directories. Supports SKILL.md scaffolding, restoration via skills-lock.json with content hashes, and using skills without installation. | Use to manage skills across projects with different agents. Requires Node.js 22.20 or later; global installation is optional. Review instructions, scripts, origin, permissions and each skill's license before installation or execution. The CLI is MIT; third-party skills retain their own licenses. Documentation describes opt-out telemetry. | MIT |
 
 ## Code understanding and context
 
