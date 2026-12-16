@@ -16,7 +16,7 @@ Catálogo comunitário de skills, ferramentas, bibliotecas, frameworks e recurso
 
 ## Explore por categoria
 
-- [Desenvolvimento com agentes](#desenvolvimento-com-agentes) — 13
+- [Desenvolvimento com agentes](#desenvolvimento-com-agentes) — 14
 - [Skills, protocolos e interoperabilidade](#skills-protocolos-e-interoperabilidade) — 5
 - [Leitura de código e contexto](#leitura-de-código-e-contexto) — 2
 - [Inteligência artificial e treinamento de LLMs](#inteligência-artificial-e-treinamento-de-llms) — 3
@@ -86,6 +86,7 @@ Os nomes acima são exemplos de ambientes de uso, não uma lista de integraçõe
 | [Multica](https://github.com/multica-ai/multica) | Workspace para agentes | Centraliza tarefas e colaboração entre pessoas e agentes de programação em um quadro compartilhado. | Experimental. Use para coordenar equipes e agentes compatíveis; revise acesso remoto, credenciais e licença da versão. | Multica License (Apache-2.0 plus additional conditions; separate enterprise terms) |
 | [Prime Agent](https://github.com/PrimeIntellect-ai/prime-agent) | Agente de programação | Usa uma arquitetura de modelo de linguagem recursivo e ambiente de execução persistente para tarefas longas. | Experimental. Avalie em tarefas isoladas com orçamento, limites de execução e aprovação humana. Confira licença e suporte do provedor. | MIT |
 | [Cloudflare OS](https://github.com/cloudflare/cloudflare-os) | Workspace de produtividade com IA | Plataforma baseada em Cloudflare Workers para documentos, aplicativos e agentes com contexto organizacional. | Experimental. Avalie para fluxos de equipe; requer infraestrutura e configuração de acesso, custos e privacidade. Apache 2.0. | Apache-2.0 |
+| [Orca](https://github.com/stablyai/orca) | IDE e plataforma de orquestração de agentes | Gerencia agentes de programação em chat ou terminal, com worktrees Git paralelas, coordenação de agentes, revisão de diffs, automações, bots e execução local ou remota. Oferece aplicativo móvel de acompanhamento e integrações com GitHub, Linear e Slack. | Experimental. Use para coordenar tarefas em múltiplos agentes e máquinas, com revisão humana. Disponível para Windows, macOS e Linux, com aplicativo iOS e Android. Requer agentes CLI instalados e autenticados conforme o fluxo; bots documentados usam Claude Code ou Codex. Revise permissões, telemetria, credenciais, custos e acesso remoto. Worktrees não substituem sandbox. | MIT |
 
 ## Skills, protocolos e interoperabilidade
 
