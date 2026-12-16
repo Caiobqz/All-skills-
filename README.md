@@ -17,7 +17,7 @@ Catálogo comunitário de skills, ferramentas, bibliotecas, frameworks e recurso
 ## Explore por categoria
 
 - [Desenvolvimento com agentes](#desenvolvimento-com-agentes) — 14
-- [Skills, protocolos e interoperabilidade](#skills-protocolos-e-interoperabilidade) — 5
+- [Skills, protocolos e interoperabilidade](#skills-protocolos-e-interoperabilidade) — 6
 - [Leitura de código e contexto](#leitura-de-código-e-contexto) — 2
 - [Inteligência artificial e treinamento de LLMs](#inteligência-artificial-e-treinamento-de-llms) — 3
 - [Memória, busca e processamento de documentos](#memória-busca-e-processamento-de-documentos) — 7
@@ -97,6 +97,7 @@ Os nomes acima são exemplos de ambientes de uso, não uma lista de integraçõe
 | [MCP Servers](https://github.com/modelcontextprotocol/servers) | Implementações de referência MCP | Demonstra como servidores MCP disponibilizam ferramentas e recursos a clientes compatíveis. | Use para aprender e desenvolver integrações. São exemplos educacionais, não soluções prontas para produção; restrinja permissões e verifique cada servidor. Apache 2.0 para novas contribuições e MIT para código anterior. | Apache-2.0 (new contributions), MIT (existing code) |
 | [LiteLLM](https://github.com/BerriAI/litellm) | Gateway e SDK de IA | Unifica acesso a diferentes APIs de modelos, com roteamento, acompanhamento de custos e controles de uso. | Use quando precisar alternar provedores ou centralizar chamadas. Requer configuração de credenciais e políticas de dados; funcionalidades comerciais têm termos próprios. Confira a licença da versão. | Mixed; check version and commercial terms |
 | [Matt Pocock Skills](https://github.com/mattpocock/skills) | Coleção de skills | Reúne instruções de engenharia de software para planejamento, testes e qualidade de código. | Use como referência em agentes compatíveis com o formato; revise instruções, dependências e adequação ao projeto. MIT. | MIT |
+| [Vercel Skills CLI](https://github.com/vercel-labs/skills) | CLI e biblioteca de gerenciamento de skills | Descobre skills em skills.sh, instala, lista, atualiza, remove e sincroniza instruções reutilizáveis de repositórios Git, URLs e diretórios locais. Permite criar SKILL.md, restaurar versões via skills-lock.json com hash de conteúdo e usar skills sem instalação. | Use para gerenciar skills em projetos com diferentes agentes. Requer Node.js 22.20 ou superior; instalação global é opcional. Revise instruções, scripts, origem, permissões e licenças de cada skill antes de instalar ou executar. A CLI é MIT; skills de terceiros mantêm licenças próprias. A documentação informa telemetria opcional. | MIT |
 
 ## Leitura de código e contexto
 

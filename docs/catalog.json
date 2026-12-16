@@ -685,6 +685,42 @@
       ]
     },
     {
+      "id": "vercel-labs-skills",
+      "name": "Vercel Skills CLI",
+      "url": "https://github.com/vercel-labs/skills",
+      "category": "skills-protocols-and-interoperability",
+      "pt": {
+        "type": "CLI e biblioteca de gerenciamento de skills",
+        "description": "Descobre skills em skills.sh, instala, lista, atualiza, remove e sincroniza instruções reutilizáveis de repositórios Git, URLs e diretórios locais. Permite criar SKILL.md, restaurar versões via skills-lock.json com hash de conteúdo e usar skills sem instalação.",
+        "usage": "Use para gerenciar skills em projetos com diferentes agentes. Requer Node.js 22.20 ou superior; instalação global é opcional. Revise instruções, scripts, origem, permissões e licenças de cada skill antes de instalar ou executar. A CLI é MIT; skills de terceiros mantêm licenças próprias. A documentação informa telemetria opcional."
+      },
+      "en": {
+        "type": "Skill management CLI and library",
+        "description": "Discovers skills through skills.sh, installs, lists, updates, removes and syncs reusable instructions from Git repositories, URLs and local directories. Supports SKILL.md scaffolding, restoration via skills-lock.json with content hashes, and using skills without installation.",
+        "usage": "Use to manage skills across projects with different agents. Requires Node.js 22.20 or later; global installation is optional. Review instructions, scripts, origin, permissions and each skill's license before installation or execution. The CLI is MIT; third-party skills retain their own licenses. Documentation describes opt-out telemetry."
+      },
+      "license": "MIT",
+      "license_source": "https://github.com/vercel-labs/skills",
+      "review_level": "documentary",
+      "experimental": true,
+      "test_evidence": [],
+      "metadata_reviewed_on": "2026-12-16",
+      "compatibility_verified": false,
+      "compatibility_notes": {
+        "pt": "O README documenta OpenCode, Claude Code, Codex, Cursor e outros agentes; consulte docs/agents.md para diretórios e recursos de cada cliente. O suporte documentado não foi homologado pelo All Skills.",
+        "en": "The README documents OpenCode, Claude Code, Codex, Cursor and other agents; see docs/agents.md for client-specific directories and features. Documented support has not been tested by All Skills."
+      },
+      "environment_tags": [
+        "Agent Skills",
+        "CLI",
+        "Node.js",
+        "OpenCode",
+        "Claude Code",
+        "Codex",
+        "Cursor"
+      ]
+    },
+    {
       "id": "graphify-labs-graphify",
       "name": "Graphify",
       "url": "https://github.com/Graphify-Labs/graphify",
