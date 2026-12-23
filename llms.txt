@@ -4,7 +4,7 @@
 
 ## Catalog
 
-- [Structured catalog](https://raw.githubusercontent.com/Caiobqz/All-skills-/main/catalog/catalog.json): 74 entries; category, localized descriptions, license summary and evidence status.
+- [Structured catalog](https://raw.githubusercontent.com/Caiobqz/All-skills-/main/catalog/catalog.json): 93 entries; category, localized descriptions, license summary and evidence status.
 - [Schema](https://raw.githubusercontent.com/Caiobqz/All-skills-/main/catalog/schema.json): machine-readable structure.
 - [English](https://github.com/Caiobqz/All-skills-/blob/main/README.en.md): human-readable catalog.
 - [Português](https://github.com/Caiobqz/All-skills-/blob/main/README.md): human-readable catalog.
@@ -13,19 +13,19 @@
 ## Categories
 
 - Agent-assisted development (14)
-- Skills, protocols and interoperability (5)
-- Code understanding and context (2)
-- Artificial intelligence and LLM training (3)
-- Memory, retrieval and document processing (7)
-- AI evaluation and observability (2)
+- Skills, protocols and interoperability (10)
+- Code understanding and context (3)
+- Artificial intelligence and LLM training (4)
+- Memory, retrieval and document processing (8)
+- AI evaluation and observability (5)
 - Local inference and AI interfaces (5)
-- Cybersecurity and auditing (6)
-- Automated testing and software quality (4)
-- Science, research and data analysis (1)
+- Cybersecurity and auditing (9)
+- Automated testing and software quality (6)
+- Science, research and data analysis (3)
 - Game development (2)
 - Motion design and interfaces (7)
 - Video, compositing and educational animation (6)
 - 3D and real-time effects (3)
 - Generative AI creation (2)
-- Audio, subtitles and media collections (3)
+- Audio, subtitles and media collections (4)
 - AI knowledge and documentation (2)

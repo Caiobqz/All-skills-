@@ -46,9 +46,11 @@ Os nomes acima são exemplos de ambientes de uso, não uma lista de integraçõe
 
 ## Por onde começar
 
-- **Desenvolvimento e qualidade de código:** Superpowers para depuração e verificação; Graphify quando o desafio é entender uma base grande.
-- **Interface e avatar 2D:** Motion Design Skill para refinar uma microinteração; Reanimate se for preciso comparar com uma referência própria. Nenhum substitui um rig Live2D.
-- **Vídeo de demonstração:** Remotion Skills para produzir um clipe; FFmpeg quando for preciso converter ou finalizar a mídia.
+- **Engenharia de software:** Superpowers para depuração, Graphify ou ast-grep para entender código, Ruff e pytest para verificar alterações Python.
+- **Interoperabilidade:** Agent Skills e ACP como padrões; FastMCP e MCP Inspector para construir e testar integrações.
+- **Avaliação e segurança:** Promptfoo, DeepEval ou Inspect AI para testes de comportamento; Gitleaks e Bandit para revisão de código. Nenhuma ferramenta substitui validação humana.
+- **Dados e pesquisa:** marimo para experimentos reproduzíveis, Polars para tabelas e pgvector para busca vetorial no PostgreSQL.
+- **Criação digital:** Motion Design Skill para microinterações e FFmpeg para finalizar mídias; confira licenças e requisitos antes de usar.
 
 {{CATALOG}}
 

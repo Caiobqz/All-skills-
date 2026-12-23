@@ -10,7 +10,10 @@ EXTERNAL = {("openverse.org", "/about"), ("agentwikis.com", "")}
 def allowed_url(url):
     if not isinstance(url, str):
         return False
-    p = urlsplit(url)
+    try:
+        p = urlsplit(url)
+    except ValueError:
+        return False
     if p.scheme != "https" or p.username or p.password or p.query or p.fragment:
         return False
     if p.netloc == "github.com":
@@ -50,7 +53,7 @@ def validate(data):
         require(isinstance(x["test_evidence"], list) and all(isinstance(v, str) and v.strip() for v in x["test_evidence"]), f"Invalid evidence: {id_}")
         require(x["review_level"] != "tested" or bool(x["test_evidence"]), f"Missing test evidence: {id_}")
         require(type(x["experimental"]) is bool and type(x["compatibility_verified"]) is bool, f"Invalid flags: {id_}")
-        require(not x["compatibility_verified"] or bool(x["test_evidence"]), f"Missing compatibility evidence: {id_}")
+        require(not x["compatibility_verified"] or (x["review_level"] == "tested" and bool(x["test_evidence"])), f"Missing tested compatibility evidence: {id_}")
         try:
             datetime.date.fromisoformat(x["metadata_reviewed_on"])
         except (ValueError, TypeError):
