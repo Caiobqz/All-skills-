@@ -32,9 +32,11 @@ These are examples of environments, not verified integrations. Skills may requir
 
 ## Getting started
 
-- **Development and code quality:** Superpowers for debugging and verification; Graphify for understanding large codebases.
-- **Interfaces and 2D avatars:** Motion Design Skill for microinteractions; Reanimate for comparison against owned references. Neither replaces a Live2D rig.
-- **Demo videos:** Remotion Skills for creating clips; FFmpeg for media conversion and finishing.
+- **Software engineering:** Superpowers for debugging, Graphify or ast-grep for understanding code, Ruff and pytest for checking Python changes.
+- **Interoperability:** Agent Skills and ACP as standards; FastMCP and MCP Inspector for building and testing integrations.
+- **Evaluation and security:** Promptfoo, DeepEval or Inspect AI for behavioral tests; Gitleaks and Bandit for code review. No tool replaces human validation.
+- **Data and research:** marimo for reproducible experiments, Polars for tables and pgvector for vector search in PostgreSQL.
+- **Digital creation:** Motion Design Skill for microinteractions and FFmpeg for media finishing; check licenses and requirements before use.
 
 {{CATALOG}}
 

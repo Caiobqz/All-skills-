@@ -1,0 +1,6 @@
+# Keep canonical generated artifacts byte-identical on all platforms.
+README.md text eol=lf
+README.en.md text eol=lf
+catalog/catalog.json text eol=lf
+docs/catalog.json text eol=lf
+llms.txt text eol=lf

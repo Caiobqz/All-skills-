@@ -5,6 +5,7 @@ const copy = {
   pt: {intro:"Descubra ferramentas, skills e recursos de IA. Revisão documental, não certificação de segurança.",search:"Pesquisar",cat:"Categoria",env:"Ambiente (documental)",status:"Estado",all:"Todos",count:"recursos",license:"Licença",unknown:"Não confirmada",documentary:"Revisão documental",tested:"Testado",experimental:"Experimental",footer:"Confira documentação, permissões e licenças originais antes de adotar qualquer recurso.",error:"Não foi possível carregar o catálogo. Abra por um servidor HTTP local ou GitHub Pages."}
 };
 let data;
+const searchText = value => value.toLocaleLowerCase().normalize("NFD").replace(/\p{M}/gu, "");
 function add(parent, tag, text, className) {
   const node = document.createElement(tag);
   node.textContent = text;
@@ -40,8 +41,8 @@ function language() {
 function render() {
   if(!data) return;
   const lang=el("language").value,t=copy[lang],cat=el("category").value,status=el("status").value,env=el("environment").value;
-  const terms=el("search").value.toLocaleLowerCase().trim().split(/\s+/).filter(Boolean);
-  const entries=data.entries.filter(x=>(!cat||x.category===cat)&&(!env||x.environment_tags.includes(env))&&(!status||(status==="experimental"?x.experimental:x.review_level==="tested"))&&terms.every(v=>JSON.stringify(x).toLocaleLowerCase().includes(v)));
+  const terms=searchText(el("search").value).trim().split(/\s+/).filter(Boolean);
+  const entries=data.entries.filter(x=>(!cat||x.category===cat)&&(!env||x.environment_tags.includes(env))&&(!status||(status==="experimental"?x.experimental:x.review_level==="tested"))&&terms.every(v=>searchText(JSON.stringify(x)).includes(v)));
   const out=el("results");out.replaceChildren();
   el("count").textContent=entries.length+" / "+data.entries.length+" "+t.count;
   for(const x of entries) {

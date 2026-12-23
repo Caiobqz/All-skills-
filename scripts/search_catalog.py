@@ -1,10 +1,17 @@
 """Read-only catalog search shared by CLI and MCP."""
 import argparse
 import json
+import unicodedata
 from scripts.generate import load
 
+def search_text(value):
+    """Case- and accent-insensitive discovery, without modifying catalog data."""
+    return "".join(c for c in unicodedata.normalize("NFD", value.casefold())
+                   if not unicodedata.combining(c))
+
+
 def search(query="", category="", limit=20, environment=""):
-    terms = query.casefold().split()
+    terms = search_text(query).split()
     data = load()
     result = []
     for x in data["entries"]:
@@ -12,7 +19,7 @@ def search(query="", category="", limit=20, environment=""):
             continue
         if environment and environment.casefold() not in [t.casefold() for t in x["environment_tags"]]:
             continue
-        text = json.dumps(x, ensure_ascii=False).casefold()
+        text = search_text(json.dumps(x, ensure_ascii=False))
         if all(term in text for term in terms):
             result.append(x)
     return result[:max(1, min(int(limit), 50))]

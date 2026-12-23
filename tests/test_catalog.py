@@ -38,8 +38,20 @@ class CatalogTests(unittest.TestCase):
         self.assertTrue(validate(data))
 
     def test_unsafe_urls_rejected(self):
-        for url in ["http://github.com/a/b", "https://github.com@localhost/a/b", "https://github.com/a/..", "https://127.0.0.1/", "https://github.com/a/b?token=x"]:
+        for url in ["https://[invalid", "http://github.com/a/b", "https://github.com@localhost/a/b", "https://github.com/a/..", "https://127.0.0.1/", "https://github.com/a/b?token=x"]:
             self.assertFalse(allowed_url(url))
+
+    def test_verified_compatibility_requires_tested_status(self):
+        data = copy.deepcopy(self.data)
+        data["entries"][0]["compatibility_verified"] = True
+        data["entries"][0]["test_evidence"] = ["example"]
+        self.assertTrue(validate(data))
+
+    def test_accent_insensitive_search(self):
+        without = search("avaliacao", limit=50)
+        self.assertEqual(without, search("avaliação", limit=50))
+        self.assertTrue(without)
+        self.assertEqual(search("seguranca", limit=50), search("segurança", limit=50))
 
     def test_search(self):
         self.assertTrue(search("playwright"))

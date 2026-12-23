@@ -15,21 +15,21 @@
 ## Browse by category
 
 - [Agent-assisted development](#agent-assisted-development) — 14
-- [Skills, protocols and interoperability](#skills-protocols-and-interoperability) — 5
-- [Code understanding and context](#code-understanding-and-context) — 2
-- [Artificial intelligence and LLM training](#artificial-intelligence-and-llm-training) — 3
-- [Memory, retrieval and document processing](#memory-retrieval-and-document-processing) — 7
-- [AI evaluation and observability](#ai-evaluation-and-observability) — 2
+- [Skills, protocols and interoperability](#skills-protocols-and-interoperability) — 10
+- [Code understanding and context](#code-understanding-and-context) — 3
+- [Artificial intelligence and LLM training](#artificial-intelligence-and-llm-training) — 4
+- [Memory, retrieval and document processing](#memory-retrieval-and-document-processing) — 8
+- [AI evaluation and observability](#ai-evaluation-and-observability) — 5
 - [Local inference and AI interfaces](#local-inference-and-ai-interfaces) — 5
-- [Cybersecurity and auditing](#cybersecurity-and-auditing) — 6
-- [Automated testing and software quality](#automated-testing-and-software-quality) — 4
-- [Science, research and data analysis](#science-research-and-data-analysis) — 1
+- [Cybersecurity and auditing](#cybersecurity-and-auditing) — 9
+- [Automated testing and software quality](#automated-testing-and-software-quality) — 6
+- [Science, research and data analysis](#science-research-and-data-analysis) — 3
 - [Game development](#game-development) — 2
 - [Motion design and interfaces](#motion-design-and-interfaces) — 7
 - [Video, compositing and educational animation](#video-compositing-and-educational-animation) — 6
 - [3D and real-time effects](#3d-and-real-time-effects) — 3
 - [Generative AI creation](#generative-ai-creation) — 2
-- [Audio, subtitles and media collections](#audio-subtitles-and-media-collections) — 3
+- [Audio, subtitles and media collections](#audio-subtitles-and-media-collections) — 4
 - [AI knowledge and documentation](#ai-knowledge-and-documentation) — 2
 
 
@@ -51,9 +51,11 @@ These are examples of environments, not verified integrations. Skills may requir
 
 ## Getting started
 
-- **Development and code quality:** Superpowers for debugging and verification; Graphify for understanding large codebases.
-- **Interfaces and 2D avatars:** Motion Design Skill for microinteractions; Reanimate for comparison against owned references. Neither replaces a Live2D rig.
-- **Demo videos:** Remotion Skills for creating clips; FFmpeg for media conversion and finishing.
+- **Software engineering:** Superpowers for debugging, Graphify or ast-grep for understanding code, Ruff and pytest for checking Python changes.
+- **Interoperability:** Agent Skills and ACP as standards; FastMCP and MCP Inspector for building and testing integrations.
+- **Evaluation and security:** Promptfoo, DeepEval or Inspect AI for behavioral tests; Gitleaks and Bandit for code review. No tool replaces human validation.
+- **Data and research:** marimo for reproducible experiments, Polars for tables and pgvector for vector search in PostgreSQL.
+- **Digital creation:** Motion Design Skill for microinteractions and FFmpeg for media finishing; check licenses and requirements before use.
 
 ## Agent-assisted development
 
@@ -67,10 +69,10 @@ These are examples of environments, not verified integrations. Skills may requir
 | [Pydantic AI](https://github.com/pydantic/pydantic-ai) | Python agent framework | Builds agents with typed outputs, tools and integrations with multiple models. | Use for Python applications requiring data contracts and multiple providers. Requires Python and access to the chosen model; verify tool calling. MIT. | MIT |
 | [LangGraph](https://github.com/langchain-ai/langgraph) | Orchestration framework | Organizes agents into execution graphs with state, persistence and resumption. | Use for long workflows with multiple steps, human approval and recovery. Evaluate complexity and persistence before production. MIT. | MIT |
 | [Smolagents](https://github.com/huggingface/smolagents) | Python agent library | Builds lightweight agents that use tools and can execute code. | Experimental. Useful for prototyping and learning; isolate code execution, restrict tools and validate the model. Apache 2.0. | Apache-2.0 |
-| [Hermes Agent](https://github.com/NousResearch/hermes-agent) | AI agent | Integrates tools, persistent memory, skills and automation. | Experimental. Evaluate for custom assistants; restrict tools, networking and data access. Check model requirements and version-specific license. | MIT |
+| [Hermes Agent](https://github.com/NousResearch/hermes-agent) | AI agent | Integrates tools, persistent memory, skills and automation. | Experimental. Evaluate for custom assistants; restrict tools, network, data and credentials. Check model and integration requirements and terms. | MIT (core); component and third-party terms vary |
 | [OpenClaw](https://github.com/openclaw/openclaw) | Self-hosted assistant | Connects agents to communication channels and external tools. | Experimental. Use for personal assistants in controlled environments; configure authentication, permissions and isolation. MIT. | MIT |
 | [Multica](https://github.com/multica-ai/multica) | Agent workspace | Centralizes tasks and collaboration between people and coding agents on a shared board. | Experimental. Use to coordinate teams and compatible agents; review remote access, credentials and version-specific license. | Multica License (Apache-2.0 plus additional conditions; separate enterprise terms) |
-| [Prime Agent](https://github.com/PrimeIntellect-ai/prime-agent) | Coding agent | Uses a recursive language model architecture and persistent execution environment for long-running tasks. | Experimental. Evaluate in isolated tasks with budgets, execution limits and human approval. Check license and provider support. | MIT |
+| [Prime Agent](https://github.com/PrimeIntellect-ai/prime-agent) | Coding agent | Uses a recursive language model architecture and persistent execution environment for long-running tasks. | Experimental. Evaluate isolated tasks with budgets and human approval. The agent may execute Python and commands with user permissions; review scripts, credentials and sandbox limits. | MIT |
 | [Cloudflare OS](https://github.com/cloudflare/cloudflare-os) | AI productivity workspace | Cloudflare Workers-based platform for documents, apps and agents using organizational context. | Experimental. Evaluate for team workflows; requires infrastructure and access, cost and privacy configuration. Apache 2.0. | Apache-2.0 |
 | [Orca](https://github.com/stablyai/orca) | Agent IDE and orchestration platform | Manages coding agents in chat or terminal, with parallel Git worktrees, agent coordination, diff review, automation, bots and local or remote execution. Provides a mobile companion and GitHub, Linear and Slack integrations. | Experimental. Use to coordinate tasks across agents and machines with human review. Available for Windows, macOS and Linux, with iOS and Android companion apps. Requires installed and authenticated CLI agents as appropriate; documented bots use Claude Code or Codex. Review permissions, telemetry, credentials, costs and remote access. Worktrees are not a substitute for sandboxing. | MIT |
 
@@ -83,6 +85,11 @@ These are examples of environments, not verified integrations. Skills may requir
 | [MCP Servers](https://github.com/modelcontextprotocol/servers) | MCP reference implementations | Demonstrates how MCP servers expose tools and resources to compatible clients. | Use to learn and develop integrations. Educational examples, not production-ready solutions; restrict permissions and verify each server. Apache 2.0 for new contributions and MIT for existing code. | Apache-2.0 (new contributions), MIT (existing code) |
 | [LiteLLM](https://github.com/BerriAI/litellm) | AI gateway and SDK | Unifies access to different model APIs with routing, cost tracking and usage controls. | Use when switching providers or centralizing calls. Requires credential and data-policy configuration; commercial features have separate terms. Check the version's license. | Mixed; check version and commercial terms |
 | [Matt Pocock Skills](https://github.com/mattpocock/skills) | Skill collection | Collects software engineering instructions for planning, testing and code quality. | Use as a reference with agents supporting the format; review instructions, dependencies and project fit. MIT. | MIT |
+| [Vercel Skills CLI](https://github.com/vercel-labs/skills) | Skill management CLI | Discovers, installs, lists and updates agent skills, with a version and content-hash lockfile. | Experimental. Organize skills for projects and supported clients. Review each source, scripts, installation scope and version before installing. | MIT |
+| [Vercel Agent Skills](https://github.com/vercel-labs/agent-skills) | Skill collection | Provides guidance for React, Next.js, React Native, accessibility and web interface reviews. | Experimental. Use for UI and performance reviews. Deployment skills may require credentials and separate authorization. | MIT declared in README; license file unconfirmed |
+| [FastMCP](https://github.com/PrefectHQ/fastmcp) | MCP framework | Builds MCP servers and clients in Python, exposing tools, resources and prompts with structured contracts. | Use to develop integrations with MCP clients. Restrict functions, credentials and network access; validate transport and authorization. | Apache-2.0 |
+| [MCP Inspector](https://github.com/modelcontextprotocol/inspector) | MCP testing tool | Inspects MCP servers, resources, tools and protocol calls through an interface and CLI. | Use to debug your own servers in isolation; check authentication, parameters and transport versions. | Apache-2.0 (new code); MIT (some prior code); CC-BY-4.0 (docs) |
+| [Agent Client Protocol (ACP)](https://github.com/agentclientprotocol/agent-client-protocol) | Protocol specification | Standardizes communication between code editors and coding agents, separating interface and runtime. | Use when developing IDE-agent integrations. Check the implemented version, file permissions and action approvals. | Apache-2.0 |
 
 ## Code understanding and context
 
@@ -90,6 +97,7 @@ These are examples of environments, not verified integrations. Skills may requir
 | --- | --- | --- | --- | --- |
 | [Graphify](https://github.com/Graphify-Labs/graphify) | Skill / tool | Builds a queryable graph from code and other project materials. | Useful for mapping dependencies in large codebases. Verify relationships against source code. | Apache-2.0 |
 | [Headroom](https://github.com/headroomlabs-ai/headroom) | Library / proxy / MCP | Compresses logs, tool outputs and other text before it reaches the model. | Experimental. Compare output quality and size with and without compression; preserve errors, IDs and audit-relevant details. | Apache-2.0 |
+| [ast-grep](https://github.com/ast-grep/ast-grep) | Structural search / CLI | Finds, checks and rewrites code patterns using syntax trees rather than text alone. | Use for refactoring and repeatable rules; inspect matches and diffs before applying bulk changes. | MIT |
 
 ## Artificial intelligence and LLM training
 
@@ -98,6 +106,7 @@ These are examples of environments, not verified integrations. Skills may requir
 | [MiniMind](https://github.com/jingyaogong/minimind) | Educational project / LLM implementation | Implements lightweight PyTorch models, including a 64-million-parameter version, with pretraining, SFT, LoRA, DPO, PPO, GRPO, distillation and tool-using agent training. | Use to learn LLM architecture and training and experiment with local models. Documentation indicates Ollama, llama.cpp and vLLM compatibility; validate performance, language support and hardware needs. Apache 2.0 license. | Apache-2.0 |
 | [Unsloth](https://github.com/unslothai/unsloth) | Training and inference tools | Simplifies fine-tuning and experimentation with models, including LLMs. | Use for training with authorized data; check GPU, backend, memory and available methods. Apache 2.0; models and services may have separate terms. | Apache-2.0 |
 | [Transformers](https://github.com/huggingface/transformers) | Machine learning library | Provides architectures and interfaces for training and inference of text, vision, audio and multimodal models. | Use for model research and integration; check dependencies, hardware, weight licenses and remote-code security. Apache 2.0. | Apache-2.0 |
+| [DSPy](https://github.com/stanfordnlp/dspy) | Python framework for language-model programming | Composes AI modules and optimizes instructions and examples against task-specific metrics. | Experimental. Use with reliable evaluation data and metrics. Keep optimization and test data separate and budget inference costs. | MIT |
 
 ## Memory, retrieval and document processing
 
@@ -110,6 +119,7 @@ These are examples of environments, not verified integrations. Skills may requir
 | [GBrain](https://github.com/garrytan/gbrain) | Agent knowledge base | Organizes persistent knowledge and context retrieval, with a focus on OpenClaw and Hermes. | Experimental. Compare retrieval, updates and deletion; verify integration and storage requirements. MIT. | MIT |
 | [OpenViking](https://github.com/volcengine/OpenViking) | Agent context database | Unifies memory, RAG knowledge and skills in a context structure. | Experimental. Evaluate retrieval relevance, isolation, retention and model dependencies. AGPL-3.0. | AGPL-3.0 |
 | [Hindsight](https://github.com/hindsightai/hindsight) | Agent memory system | Stores and retrieves knowledge and experiences to support agent continuity. | Experimental. Test source attribution, incorrect memories, deletion, privacy and inference costs. MIT. | MIT |
+| [pgvector](https://github.com/pgvector/pgvector) | PostgreSQL extension | Adds vector types, distances and indexes for similarity search inside PostgreSQL. | Use for semantic retrieval alongside relational data. Measure relevance, latency and index cost; protect data and migrations. | PostgreSQL License |
 
 ## AI evaluation and observability
 
@@ -117,6 +127,9 @@ These are examples of environments, not verified integrations. Skills may requir
 | --- | --- | --- | --- | --- |
 | [Promptfoo](https://github.com/promptfoo/promptfoo) | AI evaluation tool | Compares prompts, models, agents and RAG pipelines; integrates regression and security evaluations into CI. | Use to establish measurable quality and security criteria in authorized environments. Control costs and data sent to providers. MIT. | MIT |
 | [Langfuse](https://github.com/langfuse/langfuse) | AI observability platform | Records traces, metrics, evaluations and prompt versions to monitor applications and agents. | Use to investigate latency, costs and quality. Configure retention, data masking and access controls; self-hosted or cloud. MIT except ee directories, which have separate terms. | MIT (except ee directories) |
+| [DeepEval](https://github.com/confident-ai/deepeval) | LLM evaluation framework | Evaluates outputs, agents, tool calls and RAG workflows with Python metrics and tests. | Experimental. Use for behavioral regression tests. Validate rubrics, judges, false positives, privacy and model costs. | Apache-2.0 |
+| [Inspect AI](https://github.com/UKGovernmentBEIS/inspect_ai) | AI evaluation framework | Organizes tasks, datasets, solvers, tools and scoring criteria for model and agent evaluations. | Experimental. Use for reproducible evaluations and multi-turn dialogues. Use a sandbox and authorized data. | MIT |
+| [Arize Phoenix](https://github.com/Arize-ai/phoenix) | AI observability and evaluation | Records application and agent traces through OpenTelemetry instrumentation, annotations and evaluation experiments. | Experimental. Use to investigate execution failures and quality. Configure retention, masking, access and telemetry. | Elastic License 2.0 (server); Apache-2.0 (documented client/instrumentation components) |
 
 ## Local inference and AI interfaces
 
@@ -138,6 +151,9 @@ These are examples of environments, not verified integrations. Skills may requir
 | [REA — Reverse Engineer Anything](https://github.com/morluto/rea) | Reverse engineering tool / MCP / CLI | Connects agents to analysis tools for binaries, JavaScript/Electron, .NET, Android, firmware and websites, providing evidence of behavior even without source code. Can integrate Hopper, Ghidra and IDA depending on the target. | Experimental. Use for interoperability, owned or authorized software investigation, defensive analysis and lab learning. Requires Node.js and a suitable analysis provider for some formats. Respect licenses, copyright and permissions; do not bypass access controls. REA-authored code is MIT; external components have separate terms. | MIT (REA-authored code; third-party terms vary) |
 | [Gitleaks](https://github.com/gitleaks/gitleaks) | Secret scanner | Detects potential credentials, tokens and other secrets in files and Git history. | Use in pre-commit and CI for owned projects. Review false positives and revoke exposed secrets; do not publish sensitive findings. MIT. | MIT |
 | [Trivy](https://github.com/aquasecurity/trivy) | Security scanner | Identifies vulnerabilities, misconfigurations, secrets and software components in environments such as containers and repositories. | Use in CI and defensive audits; keep vulnerability databases current and validate findings and impact. Apache 2.0. | Apache-2.0 |
+| [Bandit](https://github.com/PyCQA/bandit) | Python static security analyzer | Analyzes Python syntax trees to flag known risky patterns. | Use for authorized code reviews and CI. Verify findings manually and do not treat clean results as proof of security. | Apache-2.0 |
+| [NeMo Guardrails](https://github.com/NVIDIA-NeMo/Guardrails) | Agent guardrails library | Configures checks for inputs, outputs and tool calls in language-model applications. | Experimental. Use as a complementary defense; evaluate bypasses, false blocks, latency and policies. It does not replace backend authorization. | Apache-2.0 |
+| [Monty](https://github.com/pydantic/monty) | Restricted Python sandbox | Runs a subset of Python in a Rust interpreter with external functions explicitly supplied by the host. | Experimental. Evaluate in a disposable environment with resource limits and minimal host interfaces. Do not run untrusted code directly in production. | MIT (OSS interpreter); separate hosted-service terms |
 
 ## Automated testing and software quality
 
@@ -147,12 +163,16 @@ These are examples of environments, not verified integrations. Skills may requir
 | [Browser Use](https://github.com/browser-use/browser-use) | Browser automation agent and library | Allows models to direct actions in real browsers through tools and code. | Experimental. Use for owned tests and authorized automation; restrict domains, credentials and external side effects. MIT library; model and cloud services may incur costs. | MIT |
 | [Playwright](https://github.com/microsoft/playwright) | Web testing framework | Automates Chromium, Firefox and WebKit through a common API. | Use for reproducible end-to-end tests, including without AI. Requires browser installation and environment dependencies. Apache 2.0. | Apache-2.0 |
 | [Playwright MCP](https://github.com/microsoft/playwright-mcp) | Browser automation MCP server | Exposes Playwright browser functions to compatible MCP clients. | Experimental. Use in authorized agent-driven tests; restrict navigation, data and permissions. Does not replace deterministic tests or isolation. Apache 2.0. | Apache-2.0 |
+| [Ruff](https://github.com/astral-sh/ruff) | Python linter and formatter | Identifies code-quality issues and formats Python through a fast Rust-based tool. | Use before commits and in CI; review automatic fixes and run functional tests after changes. | MIT |
+| [pytest](https://github.com/pytest-dev/pytest) | Python testing framework | Supports unit tests, parametrization, fixtures and extensions for integration and regression scenarios. | Use to reproduce faults and preserve behavior during changes. Isolate databases, network and credentials in tests. | MIT |
 
 ## Science, research and data analysis
 
 | Project | Type | What it does | When to use it | License (summary) |
 | --- | --- | --- | --- | --- |
 | [Scientific Agent Skills](https://github.com/K-Dense-AI/scientific-agent-skills) | Scientific skill collection | Provides research, analysis and scientific-resource workflows for agents, including biology, chemistry and medicine. | Experimental. Use for learning and research with human review; verify sources, dependencies, credentials, data licenses and reproducibility. Not a substitute for expert assessment. MIT. | MIT |
+| [marimo](https://github.com/marimo-team/marimo) | Reactive Python notebook | Creates notebooks stored as Python files with dependent cells, interaction and script execution. | Use for research, data learning and reproducible demos. Review code and dependencies before running notebooks. | Apache-2.0 |
+| [Polars](https://github.com/pola-rs/polars) | Data analysis engine | Processes tables and structured files using DataFrames, lazy queries, SQL and parallel execution. | Use for data pipelines and exploratory analysis. Validate types, results, memory use and version requirements. | MIT |
 
 ## Game development
 
@@ -205,14 +225,15 @@ These are examples of environments, not verified integrations. Skills may requir
 | --- | --- | --- | --- | --- |
 | [Librosa](https://github.com/librosa/librosa) | Python library | Analyzes audio and detects events such as beats. | Use to identify rhythm; visual synchronization remains the application's responsibility. | ISC |
 | [WhisperX](https://github.com/m-bain/whisperX) | Transcription tool | Transcribes and aligns words to audio, with optional speaker diarization. | Useful for subtitles. Review transcription and alignment; timestamps do not guarantee millisecond accuracy. | BSD-2-Clause |
-| [Openverse](https://openverse.org/about) | Search / API | Indexes reusable images and audio from multiple sources. | Use to discover material and verify license and attribution at the original source. | Asset-specific licenses; check original source |
+| [Openverse](https://github.com/WordPress/openverse) | Search / API | Indexes reusable images and audio from multiple sources. | Use the public search at openverse.org or the API; confirm each asset's license and attribution at its original source. | MIT (repository code); separate asset licenses |
+| [whisper.cpp](https://github.com/ggml-org/whisper.cpp) | Local transcription engine | Runs Whisper speech-recognition models in C/C++, including quantized models and a CLI. | Use for offline transcription and voice assistants; validate language, accuracy, hardware requirements and audio consent. | MIT (runtime); model terms separate |
 
 ## AI knowledge and documentation
 
 | Project | Type | What it does | When to use it | License (summary) |
 | --- | --- | --- | --- | --- |
 | [Agent Wikis](https://agentwikis.com) | Technical knowledge service | Organizes technical documentation and references into wikis with Markdown, a JSON index, llms.txt and MCP. | Use for discovery and reference lookup; verify claims against primary sources. External service with free and Pro content; do not send confidential data. Review terms of use. | External service; terms of use apply |
-| [AI Garage Plugin](https://github.com/tonbistudio/aigarage-plugin) | Plugin and MCP integration | Connects agents to Agent Wikis and AI Garage knowledge servers with lookup skills. | Experimental. Use with compatible clients and review configuration and transmitted data. MIT plugin according to service documentation; content and plans have separate terms. | MIT (plugin; service terms separate) |
+| [AI Garage Plugin](https://github.com/tonbistudio/aigarage-plugin) | Plugin and MCP integration | Connects agents to Agent Wikis and AI Garage knowledge servers with lookup skills. | Experimental. Use for reference research; queries go to hosted MCP services. Do not send private data and verify cited sources and content terms. | MIT (plugin files only); content and service terms separate |
 
 
 ## Before adopting

@@ -1,5 +1,6 @@
 """Browser smoke test of the static site."""
 import json
+import unicodedata
 from functools import partial
 from http.server import SimpleHTTPRequestHandler, ThreadingHTTPServer
 from pathlib import Path
@@ -8,10 +9,14 @@ from playwright.sync_api import sync_playwright, expect
 
 root = Path(__file__).resolve().parents[1]
 entries = json.loads((root / "catalog/catalog.json").read_text(encoding="utf-8"))["entries"]
+def normal(value):
+    return "".join(c for c in unicodedata.normalize("NFD", value.casefold())
+                   if not unicodedata.combining(c))
+
 def expected(query="", environment="", status=""):
     return sum((not environment or environment in x["environment_tags"])
                and (not status or x["review_level"] == status)
-               and query.casefold() in json.dumps(x, ensure_ascii=False).casefold()
+               and normal(query) in normal(json.dumps(x, ensure_ascii=False))
                for x in entries)
 server = ThreadingHTTPServer(("127.0.0.1", 0), partial(SimpleHTTPRequestHandler, directory=str(root / "docs")))
 Thread(target=server.serve_forever, daemon=True).start()
@@ -30,6 +35,10 @@ try:
         page.locator("#language").select_option("pt")
         expect(page.locator("#category-label")).to_have_text("Categoria")
         expect(page.locator("#results article")).to_have_count(expected("Playwright","MCP"))
+        page.locator("#environment").select_option("")
+        for query in ("avaliação", "avaliacao", "seguranca"):
+            page.locator("#search").fill(query)
+            expect(page.locator("#results article")).to_have_count(expected(query))
         page.locator("#search").fill("")
         page.locator("#environment").select_option("")
         page.locator("#status").select_option("tested")
